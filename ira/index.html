@@ -298,9 +298,12 @@
         /* the builder renders its own heading and an author-facing helper note;
            the section already carries the heading, so both are hidden */
         .ta-form__title, .ta-form__desc, .ta-form__helper { display:none !important; }
-        /* ⚠️ duplicate phone field in the builder: both map to `phone`, so the
-           optional one is hidden and mirrored from the required one by JS */
-        .ta-dupe-phone { display:none !important; }
+        /* Cloudflare Turnstile check from the builder: hold its height so the
+           button does not jump when the widget loads */
+        .ta-form .cf-turnstile { min-height:65px; margin-top:2px; }
+        /* the widget is a fixed 300px; scale it to the form column on small phones */
+        @media (max-width:400px) { .ta-form .cf-turnstile { transform:scale(.9); transform-origin:left top; min-height:59px; } }
+        @media (max-width:350px) { .ta-form .cf-turnstile { transform:scale(.78); min-height:51px; } }
         .ta-form__field { display:grid; gap:7px; }
         .ta-form__label { font-size:11px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:var(--t50); }
         .ta-form input[type=text], .ta-form input[type=email], .ta-form input[type=tel],
@@ -621,16 +624,18 @@
                 <h2>Not sure whether<br><em>your account qualifies?</em></h2>
                 <p>Send us a note with the type of account you hold and roughly what you are considering. We will tell you plainly whether it can be used, what it would involve and what it would cost, before you commit to anything.</p>
                 <div class="cf-wrap on-dark" id="cf-wrap">
-                <form action="https://tenthavenue.io/api/forms/milapenncazakweb/submit" method="POST" class="ta-form" novalidate>
+                <form action="https://tenthavenue.io/api/forms/milapenncazakweb/submit" method="POST" class="ta-form">
                 <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this field empty<input type="text" name="_hp" tabindex="-1" autocomplete="off"></label></div>
-                
-                
+
+
                 <div class="ta-form__field"><label for="f_first_name" class="ta-form__label">First name *</label><input id="f_first_name" type="text" name="first_name"  required></div>
                 <div class="ta-form__field"><label for="f_email" class="ta-form__label">Email *</label><input id="f_email" type="email" name="email"  required></div>
-                <div class="ta-form__field ta-dupe-phone"><label for="f_phone" class="ta-form__label">Phone</label><div class="ta-form__phone"><select name="phone__country" class="ta-form__phone-country" aria-label="Country code"><option value="US">United States (+1)</option><option value="CA">Canada (+1)</option><option value="GB">United Kingdom (+44)</option><option value="AU">Australia (+61)</option><option value="IN">India (+91)</option><option value="AE">United Arab Emirates (+971)</option><option value="DE">Germany (+49)</option><option value="FR">France (+33)</option><option value="ES">Spain (+34)</option><option value="IT">Italy (+39)</option><option value="NL">Netherlands (+31)</option><option value="IE">Ireland (+353)</option><option value="NZ">New Zealand (+64)</option><option value="SG">Singapore (+65)</option><option value="HK">Hong Kong (+852)</option><option value="ZA">South Africa (+27)</option><option value="NG">Nigeria (+234)</option><option value="KE">Kenya (+254)</option><option value="MX">Mexico (+52)</option><option value="BR">Brazil (+55)</option><option value="AR">Argentina (+54)</option><option value="JP">Japan (+81)</option><option value="CN">China (+86)</option><option value="KR">South Korea (+82)</option><option value="SA">Saudi Arabia (+966)</option><option value="PK">Pakistan (+92)</option><option value="BD">Bangladesh (+880)</option><option value="PH">Philippines (+63)</option><option value="SE">Sweden (+46)</option><option value="CH">Switzerland (+41)</option></select><input id="f_phone" type="tel" inputmode="tel" name="phone" placeholder="Phone number" ></div></div>
                 <div class="ta-form__field"><label for="f_field_9fbl9" class="ta-form__label">Phone *</label><div class="ta-form__phone"><select name="field_9fbl9__country" class="ta-form__phone-country" aria-label="Country code"><option value="US">United States (+1)</option><option value="CA">Canada (+1)</option><option value="GB">United Kingdom (+44)</option><option value="AU">Australia (+61)</option><option value="IN">India (+91)</option><option value="AE">United Arab Emirates (+971)</option><option value="DE">Germany (+49)</option><option value="FR">France (+33)</option><option value="ES">Spain (+34)</option><option value="IT">Italy (+39)</option><option value="NL">Netherlands (+31)</option><option value="IE">Ireland (+353)</option><option value="NZ">New Zealand (+64)</option><option value="SG">Singapore (+65)</option><option value="HK">Hong Kong (+852)</option><option value="ZA">South Africa (+27)</option><option value="NG">Nigeria (+234)</option><option value="KE">Kenya (+254)</option><option value="MX">Mexico (+52)</option><option value="BR">Brazil (+55)</option><option value="AR">Argentina (+54)</option><option value="JP">Japan (+81)</option><option value="CN">China (+86)</option><option value="KR">South Korea (+82)</option><option value="SA">Saudi Arabia (+966)</option><option value="PK">Pakistan (+92)</option><option value="BD">Bangladesh (+880)</option><option value="PH">Philippines (+63)</option><option value="SE">Sweden (+46)</option><option value="CH">Switzerland (+41)</option></select><input id="f_field_9fbl9" type="tel" inputmode="tel" name="field_9fbl9" placeholder="Phone number" required></div></div>
                 <div class="ta-form__field"><label for="f_message" class="ta-form__label">How can we help?</label><textarea id="f_message" name="message" rows="4"  ></textarea></div>
-                <div class="ta-form__field"><label class="ta-form__check"><input type="checkbox" id="f_field_hh073" name="field_hh073" > I agree to receive recurring automated text messages from Mila Penn Chazak. Message frequency varies. Message and data rates may apply. Reply STOP to unsubscribe, HELP for help.</label><p style="font-size:12px;color:#6b7280;margin-top:4px"><a href="https://tenthavenue.io/legal/mila-penn-chazak/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> · <a href="https://tenthavenue.io/legal/mila-penn-chazak/terms" target="_blank" rel="noreferrer">SMS Terms</a></p><small class="ta-form__helper">Requires a Phone field on this form to capture the number.</small></div>
+                <div class="ta-form__field"><label class="ta-form__check"><input type="checkbox" id="f_field_hh073" name="field_hh073"> I agree to receive recurring automated text messages from Mila Penn Chazak. Message frequency varies. Message and data rates may apply. Reply STOP to unsubscribe, HELP for help.</label><p style="font-size:12px;color:#6b7280;margin-top:4px"><a href="https://tenthavenue.io/legal/mila-penn-chazak/privacy" target="_blank" rel="noreferrer">Privacy Policy</a> · <a href="https://tenthavenue.io/legal/mila-penn-chazak/terms" target="_blank" rel="noreferrer">SMS Terms</a></p></div>
+                <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+                <div class="cf-turnstile" data-theme="dark" data-sitekey="0x4AAAAAAGMO_uorJP0rAWO-"></div>
+                <input type="hidden" name="_ta_sitekey" value="0x4AAAAAAGMO_uorJP0rAWO-">
                 <button type="submit" class="ta-form__submit">Get Started &rarr;</button>
                 </form>
                     <div class="cf-error" id="cf-error" hidden role="alert"></div>
@@ -745,18 +750,9 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     var btnText = btn ? btn.innerHTML : 'Get Started';
     if (wrap.classList.contains('on-dark') && done) done.classList.add('on-dark-done');
 
-    /* The builder has a duplicate, hidden phone field that maps to the same CRM
-       field. Mirror the visible one into it so the payload agrees with itself. */
-    var real = form.querySelector('#f_field_9fbl9'), dupe = form.querySelector('#f_phone');
-    var realC = form.querySelector('[name="field_9fbl9__country"]'), dupeC = form.querySelector('[name="phone__country"]');
-    if (real && dupe) {
-        var mirror = function () {
-            dupe.value = real.value;
-            if (realC && dupeC) dupeC.value = realC.value;
-        };
-        real.addEventListener('input', mirror);
-        if (realC) realC.addEventListener('change', mirror);
-        mirror();
+    /* Cloudflare Turnstile tokens are single use, so a failed send gets a fresh check. */
+    function resetCheck() {
+        try { if (window.turnstile) window.turnstile.reset(); } catch (e) {}
     }
 
     function fail(msg) {
@@ -769,6 +765,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
         e.preventDefault();
         errBox.hidden = true;
         if (!form.checkValidity()) { form.reportValidity(); return; }
+        var check = form.querySelector('[name="cf-turnstile-response"]');
+        if (check && !check.value) { fail('Please wait for the security check to finish, then send again.'); return; }
         if (btn) { btn.disabled = true; btn.innerHTML = 'Sending...'; }
         fetch(form.action, {
             method: 'POST',
@@ -778,6 +776,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
             return r.json().then(function (d) { return { ok: r.ok, data: d }; });
         }).then(function (res) {
             if (!res.ok || !res.data || res.data.ok === false) {
+                resetCheck();
                 fail((res.data && (res.data.message || res.data.error)) || 'That did not go through.');
                 return;
             }
@@ -785,7 +784,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
             wrap.hidden = true;
             done.hidden = false;
             done.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }).catch(function () { fail('We could not reach us just now.'); });
+        }).catch(function () { resetCheck(); fail('We could not send that just now.'); });
     });
 })();
 </script>
