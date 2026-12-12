@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <title>Cost Segregation with Dana Udumulla | Replay &amp; Notes | Mila Penn Chazak</title>
+    <meta name="description" content="The full replay, chapters, notes, Q&amp;A and transcript from our cost segregation webinar. Dana Udumulla of Cost Recovery Experts with Dr. Kirk Campbell. Hosted by Mila Penn Chazak on December 7, 2026.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="video.other">
+    <meta property="og:title" content="The Tax Break Hiding in Your Rental: Replay &amp; Notes">
+    <meta property="og:description" content="Dana Udumulla of Cost Recovery Experts on cost segregation for rental owners. Plus the live Q&amp;A. December 7, 2026.">
+    <meta property="og:image" content="https://www.milapennchazak.com/thumbs/cost-segregation-replay.jpg">
+    <meta property="og:url" content="https://www.milapennchazak.com/cost-segregation-replay/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --bg: #F4F6FB; --bg-sec: #ECEFF7;
+            --blue: #1244F5; --blue-dk: #0A2ECC; --blue-xl: #4A78FF; --blue-dim: rgba(18,68,245,0.09);
+            --orange: #E8651A; --orange-dk: #BF4A0C; --orange-lt: #FF8640;
+            --orange-dim: rgba(232,101,26,0.12); --orange-border: rgba(232,101,26,0.30);
+            --navy: #050E1F; --navy-2: #0A1830;
+            --text: #0A1628; --t70: rgba(10,22,40,0.70); --t50: rgba(10,22,40,0.50);
+            --t30: rgba(10,22,40,0.30); --t10: rgba(10,22,40,0.10); --t06: rgba(10,22,40,0.06);
+            --r-card: 20px; --r-pill: 100px;
+            --ff-d: 'Newsreader', Georgia, serif;
+            --ff-b: 'Jost', -apple-system, sans-serif;
+        }
+        html { scroll-behavior: smooth; }
+        body { background: var(--bg); color: var(--text); font-family: var(--ff-b); font-size: 16px; line-height: 1.6; overflow-x: hidden; }
+        .amb { position:fixed; border-radius:50%; pointer-events:none; z-index:0; filter:blur(90px); }
+        .amb-1 { width:800px;height:800px;top:-10%;right:-5%; background:radial-gradient(circle,rgba(232,101,26,0.10) 0%,transparent 68%); }
+        .amb-2 { width:600px;height:600px;bottom:10%;left:-8%; background:radial-gradient(circle,rgba(18,68,245,0.06) 0%,transparent 68%); }
+
+        /* NAV */
+        #nav { position:fixed; top:0; left:0; right:0; z-index:1000; padding:14px 48px;
+            display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+            background:rgba(255,255,255,0.70); backdrop-filter:blur(40px) saturate(200%); -webkit-backdrop-filter:blur(40px) saturate(200%);
+            border-bottom:1px solid rgba(255,255,255,0.90); box-shadow:0 2px 20px rgba(10,22,40,0.06); }
+        .nav-logos { display:flex; align-items:center; gap:14px; }
+        .nav-logo { height:30px; width:auto; object-fit:contain; }
+        .nav-sep { width:1px; height:24px; background:var(--t10); }
+        .nav-badge { font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+            color:#fff; background:linear-gradient(135deg,var(--orange-lt),var(--orange)); padding:6px 16px; border-radius:var(--r-pill); }
+        .nav-cta { padding:10px 22px; font-size:13px; font-weight:600; border-radius:var(--r-pill);
+            background:linear-gradient(135deg,#1A52FF,#0A2ECC); color:#fff; text-decoration:none;
+            box-shadow:0 4px 16px rgba(18,68,245,0.30); transition:all .25s; white-space:nowrap; }
+        .nav-cta:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(18,68,245,0.42); }
+        @media(max-width:680px){ #nav{padding:11px 18px;} .nav-badge{display:none;} .nav-logo{height:24px;} }
+
+        /* BUTTONS */
+        .btn { text-decoration:none; display:inline-block; cursor:pointer; font-family:var(--ff-b); letter-spacing:.02em; transition:all .26s ease; border:none; }
+        .btn-primary { padding:14px 34px; font-size:14.5px; font-weight:600; background:linear-gradient(135deg,#1A52FF,#0A2ECC); color:#fff; border-radius:var(--r-pill); box-shadow:0 4px 20px rgba(18,68,245,0.36); }
+        .btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(18,68,245,0.48); }
+        .btn-orange { padding:14px 34px; font-size:14.5px; font-weight:600; background:linear-gradient(135deg,var(--orange-lt),var(--orange)); color:#fff; border-radius:var(--r-pill); box-shadow:0 6px 22px rgba(232,101,26,0.40); }
+        .btn-orange:hover { transform:translateY(-2px); box-shadow:0 10px 34px rgba(232,101,26,0.52); }
+        .btn-ghost { padding:13px 30px; font-size:14px; font-weight:600; background:transparent; color:var(--text); border:1.5px solid var(--t10); border-radius:var(--r-pill); }
+        .btn-ghost:hover { border-color:var(--orange); }
+
+        /* HERO */
+        .hero { position:relative; min-height:60vh; display:flex; align-items:flex-end; overflow:hidden;
+            background:linear-gradient(135deg, #050E1F 0%, #0A1830 55%, #0D2050 100%); }
+        .hero-bg-img { position:absolute; inset:0; z-index:0; background:url('../hero-aerial-poster.jpg') center/cover no-repeat; opacity:0.16; }
+        .hero-overlay { position:absolute; inset:0; z-index:1; background:linear-gradient(130deg,rgba(5,14,31,0.96) 0%,rgba(5,14,31,0.84) 50%,rgba(5,14,31,0.62) 100%); }
+        .hero-inner { position:relative; z-index:2; max-width:1200px; margin:0 auto; padding:130px 48px 70px; width:100%;
+            display:grid; grid-template-columns:1fr 460px; gap:56px; align-items:center; }
+        .rec-badge { display:inline-flex; align-items:center; gap:8px; padding:6px 16px; margin-bottom:18px;
+            background:rgba(232,101,26,0.18); border:1px solid rgba(232,101,26,0.45); border-radius:var(--r-pill);
+            font-size:11.5px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#FFB37A; width:fit-content; }
+        .rec-dot { width:8px; height:8px; background:var(--orange-lt); border-radius:50%; animation:pulse 2s infinite; }
+        @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+        .hero-title { font-family:var(--ff-d); font-size:clamp(38px,5vw,68px); font-weight:500; line-height:1.10; letter-spacing:-.02em; color:#fff; margin-bottom:18px; }
+        .hero-title em { font-style:italic; color:var(--orange-lt); }
+        .hero-sub { font-size:clamp(15px,1.6vw,16.5px); color:rgba(255,255,255,0.70); max-width:520px; line-height:1.78; font-weight:300; margin-bottom:26px; }
+        .hero-meta { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:30px; }
+        .hero-meta-pill { display:inline-flex; align-items:center; gap:7px; padding:8px 15px; background:rgba(255,255,255,0.09); border:1px solid rgba(255,255,255,0.18); border-radius:10px; font-size:12.5px; color:rgba(255,255,255,0.78); font-weight:500; }
+        .hero-ctas { display:flex; gap:12px; flex-wrap:wrap; }
+        .hero-cards { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+        .hb-card { border-radius:16px; padding:20px 22px; position:relative; overflow:hidden; }
+        .hb-frost { background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.18); backdrop-filter:blur(20px); }
+        .hb-orange-card { background:linear-gradient(135deg,rgba(232,101,26,0.40),rgba(191,74,12,0.28)); border:1px solid rgba(255,134,64,0.55); box-shadow:0 0 24px rgba(232,101,26,0.18); }
+        .hb-navy-card { background:rgba(5,14,31,0.80); border:1px solid rgba(18,68,245,0.35); }
+        .hb-blue-card { background:linear-gradient(135deg,rgba(18,68,245,0.42),rgba(10,46,204,0.30)); border:1px solid rgba(74,120,255,0.55); box-shadow:0 0 24px rgba(18,68,245,0.20); }
+        .hb-lbl { display:block; font-size:10px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,0.55); margin-bottom:6px; }
+        .hb-val { display:block; font-family:var(--ff-d); font-size:clamp(24px,3vw,36px); font-weight:600; color:#fff; line-height:1; margin-bottom:6px; }
+        .hb-accent { color:var(--orange-lt); }
+        .hb-sub { display:block; font-size:11px; color:rgba(255,255,255,0.50); font-weight:400; line-height:1.4; }
+        @media(max-width:900px){ .hero-inner{grid-template-columns:1fr;padding:110px 24px 50px;gap:36px;} .hero-cards{max-width:420px;} }
+
+        /* SECTIONS */
+        .sec { padding:78px 0; position:relative; }
+        .container { max-width:1100px; margin:0 auto; padding:0 48px; }
+        .sec-lbl { font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--orange-dk); margin-bottom:13px; }
+        .sec-title { font-family:var(--ff-d); font-size:clamp(30px,3.8vw,48px); font-weight:500; line-height:1.12; letter-spacing:-.02em; color:var(--text); margin-bottom:16px; }
+        .sec-title em { font-style:italic; color:var(--orange-dk); }
+        .sec-body { font-size:16px; color:var(--t70); line-height:1.78; }
+        @media(max-width:700px){ .container{padding:0 20px;} .sec{padding:56px 0;} }
+
+        /* VIDEO + CHAPTERS */
+        .video-wrap { border-radius:20px; overflow:hidden; box-shadow:0 12px 60px rgba(10,22,40,0.22); background:#000; position:relative; }
+        .video-wrap video { width:100%; display:block; max-height:560px; }
+        .framing { margin-top:30px; background:linear-gradient(135deg,rgba(232,101,26,0.12),rgba(18,68,245,0.05)); border:1px solid var(--orange-border); border-radius:18px; padding:26px 32px; text-align:center; }
+        .framing-q { font-family:var(--ff-d); font-size:clamp(22px,3vw,30px); font-style:italic; color:var(--text); line-height:1.3; }
+        .framing-q b { font-style:normal; color:var(--orange-dk); }
+        .framing-sub { margin-top:8px; font-size:13.5px; color:var(--t50); }
+        .chap-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:26px; }
+        .chap { display:flex; gap:14px; align-items:flex-start; background:#fff; border:1px solid var(--t06); border-radius:14px; padding:14px 16px; text-decoration:none; color:inherit; transition:border-color .2s, transform .2s; }
+        .chap:hover { border-color:var(--orange); transform:translateY(-1px); }
+        .chap-t { flex:none; font-family:var(--ff-d); font-weight:600; font-size:18px; color:var(--orange-dk); min-width:52px; line-height:1.2; padding-top:1px; }
+        .chap-body { display:flex; flex-direction:column; gap:2px; }
+        .chap-title { font-size:14px; font-weight:600; color:var(--text); line-height:1.35; }
+        .chap-sub { font-size:12.5px; color:var(--t50); line-height:1.5; }
+        @media(max-width:760px){ .chap-grid{grid-template-columns:1fr;} }
+
+        /* SPEAKER */
+        .spk-wrap { display:grid; grid-template-columns:260px 1fr; gap:40px; align-items:center; margin-top:10px; }
+        .spk-photo { width:100%; max-width:260px; aspect-ratio:1/1; height:auto; object-fit:cover; border-radius:20px; box-shadow:0 12px 40px rgba(10,22,40,0.18); }
+        .spk-name { font-family:var(--ff-d); font-size:34px; font-weight:500; color:var(--text); line-height:1.1; margin-bottom:4px; }
+        .spk-role { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--orange-dk); margin-bottom:16px; }
+        .spk-bio { font-size:15px; color:var(--t70); line-height:1.78; margin-bottom:12px; }
+        .spk-contact { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:6px; font-size:13.5px; }
+        .spk-contact a { color:var(--blue); text-decoration:none; font-weight:500; }
+        .spk-contact a:hover { text-decoration:underline; }
+        @media(max-width:760px){ .spk-wrap{grid-template-columns:1fr;gap:22px;text-align:center;} .spk-photo{margin:0 auto;max-width:200px;} .spk-role{margin-left:auto;margin-right:auto;} .spk-contact{justify-content:center;} }
+
+        /* PANEL */
+        .panel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:30px; }
+        .panel-card { background:white; border-radius:14px; padding:18px 20px; border:1px solid var(--t06); box-shadow:0 2px 12px var(--t06); display:flex; align-items:center; gap:14px; }
+        .panel-card img { width:56px; height:56px; border-radius:50%; object-fit:cover; flex:none; }
+        .panel-name { font-family:var(--ff-d); font-size:19px; font-weight:500; color:var(--text); line-height:1.2; margin-bottom:3px; }
+        .panel-role { font-size:10.5px; font-weight:700; letter-spacing:.10em; text-transform:uppercase; color:var(--orange-dk); }
+        @media(max-width:860px){ .panel-grid{grid-template-columns:1fr;} }
+
+        /* COVERED */
+        .reasons-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:38px; }
+        .reason-card { background:white; border-radius:18px; padding:28px 30px; border:1px solid var(--t06); box-shadow:0 3px 20px var(--t06); }
+        .reason-num { font-family:var(--ff-d); font-size:40px; font-weight:600; color:var(--orange-dim); line-height:1; margin-bottom:10px; }
+        .reason-title { font-size:15px; font-weight:700; color:var(--text); margin-bottom:9px; letter-spacing:.01em; }
+        .reason-body { font-size:14px; color:var(--t70); line-height:1.72; }
+        @media(max-width:700px){ .reasons-grid{grid-template-columns:1fr;} }
+
+        /* STATS BAND */
+        .stats-band { background:var(--navy); padding:54px 0; }
+        .stats-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; }
+        .stat-item { padding:28px 24px; text-align:center; border-right:1px solid rgba(255,255,255,0.07); }
+        .stat-item:last-child { border-right:none; }
+        .stat-num { font-family:var(--ff-d); font-size:clamp(30px,3.6vw,48px); font-weight:600; color:var(--orange-lt); line-height:1; margin-bottom:8px; }
+        .stat-lbl { font-size:11.5px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:rgba(255,255,255,0.45); line-height:1.4; }
+        @media(max-width:700px){ .stats-grid{grid-template-columns:repeat(2,1fr);} .stat-item{border-right:none; border-bottom:1px solid rgba(255,255,255,0.07);} }
+
+        /* Q&A */
+        .qa-item { background:white; border-radius:16px; padding:26px 30px; margin-bottom:14px; border:1px solid var(--t06); box-shadow:0 2px 12px var(--t06); }
+        .qa-question { font-size:16px; font-weight:600; color:var(--text); line-height:1.5; margin-bottom:5px; }
+        .qa-asker { font-size:12px; color:var(--orange-dk); font-weight:600; letter-spacing:.03em; margin-bottom:14px; }
+        .qa-answer { margin-top:10px; padding-top:14px; border-top:1px solid var(--t06); }
+        .qa-text { font-size:14.5px; color:var(--t70); line-height:1.75; }
+        .qa-text em { color:var(--text); font-style:italic; }
+
+        /* CHEAT SHEET */
+        .cheat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:36px; }
+        .cheat-card { background:white; border-radius:14px; padding:22px 24px; border:1px solid var(--t06); box-shadow:0 2px 10px var(--t06); }
+        .cheat-card-title { font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--orange-dk); margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid var(--t06); }
+        .cheat-row { display:flex; justify-content:space-between; gap:12px; padding:6px 0; border-bottom:1px solid var(--t06); }
+        .cheat-row:last-child { border-bottom:none; }
+        .cheat-key { font-size:12.5px; color:var(--t50); font-weight:500; }
+        .cheat-val { font-size:12.5px; color:var(--text); font-weight:600; text-align:right; }
+        @media(max-width:760px){ .cheat-grid{grid-template-columns:1fr;} }
+
+        /* QUOTES */
+        .quotes-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:36px; }
+        .quote-card { background:var(--navy); border-radius:16px; padding:28px 30px; border:1px solid rgba(255,255,255,0.07); }
+        .quote-text { font-family:var(--ff-d); font-size:18px; font-style:italic; color:rgba(255,255,255,0.90); line-height:1.6; margin-bottom:14px; }
+        .quote-attr { font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--orange-lt); }
+        @media(max-width:700px){ .quotes-grid{grid-template-columns:1fr;} }
+
+        /* TIE-IN + OFFER */
+        .tiein { background:linear-gradient(135deg,rgba(18,68,245,0.08),rgba(232,101,26,0.08)); border:1px solid rgba(18,68,245,0.22); border-radius:20px; padding:40px 44px; margin-top:8px; }
+        .tiein h3 { font-family:var(--ff-d); font-size:28px; font-weight:500; color:var(--text); margin-bottom:14px; line-height:1.2; }
+        .tiein p { font-size:15px; color:var(--t70); line-height:1.78; margin-bottom:14px; }
+        .tiein .ctas { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+        .offer { margin-top:18px; background:#fff; border:1px solid var(--orange-border); border-radius:18px; padding:26px 30px; display:grid; grid-template-columns:auto 1fr; gap:22px; align-items:center; }
+        .offer-code { font-family:var(--ff-d); font-size:34px; font-weight:600; color:var(--orange-dk); letter-spacing:.02em; line-height:1; }
+        .offer-lbl { font-size:10.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--t50); margin-bottom:6px; }
+        .offer p { font-size:14.5px; color:var(--t70); line-height:1.7; }
+        .offer a { color:var(--blue); text-decoration:none; font-weight:500; }
+        @media(max-width:700px){ .tiein{padding:30px 24px;} .offer{grid-template-columns:1fr;} }
+
+        /* TRANSCRIPT */
+        .tx-wrap { background:#fff; border:1px solid var(--t06); border-radius:18px; box-shadow:0 2px 12px var(--t06); margin-top:26px; }
+        .tx-toggle { cursor:pointer; list-style:none; padding:22px 28px; font-size:15px; font-weight:600; color:var(--text); display:flex; align-items:center; justify-content:space-between; }
+        .tx-toggle::-webkit-details-marker { display:none; }
+        .tx-toggle::after { content:"+"; font-size:22px; color:var(--orange-dk); font-weight:400; }
+        details[open] .tx-toggle::after { content:"\2212"; }
+        .tx-body { padding:0 28px 28px; border-top:1px solid var(--t06); max-height:70vh; overflow:auto; }
+        .tx-turn { margin-top:22px; }
+        .tx-spk { font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--orange-dk); margin-bottom:6px; }
+        .tx-turn p { font-size:14.5px; color:var(--t70); line-height:1.75; margin-bottom:10px; }
+
+        /* FINAL CTA */
+        .final-cta { background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%); padding:78px 0; text-align:center; }
+        .final-cta .sec-title { color:#fff; }
+        .final-cta .sec-title em { color:var(--orange-lt); }
+        .final-cta .sec-body { color:rgba(255,255,255,0.62); margin-bottom:34px; }
+        .cta-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+
+        /* DISCLAIMER + FOOTER */
+        .disc { max-width:1100px; margin:0 auto; padding:26px 48px 0; font-size:11.5px; color:var(--t50); line-height:1.7; text-align:center; }
+        footer { background:var(--navy-2); padding:30px 48px; text-align:center; margin-top:40px; }
+        .footer-text { font-size:12px; color:rgba(255,255,255,0.32); line-height:1.8; }
+
+        .fu { opacity:0; transform:translateY(28px); transition:opacity .65s ease, transform .65s ease; }
+        .vis { opacity:1; transform:none; }
+        /* brand lockup (mpc-4g identity, png-4g artwork, 2026-09-03) */
+        .brand { display:inline-flex; align-items:center; text-decoration:none; color:inherit; }
+        .brand-img { display:block; height:52px; width:auto; }
+        .brand.brand-lg .brand-img { height:58px; }
+        @media(max-width:680px){ .brand-img { height:40px; } .brand.brand-lg .brand-img { height:46px; } }
+        /* ── MOBILE FIX: cheat sheet rows (apply_mobile_fixes.py) ── */
+        .cheat-row { display:grid; grid-template-columns:minmax(0,42%) minmax(0,1fr); gap:14px; align-items:baseline; }
+        .cheat-key { max-width:none; }
+        .cheat-val { text-align:left; }
+        /* ── MOBILE FIX: tablet: replay hero cards (apply_mobile_fixes.py) ── */
+        @media(max-width:960px){ .hero-cards { max-width:none; } }
+            .tx-time { font-weight:400; color:var(--t50); letter-spacing:0; margin-left:6px; font-variant-numeric:tabular-nums; }
+    </style>
+</head>
+<body>
+<div class="amb amb-1"></div>
+<div class="amb amb-2"></div>
+
+<!-- NAV -->
+<nav id="nav">
+    <div class="nav-logos"><a href="../" class="brand" aria-label="Mila Penn Chazak"><img src="../mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
+    <div class="nav-badge">December 7, 2026 &middot; Replay</div>
+    <a href="../#contact" class="nav-cta">Get Started</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+        <div class="hero-left">
+            <div class="rec-badge"><span class="rec-dot"></span> Cost Segregation Explained &middot; Replay</div>
+            <h1 class="hero-title">The tax break<br><em>hiding in your rental.</em></h1>
+            <p class="hero-sub">The full replay and notes from our December 7 webinar. Dana Udumulla of Cost Recovery Experts showed how a cost segregation study moves years of write-offs into the first year. She also covered look-back studies and recapture, then answered twelve questions live.</p>
+            <div class="hero-meta">
+                <div class="hero-meta-pill">📅 December 7, 2026</div>
+                <div class="hero-meta-pill">Dana Udumulla &middot; Cost Recovery Experts</div>
+                <div class="hero-meta-pill">Hosted by Mila Penn Chazak</div>
+            </div>
+            <div class="hero-ctas">
+                <a href="#video" class="btn btn-orange">Watch the Replay</a>
+                <a href="#qa" class="btn btn-primary">Jump to the Q&amp;A</a>
+            </div>
+        </div>
+        <div class="hero-cards">
+            <div class="hb-card hb-orange-card">
+                <span class="hb-lbl">Dana's Example</span>
+                <span class="hb-val"><span class="hb-accent">7.6x</span></span>
+                <span class="hb-sub">The year-one write-off with a study on a $500,000 rental</span>
+            </div>
+            <div class="hb-card hb-blue-card">
+                <span class="hb-lbl">A Real Case</span>
+                <span class="hb-val"><span class="hb-accent">28.6%</span></span>
+                <span class="hb-sub">Of a $350,000 home's building value in short-life parts</span>
+            </div>
+            <div class="hb-card hb-frost">
+                <span class="hb-lbl">Bonus Depreciation</span>
+                <span class="hb-val"><span class="hb-accent">100%</span></span>
+                <span class="hb-sub">Permanent for property acquired after January 19, 2025</span>
+            </div>
+            <div class="hb-card hb-navy-card">
+                <span class="hb-lbl">Live Q&amp;A</span>
+                <span class="hb-val"><span class="hb-accent">12</span> questions</span>
+                <span class="hb-sub">From our hosts and the audience</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section class="sec" id="video">
+    <div class="container">
+        <div class="sec-lbl fu">Cost Segregation Explained &middot; December 7, 2026</div>
+        <h2 class="sec-title fu">Watch the <em>full replay</em></h2>
+        <p class="sec-body fu" style="text-align:center;max-width:720px;margin:0 auto 30px;">Dana shares her slides from the second minute. The Q&amp;A starts at 44:25.</p>
+        <div class="video-wrap fu">
+            <video id="replay" controls preload="metadata" poster="../thumbs/cost-segregation-replay.jpg">
+                <source src="https://pub-fb7596bf9b6d4fc6805c980aef6c6709.r2.dev/Cost-Segregation-Replay.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="framing fu">
+            <div class="framing-q">"It's <b>a timing game</b>."</div>
+            <div class="framing-sub">Dana came back to this all night. A study does not create new deductions. It moves them into the early years, when your money is worth more.</div>
+        </div>
+        <div class="sec-lbl fu" style="margin-top:46px;">Chapters</div>
+        <h3 class="sec-title fu" style="font-size:clamp(26px,3vw,36px);">Jump to a <em>chapter</em></h3>
+        <p class="sec-body fu" style="max-width:700px;">Thirty-three markers taken from the timed transcript. Click one and the player above jumps there.</p>
+        <div class="chap-grid">
+<a href="#video" class="chap fu" data-t="0"><span class="chap-t">0:00</span><span class="chap-body"><span class="chap-title">Welcome</span><span class="chap-sub">Dr. Kirk Campbell introduces Dana Udumulla of Cost Recovery Experts. Dana says why December is the time to talk about it.</span></span></a>
+<a href="#video" class="chap fu" data-t="162"><span class="chap-t">2:42</span><span class="chap-body"><span class="chap-title">What cost segregation is</span><span class="chap-sub">An IRS-approved strategy and not a loophole. Engineers do the study. Most CPAs use straight-line depreciation.</span></span></a>
+<a href="#video" class="chap fu" data-t="265"><span class="chap-t">4:25</span><span class="chap-body"><span class="chap-title">Splitting a building into parts</span><span class="chap-sub">Appliances and carpet in 5 years. Furniture in 7. Paving and landscaping in 15. The structure in 27.5 or 39.</span></span></a>
+<a href="#video" class="chap fu" data-t="356"><span class="chap-t">5:56</span><span class="chap-body"><span class="chap-title">A timing game</span><span class="chap-sub">A study does not create new deductions. It moves them into the early years.</span></span></a>
+<a href="#video" class="chap fu" data-t="418"><span class="chap-t">6:58</span><span class="chap-body"><span class="chap-title">Bonus depreciation at 100%</span><span class="chap-sub">The Big Beautiful Bill made it permanent for property acquired and placed in service after January 19, 2025.</span></span></a>
+<a href="#video" class="chap fu" data-t="577"><span class="chap-t">9:37</span><span class="chap-body"><span class="chap-title">Bought versus placed in service</span><span class="chap-sub">A rental is placed in service when it is ready to rent. That date decides the tax year.</span></span></a>
+<a href="#video" class="chap fu" data-t="634"><span class="chap-t">10:34</span><span class="chap-body"><span class="chap-title">Example: a $500,000 rental</span><span class="chap-sub">Start with the land. Land values in California and Houston show why it matters.</span></span></a>
+<a href="#video" class="chap fu" data-t="751"><span class="chap-t">12:31</span><span class="chap-body"><span class="chap-title">Year one with a study and without</span><span class="chap-sub">About $14,500 without one. About $110,000 with one. The study cost $1,500.</span></span></a>
+<a href="#video" class="chap fu" data-t="909"><span class="chap-t">15:09</span><span class="chap-body"><span class="chap-title">Is my rental too small?</span><span class="chap-sub">A real $350,000 house had $85,000 in short-life parts. The smallest study was a $100,000 property.</span></span></a>
+<a href="#video" class="chap fu" data-t="1031"><span class="chap-t">17:11</span><span class="chap-body"><span class="chap-title">Q&amp;A: only for recent purchases?</span><span class="chap-sub">Bought after January 19, 2025? Do a study. Before that a look-back study can still pay.</span></span></a>
+<a href="#video" class="chap fu" data-t="1110"><span class="chap-t">18:30</span><span class="chap-body"><span class="chap-title">Bought years ago: look-back studies</span><span class="chap-sub">Check your depreciation schedule for SL. Form 3115 catches up missed depreciation in one year.</span></span></a>
+<a href="#video" class="chap fu" data-t="1348"><span class="chap-t">22:28</span><span class="chap-body"><span class="chap-title">Can it offset my W-2?</span><span class="chap-sub">Rental losses are usually passive. They offset passive income and carry forward.</span></span></a>
+<a href="#video" class="chap fu" data-t="1447"><span class="chap-t">24:07</span><span class="chap-body"><span class="chap-title">Real estate professional status</span><span class="chap-sub">750 hours in real estate. A spouse can qualify.</span></span></a>
+<a href="#video" class="chap fu" data-t="1610"><span class="chap-t">26:50</span><span class="chap-body"><span class="chap-title">The short-term rental route</span><span class="chap-sub">Stays under seven days plus your own hours can make the losses non-passive. Keep records.</span></span></a>
+<a href="#video" class="chap fu" data-t="1744"><span class="chap-t">29:04</span><span class="chap-body"><span class="chap-title">Audit risk</span><span class="chap-sub">A study is not a red flag. A bad one is. Use an engineering-based firm.</span></span></a>
+<a href="#video" class="chap fu" data-t="1838"><span class="chap-t">30:38</span><span class="chap-body"><span class="chap-title">Work with your CPA</span><span class="chap-sub">Do not worry about the cost of the study. Worry about its quality.</span></span></a>
+<a href="#video" class="chap fu" data-t="1917"><span class="chap-t">31:57</span><span class="chap-body"><span class="chap-title">Q&amp;A: short-term rental losses</span><span class="chap-sub">Only the short-term rental&#x27;s losses become non-passive. For a REP all of them do.</span></span></a>
+<a href="#video" class="chap fu" data-t="2012"><span class="chap-t">33:32</span><span class="chap-body"><span class="chap-title">Q&amp;A: the REP full-time test</span><span class="chap-sub">Real estate must be your full-time job. You still have to take part in the properties.</span></span></a>
+<a href="#video" class="chap fu" data-t="2084"><span class="chap-t">34:44</span><span class="chap-body"><span class="chap-title">Recapture: the big bad wolf</span><span class="chap-sub">$100,000 today against $25,000 in five years. Would you take it?</span></span></a>
+<a href="#video" class="chap fu" data-t="2251"><span class="chap-t">37:31</span><span class="chap-body"><span class="chap-title">Softening recapture</span><span class="chap-sub">A 1031 exchange defers it. Dana&#x27;s firm is testing a second study at the sale.</span></span></a>
+<a href="#video" class="chap fu" data-t="2448"><span class="chap-t">40:48</span><span class="chap-body"><span class="chap-title">Your December checklist</span><span class="chap-sub">Place a purchase in service by December 31. Gather invoices. Ask for your depreciation schedule.</span></span></a>
+<a href="#video" class="chap fu" data-t="2581"><span class="chap-t">43:01</span><span class="chap-body"><span class="chap-title">How a feasibility review works</span><span class="chap-sub">What to send Dana&#x27;s team. Then her contact details and QR code.</span></span></a>
+<a href="#video" class="chap fu" data-t="2665"><span class="chap-t">44:25</span><span class="chap-body"><span class="chap-title">Q&amp;A: renting your home to yourself</span><span class="chap-sub">No. But a room or garage rented as an Airbnb can count.</span></span></a>
+<a href="#video" class="chap fu" data-t="2728"><span class="chap-t">45:28</span><span class="chap-body"><span class="chap-title">Q&amp;A: investing as an LP</span><span class="chap-sub">Multifamily gives LPs the depreciation without the hassle. For most LPs it is passive.</span></span></a>
+<a href="#video" class="chap fu" data-t="2828"><span class="chap-t">47:08</span><span class="chap-body"><span class="chap-title">Q&amp;A: K-1 losses and your rentals</span><span class="chap-sub">Passive losses from a fund can offset passive rental income.</span></span></a>
+<a href="#video" class="chap fu" data-t="2888"><span class="chap-t">48:08</span><span class="chap-body"><span class="chap-title">Q&amp;A: a rental bought in 2017</span><span class="chap-sub">Still worth a feasibility study. About 17 years are left on the schedule.</span></span></a>
+<a href="#video" class="chap fu" data-t="2959"><span class="chap-t">49:19</span><span class="chap-body"><span class="chap-title">Q&amp;A: inherited property</span><span class="chap-sub">A step-up in basis. Usually worth a study.</span></span></a>
+<a href="#video" class="chap fu" data-t="3028"><span class="chap-t">50:28</span><span class="chap-body"><span class="chap-title">Q&amp;A: unused LP losses at the sale</span><span class="chap-sub">They unlock when the property sells and offset the recapture.</span></span></a>
+<a href="#video" class="chap fu" data-t="3176"><span class="chap-t">52:56</span><span class="chap-body"><span class="chap-title">Q&amp;A: portfolio income and timing</span><span class="chap-sub">Passive losses do not offset portfolio income. Most clients do the study in year one.</span></span></a>
+<a href="#video" class="chap fu" data-t="3332"><span class="chap-t">55:32</span><span class="chap-body"><span class="chap-title">Q&amp;A: deadlines and extensions</span><span class="chap-sub">Buy by December 31. The study can follow up to an October 15 extension.</span></span></a>
+<a href="#video" class="chap fu" data-t="3641"><span class="chap-t">60:41</span><span class="chap-body"><span class="chap-title">Q&amp;A: rentals held 20 years</span><span class="chap-sub">Start with the depreciation schedule. You are the boss of your CPA.</span></span></a>
+<a href="#video" class="chap fu" data-t="3792"><span class="chap-t">63:12</span><span class="chap-body"><span class="chap-title">Single-family homes qualify</span><span class="chap-sub">Addie on CPAs who say they do not. Dana says you can do it all day.</span></span></a>
+<a href="#video" class="chap fu" data-t="3848"><span class="chap-t">64:08</span><span class="chap-body"><span class="chap-title">Closing from Dr. Kirk Campbell</span><span class="chap-sub">Reach out to Dana&#x27;s team. Kirk on sharing tax benefits with investors.</span></span></a>
+        </div>
+    </div>
+</section>
+
+<!-- SPEAKER -->
+<section class="sec" style="background:var(--bg-sec);padding-top:64px;">
+    <div class="container">
+        <div class="sec-lbl fu">Your Guest</div>
+        <h2 class="sec-title fu">Dana <em>Udumulla</em></h2>
+        <div class="spk-wrap fu">
+            <img src="../dana-udumulla-web.jpg" alt="Dana Udumulla" class="spk-photo" width="600" height="600">
+            <div>
+                <div class="spk-name">Dana Udumulla</div>
+                <div class="spk-role">Managing Partner, Strategy &amp; Operations &middot; Cost Recovery Experts</div>
+                <p class="spk-bio">Dana is a managing partner at Cost Recovery Experts. The firm does engineering-based cost segregation studies for property owners across the United States. Dana leads its strategy and operations.</p>
+                <p class="spk-bio">Before that she was Head of Strategic Relations at Madison Trust Company, a self-directed IRA custodian. She holds a master's degree in finance and the Certified IRA Services Professional designation. She also founded Alternative Investor Insights.</p>
+                <div class="spk-contact">
+                    <a href="../events/cost-segregation/">About the event</a>
+                    <a href="https://cre-us.org/feasibility-review" target="_blank" rel="noopener">Dana's feasibility review</a>
+                </div>
+            </div>
+        </div>
+        <div class="sec-lbl fu" style="margin-top:46px;">Mila Penn Chazak</div>
+        <div class="panel-grid">
+            <div class="panel-card fu"><img src="../Kirk-web.jpg" alt="Dr. Kirk A. Campbell" width="620" height="620"><div><div class="panel-name">Dr. Kirk A. Campbell</div><div class="panel-role">Host &middot; Founding Principal</div></div></div>
+            <div class="panel-card fu"><img src="../JClaude-web.jpg" alt="J. Claude Mouaffi" width="620" height="620"><div><div class="panel-name">J. Claude Mouaffi</div><div class="panel-role">Founding Principal</div></div></div>
+            <div class="panel-card fu"><img src="../Rosanmi-web.jpg" alt="Rosanmi M. Campbell" width="620" height="620"><div><div class="panel-name">Rosanmi M. Campbell</div><div class="panel-role">Founding Principal</div></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- WHAT DANA SHARED -->
+<section class="sec">
+    <div class="container">
+        <div class="sec-lbl fu">The Playbook</div>
+        <h2 class="sec-title fu">What Dana <em>shared</em></h2>
+        <p class="sec-body fu" style="max-width:700px;">Dana walked through how a study works and who can use it. These are her main points in the order she made them.</p>
+        <div class="reasons-grid">
+            <div class="reason-card fu">
+                <div class="reason-num">01</div>
+                <div class="reason-title">A building is many parts</div>
+                <div class="reason-body">In a study engineers sort a property into parts. Appliances and lights and carpet are written off over five years. Furniture and some fixtures take seven. Paving and landscaping take fifteen. Only the structure of a rental waits 27.5 years. Land is never written off.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">02</div>
+                <div class="reason-title">It is a timing game</div>
+                <div class="reason-body">A study does not create new deductions. A $400,000 building is still $400,000 of write-offs. The study moves more of it into the first years. Dana's point is that a dollar today is worth more than a dollar in 27.5 years.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">03</div>
+                <div class="reason-title">Bonus depreciation is 100% again</div>
+                <div class="reason-body">The Big Beautiful Bill made 100% bonus depreciation permanent. It covers property acquired and placed in service after January 19, 2025. The short-life parts can then be written off in year one. A rental is placed in service when it is ready to rent.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">04</div>
+                <div class="reason-title">No rental is too small</div>
+                <div class="reason-body">Some CPAs say a study only pays above $500,000. Dana showed a real $350,000 house. After the land it had $297,000 of building. Engineers found $85,000 in short-life parts. She put the first-year tax savings at about $27,000. Her firm's smallest study was a $100,000 property.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">05</div>
+                <div class="reason-title">It is rarely too late</div>
+                <div class="reason-body">A look-back study catches up depreciation you never took. Your CPA files Form 3115 and takes it all in one year. You do not amend old returns. Start with your depreciation schedule. If a column says SL you are on straight line.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">06</div>
+                <div class="reason-title">Know if your losses are passive</div>
+                <div class="reason-body">Rental losses are usually passive. They offset passive income but not your W-2. Unused losses carry forward. Two routes can change that. One is real estate professional status for you or your spouse. The other is a short-term rental you run yourself. Keep a record of your hours.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">07</div>
+                <div class="reason-title">A good study holds up</div>
+                <div class="reason-body">A study is not an audit red flag. A study that writes off 60% of the price in year one is. So is a two-page report with nothing behind it. Use an engineering-based firm that will stand behind its work. Bring your CPA in early.</div>
+            </div>
+            <div class="reason-card fu">
+                <div class="reason-num">08</div>
+                <div class="reason-title">Plan for recapture</div>
+                <div class="reason-body">Depreciation can be taxed back when you sell. Dana asked if you would take $100,000 today and pay back $25,000 in five years. A 1031 exchange can defer it. Her firm is also testing a second study at the time of sale.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item"><div class="stat-num">$96K</div><div class="stat-lbl">More written off in year one in Dana's $500,000 example</div></div>
+            <div class="stat-item"><div class="stat-num">$1,500</div><div class="stat-lbl">Her firm's fee for a study on that home, she said</div></div>
+            <div class="stat-item"><div class="stat-num">750</div><div class="stat-lbl">Hours a year for real estate professional status</div></div>
+            <div class="stat-item"><div class="stat-num">Dec 31</div><div class="stat-lbl">The date a rental must be in service to count for 2026</div></div>
+        </div>
+    </div>
+</div>
+
+<!-- Q&A -->
+<section class="sec" id="qa" style="background:var(--bg-sec);">
+    <div class="container">
+        <div class="sec-lbl fu">Live Q&amp;A &middot; December 7, 2026</div>
+        <h2 class="sec-title fu">Every question. <em>Every answer.</em></h2>
+        <p class="sec-body fu" style="margin-bottom:40px;">The questions put to Dana during the live session. They are summarized for clarity. This is education and not tax or legal or investment advice. Confirm the details for your own situation with your CPA.</p>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Is cost segregation more effective for recently bought properties?</div>
+            <div class="qa-asker">Asked in the chat and read out by Dr. Kirk Campbell</div>
+            <div class="qa-answer"><div class="qa-text">It depends on the property. If you bought after January 19, 2025 Dana's advice was to do a study. For older purchases she starts with a feasibility check because bonus depreciation was lower then. One client bought in 2024 and placed the home in service in 2025. At 40% bonus he still got about $55,000 in deductions. Studies can reach back 10 or 15 years.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">With a short-term rental can I combine those losses with my other investments against my active income?</div>
+            <div class="qa-asker">Asked by Dr. Kirk Campbell</div>
+            <div class="qa-answer"><div class="qa-text">Only the short-term rental's losses become non-passive. Your other properties stay passive. Their losses still offset only passive income. A real estate professional is different. For a REP every property counts as non-passive. Kirk added that the hosts are not CPAs and the session is education.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Is there more to real estate professional status than 750 hours?</div>
+            <div class="qa-asker">Asked by Addie Agarwal</div>
+            <div class="qa-answer"><div class="qa-text">Yes. Real estate has to be your full-time job. A full-time W-2 job rules you out. You also have to take part in the properties you depreciate. Handing everything to a property manager does not work.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Can I lease my own home back to myself and use a study on it?</div>
+            <div class="qa-asker">Asked by Addie Agarwal</div>
+            <div class="qa-answer"><div class="qa-text">No. But part of a home can count. Dana has seen a room or a garage turned into an Airbnb. That share of the house can go into a study.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Is multifamily easier? You invest and someone else manages.</div>
+            <div class="qa-asker">Asked by Addie Agarwal</div>
+            <div class="qa-answer"><div class="qa-text">Dana agreed. An LP owns a share of the property and gets the depreciation when the GP passes it through. There are no hours to log. The catch is that K-1 losses are passive for most LPs. They offset passive income and not your W-2. For an investor with many K-1s that can offset a lot of passive income. <em>"Multifamily is really perfect for people who don't want to have the hassle."</em></div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Can passive losses from a multifamily K-1 offset the income from my own rentals?</div>
+            <div class="qa-asker">Asked by Dr. Kirk Campbell</div>
+            <div class="qa-answer"><div class="qa-text">Yes. Rental income is passive. So passive losses from a fund can offset it. Dana said that raises the investor's internal rate of return.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">I bought a rental in 2017 and never had a study. Is it too late?</div>
+            <div class="qa-asker">Asked by Dr. Kirk Campbell</div>
+            <div class="qa-answer"><div class="qa-text">Start with a feasibility study. About 17 years are left on the schedule. So there is likely something to catch up. Dana's team only needs the depreciation schedule to begin.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Is a study worth doing on an inherited property?</div>
+            <div class="qa-asker">Asked in the chat and read out by Dr. Kirk Campbell</div>
+            <div class="qa-answer"><div class="qa-text">Usually yes. An heir gets a step-up in basis. The study splits the land from what can be depreciated. It also checks whether an earlier study was done. <em>"Typically, inherited property, 100% worth doing a cost segregation study."</em></div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">As an LP, what happens to passive losses I never used when the property sells?</div>
+            <div class="qa-asker">Asked live by an attendee</div>
+            <div class="qa-answer"><div class="qa-text">They wait for the sale. Then they unlock and offset the depreciation recapture. Dana said that often zeroes it out. She added that a GP who passes losses through to LPs is doing something right.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">Do passive losses offset short-term capital gains from public investments? And is year one the best time for a study?</div>
+            <div class="qa-asker">Asked live by an attendee</div>
+            <div class="qa-answer"><div class="qa-text">No. Passive losses do not offset portfolio income or gains from public investing. They can offset passive income from other private investments. On timing Dana said it depends on your tax picture. Most clients do the study in year one. What they cannot use carries forward.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">If I file an extension do I have until October to get a study done?</div>
+            <div class="qa-asker">Asked by Dr. Kirk Campbell</div>
+            <div class="qa-answer"><div class="qa-text">Yes. The property must be bought and placed in service by December 31. The study can follow in January or later. On an extension you have until October 15. Dana urged everyone to go early so the CPA has time to review it.</div></div>
+        </div>
+
+        <div class="qa-item fu">
+            <div class="qa-question">I have held rentals for over 20 years and one is paid off. Is it worth raising with my CPA?</div>
+            <div class="qa-asker">Asked live by an attendee</div>
+            <div class="qa-answer"><div class="qa-text">Get the depreciation schedule first. It shows how much depreciation is left. A paid-off loan does not matter. The recovery period does. Kirk suggested a feasibility check with Dana's team before you take it to your CPA. <em>"Never forget you are the boss of the CPA, not the other way around."</em></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CHEAT SHEET -->
+<section class="sec">
+    <div class="container">
+        <div class="sec-lbl fu">Single-Page Summary</div>
+        <h2 class="sec-title fu">Cost segregation <em>cheat sheet</em></h2>
+        <p class="sec-body fu" style="max-width:700px;">The schedules and rules and the December to-do list in one place. They are Dana's rules of thumb as she shared them live. Your CPA applies them to your case.</p>
+        <div class="cheat-grid">
+            <div class="cheat-card fu">
+                <div class="cheat-card-title">How Long Each Part Takes</div>
+                <div class="cheat-row"><span class="cheat-key">Appliances, lights, carpet</span><span class="cheat-val">5 years</span></div>
+                <div class="cheat-row"><span class="cheat-key">Furniture, some fixtures</span><span class="cheat-val">7 years</span></div>
+                <div class="cheat-row"><span class="cheat-key">Paving, parking, landscaping</span><span class="cheat-val">15 years</span></div>
+                <div class="cheat-row"><span class="cheat-key">A rental home or apartment building</span><span class="cheat-val">27.5 years</span></div>
+                <div class="cheat-row"><span class="cheat-key">A commercial building</span><span class="cheat-val">39 years</span></div>
+                <div class="cheat-row"><span class="cheat-key">Land</span><span class="cheat-val">never</span></div>
+            </div>
+            <div class="cheat-card fu">
+                <div class="cheat-card-title">Who Can Use the Loss Against a W-2</div>
+                <div class="cheat-row"><span class="cheat-key">You use a property manager</span><span class="cheat-val">passive, against passive income only</span></div>
+                <div class="cheat-row"><span class="cheat-key">Losses you cannot use</span><span class="cheat-val">carry forward</span></div>
+                <div class="cheat-row"><span class="cheat-key">You or your spouse is a REP</span><span class="cheat-val">non-passive, 750+ hours, full time</span></div>
+                <div class="cheat-row"><span class="cheat-key">You run a short-term rental</span><span class="cheat-val">non-passive for that rental</span></div>
+                <div class="cheat-row"><span class="cheat-key">You are an LP in a deal</span><span class="cheat-val">passive, released at the sale</span></div>
+                <div class="cheat-row"><span class="cheat-key">Either way</span><span class="cheat-val">keep a record of your hours</span></div>
+            </div>
+            <div class="cheat-card fu">
+                <div class="cheat-card-title">Before December 31</div>
+                <div class="cheat-row"><span class="cheat-key">Review</span><span class="cheat-val">the rentals you already own</span></div>
+                <div class="cheat-row"><span class="cheat-key">Buying?</span><span class="cheat-val">place it in service by Dec 31</span></div>
+                <div class="cheat-row"><span class="cheat-key">Gather</span><span class="cheat-val">closing statements and every invoice</span></div>
+                <div class="cheat-row"><span class="cheat-key">Ask your CPA for</span><span class="cheat-val">your depreciation schedule</span></div>
+                <div class="cheat-row"><span class="cheat-key">Look for "SL"</span><span class="cheat-val">it means straight line</span></div>
+                <div class="cheat-row"><span class="cheat-key">The study itself</span><span class="cheat-val">can follow, up to your filing deadline</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- QUOTES -->
+<section class="sec" style="background:var(--bg-sec);">
+    <div class="container">
+        <div class="sec-lbl fu">Direct from the Session</div>
+        <h2 class="sec-title fu">Lines worth <em>remembering</em></h2>
+        <div class="quotes-grid">
+            <div class="quote-card fu">
+                <div class="quote-text">"Cost segregation does not create new deduction."</div>
+                <div class="quote-attr">Dana Udumulla</div>
+            </div>
+            <div class="quote-card fu">
+                <div class="quote-text">"Never think your property is ever too small."</div>
+                <div class="quote-attr">Dana Udumulla</div>
+            </div>
+            <div class="quote-card fu">
+                <div class="quote-text">"You and your CPA must be best friends."</div>
+                <div class="quote-attr">Dana Udumulla</div>
+            </div>
+            <div class="quote-card fu">
+                <div class="quote-text">"Don't worry about the cost of the study. Worry about the quality of the study."</div>
+                <div class="quote-attr">Dana Udumulla</div>
+            </div>
+            <div class="quote-card fu">
+                <div class="quote-text">"You don't know what you don't know."</div>
+                <div class="quote-attr">Dr. Kirk Campbell</div>
+            </div>
+            <div class="quote-card fu">
+                <div class="quote-text">"There could be a lot of money that you're leaving on the table."</div>
+                <div class="quote-attr">Dr. Kirk Campbell</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PUTTING IT TO WORK -->
+<section class="sec">
+    <div class="container">
+        <div class="sec-lbl fu">Putting It to Work</div>
+        <h2 class="sec-title fu">Where this meets <em>Mila Penn Chazak</em></h2>
+        <div class="tiein fu">
+            <h3>Multifamily brings the depreciation without the hours.</h3>
+            <p>Dana explained that an LP in a multifamily deal can share in the depreciation without managing anything. Kirk closed by saying Mila Penn Chazak shares the tax benefits with its investors. For most LPs those losses are passive. They offset passive income and are released when the property sells.</p>
+            <p>Harmony Grove is closed, so nothing on this page is an offer. When the next opportunity opens our community hears first.</p>
+            <div class="ctas">
+                <a href="../#contact" class="btn btn-orange">Get Started</a>
+                <a href="../events/#replays" class="btn btn-ghost">More replays &rarr;</a>
+            </div>
+        </div>
+        <div class="offer fu">
+            <div><div class="offer-lbl">From Dana</div><div class="offer-code">Feasibility</div></div>
+            <p>Dana's team will look at a rental and estimate what a study could find before you commit. Have the address and purchase price ready. Add the date it went into service and any improvements. <a href="https://cre-us.org/feasibility-review" target="_blank" rel="noopener">Request a feasibility review</a> on the Cost Recovery Experts site. Cost Recovery Experts is independent of Mila Penn Chazak.</p>
+        </div>
+        <div class="offer fu">
+            <div><div class="offer-lbl">Keep learning</div><div class="offer-code">Tax Strategy</div></div>
+            <p>Our June briefing with Kim Hopkins, EA covers more ways physicians lower their tax bill. <a href="../tax-replay/">Watch the tax replay</a> or browse the <a href="../knowledge-base/">knowledge base</a>.</p>
+        </div>
+    </div>
+</section>
+
+<!-- TRANSCRIPT -->
+<section class="sec" id="transcript" style="background:var(--bg-sec);padding-top:64px;">
+    <div class="container">
+        <div class="sec-lbl fu">Read Along</div>
+        <h2 class="sec-title fu">Full <em>transcript</em></h2>
+        <p class="sec-body fu" style="max-width:700px;">Made from the session audio and checked against Zoom's captions. Names and terms are fixed and filler words are removed. Short replies and the screen-share setup are left out. Nothing is rewritten. Attendees are not named. Each turn shows its time in the replay.</p>
+        <details class="tx-wrap fu">
+            <summary class="tx-toggle">Read the full transcript</summary>
+            <div class="tx-body">
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">0:00</span></div><p>All right, good evening again, everyone. My name&#x27;s Dr. Kirk Campbell. My partner Claude Mouaffi and I are from Mila Penn Chazak. We&#x27;re really excited to have you join us for our monthly educational series tonight. We&#x27;re really fortunate to have Dana Udumulla with us. She&#x27;s a managing partner for CRE, Cost Recovery Experts, which is one of the leading, if not the leading, cost segregation study companies in the U.S., if not the world. She&#x27;s going to share a lot of really high-level information with us. Those who may own single-family properties, there are a lot of things that you could be doing with that. Those who invest in multifamily there are a lot of great benefits there as well. So without further ado, I&#x27;m going to introduce Dana.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">1:00</span></div><p>Thank you so much, Dr. Campbell. And before we begin, I just wanted to thank you, Claude, Addie, and Rebekah for giving me the opportunity to jump on board because this, like I said before, this is one of my favorite topics. And I think such an underrated topic that not a lot of us, especially real estate investors, talk about. Having the opportunity to do so and actually have a discussion, especially before December 31st, is very valuable. So today we&#x27;re going to talk about cost segregation and really the tax breaks hiding in your rentals. And believe it or not, I think me and my partners, we have seen so many clients not even knowing they have rental portfolios, not just one or two, multiple, but they still don&#x27;t know what cost segregation is.</p><p>And even if they do know what cost segregation is, they&#x27;re not using the right professionals to get the maximum amount of depreciation. So today let&#x27;s break down what cost segregation is. Go through some examples, some case studies on how does cost segregation look. The do&#x27;s and the don&#x27;ts, as well as, of course, depreciation recapture. Everyone&#x27;s most feared word. We&#x27;re going to get the fear out of it and we&#x27;re really going to understand what depreciation recapture is. So basics first. Really, what is cost segregation? A lot of people think that this is just a tax loophole or a legal loophole. It really isn&#x27;t. Cost segregation is an IRS approved tax strategy that is just not well known.</p><p>It&#x27;s been there for decades. But people don&#x27;t utilize it because CPAs cannot do a cost segregation studies. Typically, you have to hire an engineering from a team of engineers that are experts in cost segregation to conduct a cost segregation study. Typically, a CPA or an accountant, they do straight line depreciation, which is basically they take the property, let&#x27;s say $500,000, right? They deduct the land because land doesn&#x27;t depreciate. And then they use that property, the remainder, the $400,000, and they divide it equally across the lifespan of the asset. So the lifespan of the asset is what the IRS deems that the asset should be depreciated over.</p><p>For residential property, single family, multifamily, 27 and a half years. For commercial, right, we&#x27;re talking retail, industrial, 39 years. So that $400,000, like say it&#x27;s residential, gets divided across 27 and a half years. Every year you get $5,000, $6,000, $7,000 of depreciation write-off, which is not bad. But if you think about the dollar, right, a dollar is going to be more valuable to you today than in 27 and a half years. So essentially, dividing your property across 27 and a half years, you&#x27;re losing the benefits. This is where cost segregation comes in. It is exactly what the term means. And I love that, right, because we are segregating the costs of a property.</p><p>The building itself, if you take a look at it&#x27;s not just a roof and walls, right? We have cabinets, we have sinks, we have lights, furniture, fixture. There&#x27;s a lot of things within a building. So what cost segregation does is a team of engineers goes in. They analyze the whole property. And they say, all right, so appliances, lights, carpeting, they depreciate over five years, not 27 and a half. Equipment, furniture, certain fixtures, they depreciate over seven years. Anything outside, landscape, parking, pavements, they depreciate 15. And the building itself, the structure, the roof, that&#x27;s the 27 and a half or 39 years. They segregate these different assets within a building onto these different recovery periods.</p><p>Five, seven, 15, 27 and a half and 39 years. Now, what does this really do for us? What it really does for us is now you have the opportunity to do what we call accelerate depreciation. So here you can see you have some at 27 and a half years, right? But then you have some in five, seven, 15. So the assets in five, seven, 15, you&#x27;re writing it off or deducting it against your taxes much earlier than waiting for 27 and a half years. First, it&#x27;s a timing game, cost segregation. Cost segregation does not create new deduction, guys, and I get this a lot. People assume cost segregation will give you new depreciation.</p><p>It doesn&#x27;t. It&#x27;s still that same, if it&#x27;s that $500,000 example, it&#x27;s still the same $400,000 base that you have. We&#x27;re just giving you the ability to get depreciation much early on. So you&#x27;re getting bigger deductions in the first few years than in the later years. And I think that&#x27;s what&#x27;s really most important. So for single family, multifamily, right? And I love when we do cost segregations for single family and multifamily. One, they&#x27;re very simple. They&#x27;re straightforward to do. Two, there&#x27;s a lot of assets that we can depreciate in them, right? The sinks, the kitchen, the bathrooms. It&#x27;s a phenomenal opportunity for cost segregation. So accelerated versus timing versus these are the same deductions we&#x27;re giving you much earlier.</p><p>Then came the Big Beautiful Bill. So bonus depreciation. Again, a lot of clients have the same misconception. They think accelerated depreciation is same as bonus depreciation. It is not. And we always like to clarify that. Accelerated depreciation is what I discussed earlier. Now, bonus depreciation is in tax law, in the tax regulation. We now have the ability. Now, all those shorter recovery periods, which is assets in 5, 7, 15 years, you could potentially take either 100% or a different percentage of the entire value in the first year you placed it into service. That&#x27;s what bonus depreciation is, where you&#x27;re taking more of the shorter lifespan depreciation in the first year.</p><p>Now, what you can see is prior to the Big Beautiful Bill, it was getting phase-down. Between 2018, 2022, it was 100%. 23, 80, 60. And then 2025, up until January 19th, it was 40%. But because of the Big Beautiful Bill, which was fantastic, really, for real estate investors, any property acquired and placed into service after January 19th of 2025 receives 100% bonus depreciation. And it is permanent. That means anything, let&#x27;s say out of the $400,000, $100,000 fell into 5, 7, and 15 years, you get to write that entire $100,000 off in year one. And that&#x27;s the importance of bonus depreciation. Because you&#x27;re getting a larger chunk of depreciation in the first few years.</p><p>And that means for you&#x27;re reducing your taxes, and you&#x27;re not paying the IRS as much taxes anymore, right? So if you earned a million dollars, right, like say, and you get $100,000 of depreciation in year one, now it&#x27;s $900,000, right? If you had multiple properties, and you have about $500,000 of depreciation, you&#x27;re cutting your tax bill by half. So that is cash flow in your hand. That&#x27;s cash flow for you to buy another property. That&#x27;s cash flow for you to invest. But you have that freedom now to compound your cash. So that&#x27;s important. And again, like I said, your cash is more valuable in your hand today than in 27 and a half years, right?</p><p>So that&#x27;s why the bonus depreciation, 100% bonus depreciation has made such a big noise. And it&#x27;s also important that you understand the years placed, you purchased versus you&#x27;re placed into services different. What we mean by the year placed into services, you might have purchased something in 2025, right? But it wasn&#x27;t ready to rent. There was construction happening, everything. In 2026, like say 2026 July is when it was first available for rent. It wasn&#x27;t rented, but it was available for rent. That means now it&#x27;s placed into service. July of 2026 is the year that the date that you were eligible for placed into service. Therefore, now you&#x27;re eligible for cost segregation, depreciation, and bonus depreciation.</p><p>So always understand that placed into service, purchase year and date, very important, especially when you&#x27;re talking to your cost seg professionals, when you&#x27;re talking to your CPA. So we have two examples today. And I love examples because I think the more case studies we can do, the better it is for us to understand. So going back to my $500,000 property, right? And I have another example as well. That one is also a real life case study. But let&#x27;s start with the $500,000 property. Single family, multifamily, doesn&#x27;t matter. We deduct the land. Land is not depreciating. I do want to mention something. If anyone is interested in buying properties in California, please check your land values because Californian land values are insane.</p><p>I have a client right now. It&#x27;s about the property was purchased for about $1.2 million. $900,000 is the land value. Yep. It is insane California land values. So please check land values as well, guys, when you&#x27;re looking at your property. I can&#x27;t emphasize this enough. And then I have a property in Houston was bought for like a million and change. And the land value is $50,000. Like night and day, right? Night and day. But land value plays such an important role because the higher the land value, lower the amount we can depreciate. Lower the land value, higher the amount we can depreciate. So in this case, land value is $100,000.</p><p>So your depreciation basis is $400,000. Now, after the engineers have done their analysis, they&#x27;ve realized there&#x27;s $100,000 of shorter life assets. That is the assets in five, seven, 15 years in this property. And the remaining building is $300,000. I&#x27;ll tell you right now, this is conservative because this is very conservative. We can definitely go more aggressive on this example right now. So that&#x27;s a good thing. So just so you guys understand that there can be more depreciation than $100,000, right? Now, if you take a look at it, if you didn&#x27;t do a cost segregation study, you just did your traditional straight line. You&#x27;re only getting about $14,500 a year, right?</p><p>And that&#x27;s year one. And then every year for 27 and a half years, you&#x27;re getting $14,000. But if you did a cost segregation study, you&#x27;re getting about $110,000. So you&#x27;re getting the $100,000 from the shorter life assets plus another additional $10,000 from the depreciation of the building. So that&#x27;s $110,000. So the difference between doing a cost segregation study versus not doing a cost segregation study is $96,000 in accelerated depreciation. So I have clients. Sometimes they&#x27;re like, Dana, well, I don&#x27;t know if the cost is going to be enough. So I&#x27;ll tell you right now, for our firm, for a half a million dollar property residential, it&#x27;s only $1,500 to do the study.</p><p>So a $1,500 cost versus $96,000 you&#x27;re getting to reduce your taxable income versus $35,000 actually saved in taxes if you have a 37% tax bracket. At that point, guys, like your cost benefit analysis, like $1,500 for $35,000 in taxes, that is enormous, right? And that is why I always say cost segregation, it is a no-brainer when you think about it like that. But this $96,000 in year one is tremendous. Now, the rest of the years, you&#x27;re getting depreciation as well, because again, this is a question I always get, well, Dana, with a cost seg study, am I only getting depreciation for the year one and nothing else?</p><p>No, you&#x27;re getting depreciation for the rest of the years as well. But year two might not be $96,000. Year two might be $14,000 because the remainder of the building, right? Because you&#x27;re going to get the bigger deductions in year one. Now, if you can&#x27;t use all of this, like the $96,000, you&#x27;re not going to lose it. You get to carry this forward. So that means, let&#x27;s say you can only use $50,000 at the $96,000 this year for 2026 tax year. The other $46,000 gets carried forward until you use it. You do not lose it at any point, which is, again, fantastic. And you only need to do one cost segregation study typically unless you do major renovations afterwards.</p><p>I also get this question a lot. There has this misconception after speaking to like a ton of CPAs, I&#x27;ve realized. So they say, if you don&#x27;t have at least a half a million dollar property, don&#x27;t do a cost seg. It&#x27;s not worth it. I&#x27;ve had a CPA, multiple CPAs tell this to me. Oh, I don&#x27;t recommend cost segregation studies for my clients because it&#x27;s not worth it. They have such a small property. Their property purchase price is not worth it. In this case, this example, the house was $350,000. After the land was taken out, it was $297,000, which when we think about it, $297,000 seems like it&#x27;s not a lot.</p><p>But once we did, and this is a real life case study, by the way, once our engineers did the analysis, they realized this house, this single family house had so much improvements done. $85,000 of this house fell into five, seven and 15 years. That&#x27;s about 28.6% of the basis. That&#x27;s incredible. That&#x27;s $27,000 in tax savings in for the first year. So all that goes to show is get a feasibility study done, right? Get the first year, check what is your first year depreciation looking like? What is the depreciation basis for your property versus the land value? Then make an informed decision. Never think your property is ever too small.</p><p>I think the smallest property we have done was a $100,000 property. And even for that, the client was actually able to get significant deductions. So no property is too small. Always try to get that feasibility study and see how much can you get? Because if the economics is positive, then you&#x27;re leaving money on the table. You might as well do a cost segregation study.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">17:11</span></div><p>Hey, Dana, there&#x27;s a question in the chat. So is this more effective for recently bought properties?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">17:21</span></div><p>Great question. It all depends on the property. So if you buy the property after January 19th and 2025, do it. Like don&#x27;t even ask questions. Do a cost segregation study. For properties bought prior, we call them look back studies. Because of the phase-down, we would like to see. Let&#x27;s do a feasibility study and let&#x27;s see what&#x27;s the potential first year depreciation we can get and how the phase-down really affects it. Let me just go to that slide real quick again. In this case, like the phase-down. But I had a client that bought a property in 2024. They placed into service in 2025. So they&#x27;re eligible for 40% bonus depreciation.</p><p>He&#x27;s still getting about $55,000. So it&#x27;s not if recent or not so recent. Because you can do cost segs going back 10, 15 years even. It&#x27;s how much deductions are you actually getting because of the property? I hope that answered the question. That&#x27;s a great pivot actually to I bought my property years ago. Is it too late? It is never too late unless you&#x27;ve had the property for 27 and a half years. But we&#x27;ve done properties that clients have held for like 10, 15 years even. It wasn&#x27;t has a lot of depreciation, but they were able to catch up depreciation. So there is a technical term for this.</p><p>It&#x27;s called a look back study. So if it&#x27;s not a new property that you bought the year of, right? Like if anything bought prior to 2026 right now, we call it a look back study where we are going to go back to the year that you bought the property placed into service. And then see how much depreciation did you actually lose and catch up. We&#x27;re going to help you catch up on that depreciation. Because most likely if you bought the property two years ago and placed it into service two years ago, you have a depreciation schedule. If you have a depreciation schedule, your CPA or accountant is doing straight line depreciation.</p><p>If they tell you they&#x27;re doing cost segregation, I want you all to do me a favor. I want you all to take a look at the depreciation schedule. And on the right hand corner, there&#x27;s a column that will tell you SL. SL means straight line. Check if the SL is there. If it&#x27;s SL, it is not a cost segregation. So definitely take a look at that. I hope there are no CPAs in here, doctor, because I am really going off on them right now.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">20:07</span></div><p>No, I think this is important. We have to know. We got to check our CPAs. We don&#x27;t know. You don&#x27;t know what you don&#x27;t know.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">20:17</span></div><p>Exactly. I&#x27;m going to get some hate mail from some CPAs. But definitely check your depreciation schedules, because if it&#x27;s SL, that means you&#x27;re leaving depreciation on the table. SL is straight line depreciation. So then what we do is we conduct the cost segregation analysis like we will normally do. We provide the final report to you and your CPA and work with your CPA. So the CPA can file something called a Form 3115. It sounds complicated, but it really isn&#x27;t. It&#x27;ll basically saying we&#x27;re changing our accounting method from straight line to cost segregation. And it&#x27;s an automatic adjustment in the IRS. And you catch up all the depreciation that you might not have caught up in the last two years in that year that you&#x27;re filing for.</p><p>And you do not have to amend your previous tax returns, which is the best part, because nobody needs to go through that. You can just catch up all the depreciation in that year. And it&#x27;s not complicated. And I want to always tell this to clients. They feel like because of the terms, right, 3115, look back studies, 481(a) adjustments, it sounds complicated. It really is not. The cost segregation team will handle the full cost segregation. They&#x27;ll provide the final report to your CPA, and your CPA will handle everything. The CPA, if they need any assistance, we are happy to jump on, but everything is very straightforward.</p><p>We always prefer that CPAs ask us questions when it comes to look back studies so we can provide the proper information needed for it. But majority of the time, we are doing look back studies because a lot of people are coming back. And especially right now, it&#x27;s tax planning season December, right? They&#x27;re looking at their reports, and they&#x27;re like, what property do I already have that I don&#x27;t need to purchase? I can do a cost segregation on. And then we do a look back study. Or the other side is, well, I have a few more weeks left. Can I buy a property and place it into service before December 31st so that it actually qualifies for 2026?</p><p>So two things to think about. All right. Ooh, now this is my favorite one. Everyone has this question. Can cost segregation offset my W-2? The answer is yes. But there are some things that you need to meet, especially for professionals. I heard that this group is a lot of medical professionals, right? So there are a few rules here. If the criteria is met, then yes, the depreciation can be used to offset your W-2. Now, the first scenario is very traditional, which is basically you are a physician or a medical professional, and you might have a property management company handling your single family, multifamily is great.</p><p>Then the rental losses are passive, and passive cannot offset active. So your W-2 income is what we consider active income. But if you have any income coming from any K-1s or like rental income, that&#x27;s passive income. Passive losses typically only offset passive income. Now, any unused passive losses gets carried forward. So again, you&#x27;re not losing it. You&#x27;re just carrying it forward. But this traditional approach, what typically happens is you might have a million-dollar W-2 job. Your losses are not doing you any favors right now, right? Your depreciation is not doing you any favors. So some people might even think, then why do I have single family if it&#x27;s not for my net worth and having real estate?</p><p>Well, the good thing is there are strategies where you can have your single family homes and not only for having real estate, but also help offset it. The first scenario is called REP status, real estate professional status. Typically, if we were all in a room, I&#x27;ll actually ask you guys, is anyone have a spouse in real estate, right? A rep is if your spouse, they don&#x27;t necessarily need to be licensed, by the way. Again, another common misconception, people think you have to be a realtor, a broker. You don&#x27;t. You just need to have about over 750 hours of experience or activity in real estate. And if you are, you are considered a real estate professional.</p><p>And 750 hours in anything, right? Doing anything. You could be working, like managing your properties or furnishing your properties. I was actually having, I have a lot of conversations, as you guys can see. This was a conversation too today where a client asked me, Dana, I need to have 100 hours of material participation. Does me shopping for my furniture on Amazon count? Yes, it does. Because you are actually doing things for your rental property. So a lot of people get creative, especially if one spouse is a physician and the other spouse is a REP and they just completely handled the family&#x27;s real estate portfolio. That qualifies, right?</p><p>Now, what this does is that $100,000 now became non-passive because you&#x27;re a REP or your spouse is a REP. Now, you can offset it to your W-2. So let&#x27;s take an earlier example, right? Let&#x27;s say you earn half a million dollars this tax year. Your spouse is a REP, real estate professional status. You have $100,000 in depreciation. What the tax return will show is you earned $500,000. Depreciation is $100,000. So technically, you&#x27;re only going to be paying taxes for the $400,000. Now, I&#x27;ve had people, especially like syndicators, right? Multifamily, where they will completely cost seg, depreciate everything. So it completely offsets all the income and only negative income goes to the investors.</p><p>Or I&#x27;ve had situations where clients completely purchase like portfolios of single family, multifamily properties, depreciate it. And their depreciation is a million, even though they earned a half a million. And they&#x27;re in the negative. So they pay no taxes at all as well. So there&#x27;s a lot of ways if you really sit down and take a look at your real estate portfolio and then your tax profile, you can come up with some creative strategies to reduce your taxation. Third scenario might be the easiest, especially if you or your spouse is not a real estate professional. It&#x27;s short-term rentals. People call this a short-term rental loophole.</p><p>I don&#x27;t think it&#x27;s a loophole. This is, again, an approved strategy. But basically, you have your single families or your real estate portfolio, and you convert all of them to Airbnb. As long as the stay is less than seven days or more. And there is material participation, but it&#x27;s much less than the REP status. It&#x27;s like 100 hours. And again, everything counts, right? You taking the time to check on the Airbnb guest, taking the time to furnish it, having conversation about it. Thinking about it doesn&#x27;t. That is a question I always get to. You can&#x27;t prove thinking to the IRS, but anything else that you can record, that works.</p><p>But that will instantly make all of your depreciation non-passive. And we want our depreciation to be non-passive, guys, especially as W-2s. When our depreciation is non-passive, we can offset W-2 income in a heartbeat. And that is a game changer. So, these are the three scenarios. The first one, very traditional. It unfortunately doesn&#x27;t help a lot unless you have a lot of passive income. But the other two are something I always tell clients. Talk with your CPAs. Very, very important. How do you keep the records of material participation? We have AI now. We have Excel spreadsheets. Whatever it is, I have clients, they&#x27;ll keep it on Excel spreadsheet.</p><p>And at the year end, they just tally up the numbers. I have clients who use AI. They just speak to the AI about all the things that they are doing so that they have it. Because the IRS is not going to come knocking at your door. However, you want to keep the records year over year. If something does happen, you have the records fully. And when I say if something does happen is, if ever the IRS have an inquiry. That being said, IRS is really backed up right now. And it&#x27;s going to be backed up for a hot minute too. And then that is coming from insiders at the IRS.</p><p>Also, cost segregation is not a red flag that causes audits. Cost segregation is an approved tax strategy. So the IRS knows. What does cause a red flag is if your cost segregation is not done right. Now, I&#x27;ve had clients who call me to be like, Dana, this study told me, this firm told me, they can give me 60% depreciation on my property purchase value. That&#x27;s a red flag. 60% of the purchase value being a year one write-off. You&#x27;re telling me the building only has 5, 7, 15. That the building has nothing else structural. Now, that will cause a red flag. So does cost segregation increase your audit risk?</p><p>Not at all. But if you do a cost segregation incorrectly, it could increase your audit risk. And typically what we see is a lot of people doing these AI cost segregation studies where they can&#x27;t back the cost segregation study up. There is no documents. There is no cost summary analysis, division analysis. Nothing is there. They&#x27;re just getting two pages to give to the CPA, which we always say no. Always work with an engineering-based firm because they can not only provide you the proper information and documentation, they can back you up. And that&#x27;s important. If ever an audit does come, if the firm is not able to back you up, you&#x27;re going to be in a problem.</p><p>So there needs to be that backing up. Then CPA-ready reporting. We always like working with the CPA because here&#x27;s the thing. If the CPA doesn&#x27;t know what you&#x27;re doing with your finances, get rid of your CPA because like when it comes to your finances, you and your CPA must be best friends. I, before I make a purchase, I call my CPA. Can you write this off for me? All right, Kevin. Good. Thanks. All right. I&#x27;m making this purchase. Just my CPA knows more about what I&#x27;m doing financially than my husband. Like it is so important. So, and I always, for us, especially when with our reports, we work with the CPA because the CPA is the final seal of approval on getting you those depreciation.</p><p>And we want to ensure that your CPA knows, understands the study, can ask us the question so that they can actually do a good job with their tax returns. So things to look forward to in a good cost segregation study. Don&#x27;t worry about the cost of the study. Worry about the quality of the study and worry about if the team behind the study will back it up and will work with your CPA because that&#x27;s really what&#x27;s important. And the cost of the study itself is a write-off. And sometimes people forget that too.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">31:57</span></div><p>Hey, Dana, quick question. Sorry for cutting you off. So for scenario three, with people using the short term rental, quote unquote loophole, is the savings only applicable to that property? For example, let&#x27;s say you buy a million dollar property and there&#x27;s a $600,000 deduction that you could get. Is it, and you have another prop, you have other investments with other losses. Can you combine all of those losses to deduct from your active income or is it just a short term property itself? By the way, before you answer, we&#x27;re not CPAs, we&#x27;re not tax advisors. This is just for educational purposes.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">32:46</span></div><p>I love that you put the disclaimer, Dr. Campbell, because I was like, at some point I need to put that disclaimer. So great question. Yes, because anything that doesn&#x27;t qualify meet these criteria becomes still passive income, right? So it can only offset, sorry, passive losses. So passive losses can only offset passive income. But if, now, if you&#x27;re a REP, just FYI, short term, long term, doesn&#x27;t matter. Everything, all of your properties qualify as non-passive. But the short term, if you&#x27;re only short term, then that can only the short term can offset your active income. The other properties that are not short term are still going to be considered passive.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">33:29</span></div><p>Excellent. That&#x27;s what I thought. Thank you.</p></div>
+<div class="tx-turn"><div class="tx-spk">Addie Agarwal <span class="tx-time">33:32</span></div><p>Dana, one quick question, sorry. About the REP status. Someone was telling me about a couple of weeks ago that instead of the 750 hours, there&#x27;s also another clause which says minimum percentage of the time they spend on another job or any other duty that they hold. So could you clarify on that?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">33:57</span></div><p>Absolutely. So basically it&#x27;s saying your full-time job needs to be real estate. Completely. If you have another full-time job like a full-time W-2, you don&#x27;t really satisfy as a REP status. Also, there&#x27;s another thing. It&#x27;s not just enough if you&#x27;re a REP, by the way. You still also materially have to participate in the properties that you are depreciating. So you can&#x27;t be a REP and then go ahead and have a property management company managing your properties all at the same time. You need to also be involved with the property management company in some level where you&#x27;re meeting that. So it&#x27;s basically you need to be full-time in real estate and you can&#x27;t have another full-time job.</p></div>
+<div class="tx-turn"><div class="tx-spk">Addie Agarwal <span class="tx-time">34:40</span></div><p>All right. Thank you.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">34:41</span></div><p>Great question, Addie. So I think this is the big bad wolf everyone doesn&#x27;t want to talk about and we definitely should talk about. If something is too good to be true, it&#x27;s most likely not real. So as in the case with this, that&#x27;s why there is a little bit and this is not a but. It&#x27;s more of a little bit of regulation that we all need to understand. But with cost segregation, there is at the time of a sale, and not just with cost segregation, by the way, this also comes to straight line depreciation. Something called depreciation recapture. So at the time you decide to sell, let&#x27;s say you buy it today, five years later you decide to sell your property.</p><p>The IRS is going to come knocking at your door and they&#x27;re going to be like, hey, remember all that depreciation you took? I want a piece of it. Now, I know a lot of people, they hear the word recapture, and because of that, they don&#x27;t do a cost segregation, which, let&#x27;s talk economics here, right? This is, if I had to make this very simple, if I were to give you, let me ask you this, Addie, Dr. Campbell, just because I see the both of you. If I tell you I&#x27;m giving you $100,000 today, but in five years, you need to give me back $25,000, would you take that $100,000 today?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">36:03</span></div><p>Can I have a million instead?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">36:05</span></div><p>I&#x27;m sorry?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">36:07</span></div><p>Can I have a million instead?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">36:10</span></div><p>Sure, but you have to give me a quarter million in five years.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">36:16</span></div><p>I&#x27;ll take it all day, every day.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">36:18</span></div><p>So that is basically what depreciation recapture is. The IRS is going to come back and be like, hey, the depreciation that you took, I need up to 25%, up to, that&#x27;s the maximum rate. So don&#x27;t worry, it&#x27;s not always going to be 25% from that depreciation. And you&#x27;re going to have to pay something back at that time. But if you really sit down, and I&#x27;ve done this with clients, where we sit down and do the economics of it, right? The depreciation we get today, right? Let&#x27;s say that $100,000 depreciation or $600,000 depreciation today. And then the things you can do with that depreciation offset your W-2, so you&#x27;re not paying taxes, so you have cash flow.</p><p>Cash flow now that you can invest, you can buy property, you can invest into other funds. There&#x27;s so much, oh, you can spend it, right? You can buy something. Like, whatever you can do, but you compound that. And then versus how much you&#x27;ll pay in five years because of depreciation recapture, up to 25%, the economics is always positive to do the cost segregation. Because you&#x27;re leaving, you&#x27;re literally leaving money on the table by refusing to do a cost segregation because you&#x27;re afraid of depreciation recapture. Now, what I want to talk about today is how can we not be less afraid of depreciation recapture? There are a few ways we can reduce depreciation recapture.</p><p>Now, the most common way is a 1031 exchange, which I&#x27;m hoping everyone is familiar, where it is you&#x27;re going to put, you&#x27;re going to sell your property, put the funds proceeds with a QI, a qualified intermediary, and then you hunt for another property, like kind, in kind property, same value or more, and then you keep repeating the same. Now, unfortunately, you&#x27;re not avoiding the taxes, you&#x27;re just deferring it. And 1031s do come with a lot of regulations. And some people like 1031s, some people don&#x27;t like 1031s. It&#x27;s really up to you to decide if you want to do. But if you don&#x27;t want to pay the recapture, 1031 exchange is a really tried cure for it.</p><p>Now, something we are playing around with right now is something lesser known. So my firm right now, we have a few of our clients, a few sales are coming at the year end next year. So how we are going to mitigate depreciation recapture is we&#x27;re actually going to do a secondary cost segregation study. So the secondary cost segregation study is done very strategically. We&#x27;re basically telling the IRS, hey, listen, five years ago, we did, this was the depreciation, you&#x27;re right. But now the property has depreciated in five years. So if I bought my washer and dryer for $5,000 five years ago, today the value is really $1,000.</p><p>So let me pay the depreciation recapture at today&#x27;s rate because it&#x27;s not worth $5,000 anymore. And that&#x27;s it. We do the cost segregation to show the depreciation at today&#x27;s rate, which is going to be much less than when you originally took the depreciation. And then you pay the depreciation recapture at that rate. And this has been tried multiple times before. This was actually brought to me, this concept was actually brought to me by a CPA and tax attorney duo, where they actually had a client that this needed to happen for. And they showed me some previous studies, a firm that no longer, they got bought out by private equity did.</p><p>And I was like, this is actually a no-brainer because you&#x27;re using logic here. Things do depreciate. So if things depreciate, we should be paying the depreciation recapture at the rate it is right now. You&#x27;re still paying it, just not at a higher level. So all that to say, when you&#x27;re looking at a property, if the exit plan is sale, understand depreciation recapture is going to be a thing. Sit down and do the numbers. Understand what your depreciation is going to be now versus what your recapture will be in five years or whenever you sell. And then have a game plan for it. Don&#x27;t go in blind, guys.</p><p>Have a game plan for it. If you know exactly how much your depreciation is going to be, right, the recapture, you&#x27;re going to make smarter investment decisions today then with what you saved. And that&#x27;s going to be a win-win regardless. I hope I&#x27;m not going too fast. Now, I put this in a little bit because this is very important. It&#x27;s December. Other than it being Christmas and the month of gift giving, it is also tax planning season. And I know a lot of people, they do not like to hear tax planning, but it&#x27;s so important because if there is anything you can get done, it&#x27;s important you get it done by December 31st.</p><p>Especially there are certain things like buying a property, placing it in service. That needs to happen by December 31st for it to count for 2026. So, a few things I always tell my clients in December to review. Sit down and review your existing rental properties. If you are getting any acquisitions and you need it to hit for 2026 tax year, understand you have a deadline of December 31st. Take a look at your closing statements. Improvement costs. All of that matters. Improvement costs matter to a cost seg study. For instance, paintings architecture fees, engineering fees, whatever you might have done, all can go into a cost seg study.</p><p>So, if you&#x27;re doing any of those things, maybe get it out the way before the 31st. So, that too can go into 2026 tax year. Talk to your CPA. I can&#x27;t emphasize this enough. Please, please communicate with your CPA. Always be in touch with your CPA. Grab your depreciation schedules. Ask your CPA. What are your passive income coming in? Passive losses right now. What other strategies are there for you to get more deductions? And just understand what&#x27;s your holding period. Exit strategies for your rental portfolio. If you want an exit. Because that will also help us as the cost segregation firm to properly guide you in this path.</p><p>Because we don&#x27;t do a cost seg once and call it a day, guys. We are actually with our clients for a long time because they call and they ask these things. Once we do a cost segregation study for one client, that client&#x27;s with us for life. Because they&#x27;ll just call me, my team, all the time asking questions. Because there is going to be more things that come up. How we really help is we always like to give our clients, send us your property information, right? Address, purchase price, any improvements. When was it purchased? When was the placed in service state? Long term or short term?</p><p>So that we can provide you with a feasibility study. The feasibility study and a conversation will help you understand is a cost segregation worth it or not. Property information, documentation, always have everything. I can tell you guys horror stories of clients who have spent hundreds and thousands of dollars on renovations. They do not have a single invoice or receipt. Without the invoices or receipt, it&#x27;s very hard for us to actually put it in the cost segregation study. So make sure you have all of that. And of course, we provide the engineering-based study with the full final asset level classification report and any assistance that you or your CPA needs.</p><p>And then finally, before we open up for questions, I want to share my information as well as this QR code. This QR code will take you to our feasibility intake page. If you have a property, you just want to see how much is my depreciation, send us the information and my team will get it going for you guys. But I feel like I spoke a lot. So love to take some questions.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">44:25</span></div><p>Dana, this was fantastic. Thank you so much. A lot of really usable information for us. Everyone, please ask your questions. You could drop it in the chat. Alternatively, you could also unmute yourself and ask whatever questions you may have. We&#x27;re very fortunate to have an expert here with us that could provide some guidance.</p></div>
+<div class="tx-turn"><div class="tx-spk">Addie Agarwal <span class="tx-time">44:50</span></div><p>Dana, can I lease my home back to myself? Rent my home?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">44:57</span></div><p>So, no. That&#x27;s a great question. However, we&#x27;ve had cases where certain rooms of the house or like a garage that was converted, was converted into like an Airbnb. Then a part of a percentage of what was used in your house as the Airbnb was, can be used for cost segregation to offset.</p></div>
+<div class="tx-turn"><div class="tx-spk">Addie Agarwal <span class="tx-time">45:20</span></div><p>Oh, that&#x27;s good to know. Thank you.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">45:22</span></div><p>Exactly. But not yourself, Addie.</p></div>
+<div class="tx-turn"><div class="tx-spk">Addie Agarwal <span class="tx-time">45:28</span></div><p>But multifamily, I think, is easier in this way, right? You primarily just invest. You don&#x27;t have to manage and you get the cost seg if the GP is willing to share that, right?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">45:40</span></div><p>So, yes. So, that&#x27;s something I didn&#x27;t go into greater detail, but I would love to because with multifamily, and I just mentioned it prior, right? Multifamily is really perfect for people who don&#x27;t want to have the hassle of, am I doing material participation, right? Am I a REP? Am I this? Am I that? They still get to have the benefit of being an owner, like an equity partner in real estate. And then on top of that, they get that depreciation, that cost segregation. The only caveat is one thing. It can&#x27;t offset the W-2 because the depreciation you&#x27;re getting from a K-1, while really valuable, is considered passive unless the person is involved in the deal personally and is materially participating in the deal, which is highly unlikely for LPs, right?</p><p>So for LPs, it&#x27;s going to be passive loss to offset passive income. But typically in a multifamily deal, what will happen is when the multifamily does get sold, right, then they have that depreciation recapture and all the passive losses get unlocked and offset the depreciation recapture for the LPs. So still, it&#x27;s phenomenal, especially if you&#x27;re an avid investor. Like if you have a lot of K-1s, multifamily right now, especially if you have something to invest before December 31st, can offset a lot of passive income for the tax year 2026.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">47:08</span></div><p>That&#x27;s fantastic. Is it possible, let&#x27;s say you invested in a multifamily deal and you get a K-1 with some passive losses in your own rental property that you&#x27;ve already used up all your, could you apply those passive losses to your rental properties?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">47:26</span></div><p>I love that question, Dr. Campbell. The answer is yes, because rental income is considered passive income. So the passive income or the passive loss you&#x27;re getting from the multifamily fund offsets the passive income you&#x27;re getting from your rental. And it&#x27;s going to be amazing. Essentially, the client is really increasing their internal rate of return by doing so.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">47:49</span></div><p>Fantastic. Thank you. Guys, please ask all your questions that you may have. Again, we&#x27;re very fortunate to have Dana here with us.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">48:00</span></div><p>Hey, this is my favorite. This is quite literally my favorite subject. This is, it&#x27;s pretty bad that I love it so much.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">48:08</span></div><p>I think it&#x27;s fantastic to love what you do. Let&#x27;s say, for example, you bought a property in 2017 and you&#x27;ve not done a cost segregation study on it. Is it too late?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">48:19</span></div><p>So that depends on the feasibility study. I would suggest at that point for the client, let&#x27;s do a feasibility study. Let&#x27;s see how much depreciation is lost. Like they didn&#x27;t capture and then make the thing. It&#x27;s only about what, 10 years. I would say there would still be something on the table for them to capture because they still have about 17 years left on their depreciation schedule.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">48:45</span></div><p>Fantastic. It would be better if it was 2018, right? When it was like 100%.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">48:48</span></div><p>Correct. It&#x27;s much better if it&#x27;s 2018, right? And every year we actually have from the IRS a guide that shows which bonus depreciation really works. So we also use that when we are coming up with our feasibility studies and we let the CPAs know about that too. That&#x27;s why for the 2017, I just need the depreciation schedule and my team will handle it because the depreciation schedule will show us everything that was done for the client for that property.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">49:19</span></div><p>That&#x27;s really powerful. I think there&#x27;s a question in the chat. Actually, really great question in the chat. For inherited properties, cost segregation study, would it be worthwhile? Let&#x27;s say somebody, a family member passes away, you inherit their property that&#x27;s now worth a million dollars. Would it be possible to do a cost segregation study and capture the benefit from that property?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">49:47</span></div><p>So it gets a little complicated, but yes, we have done inherited. Inherited properties all the time. With inherited properties, what happens is you get something called a step-up in basis. So with a step-up in basis, we need to identify exactly what component cannot be depreciated that qualifies for land and then the rest can be done. The only reason it gets a little complicated is because we also need to conduct a little bit of an analysis prior to the property getting inherited just to identify a few things. If a prior cost segregation study was done, how much depreciation was captured. But typically, inherited property, 100% worth doing a cost segregation study.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">50:28</span></div><p>Fantastic. You want to come online or say something?</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">50:36</span></div><p>Hi, Dana. I have a question. My question to you is that as an LP, we get some passive losses when they do the cost segregation study. So my question to you, if we do not use those passive losses and at the end of the five years when they sell the property, and I know the income that they make is passive income, and I know we have to do depreciation recapture. What about those passive losses that we didn&#x27;t use? Would that help with the passive income that we would get when they sell the property?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">51:14</span></div><p>A hundred percent. So that&#x27;s exactly what I was actually saying before. Any passive losses you got as an LP that you couldn&#x27;t use, right? It&#x27;s going to be basically in a lockup period. When I say lockup, you can use it if you have other passive income, but if you don&#x27;t, it just stays there until the fund or the GP sells it, right? By the time they sell it, then depreciation recapture comes into play. As soon as depreciation recapture comes into play, your passive losses that you couldn&#x27;t use before that you got on your K-1s gets unlocked and offsets the depreciation recapture. It basically zeroes it out so that you don&#x27;t have anything to pay back.</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">52:00</span></div><p>Perfect. Thank you.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">52:02</span></div><p>Of course. And that&#x27;s why for multifamily funds, cost segregation is really important because there is a benefit to the clients as well. And GPs who actually pass through the depreciation to the LPs, now they are actually thinking about their LPs because when you pass through the depreciation to the LPs, the LPs are able to offset that either their passive income or at the time of the depreciation recapture as well. And technically, GPs don&#x27;t need to pass it on. Like I&#x27;ve known funds where they don&#x27;t pass it on, but I&#x27;ve also known funds where they do pass it on. And some funds they decide to keep some. So it&#x27;s always a good thing when your GP is passing on passive losses to you in their K-1s. They&#x27;re doing something right.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">52:56</span></div><p>Other questions, guys?</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">52:58</span></div><p>Hey, Dana. Hey, question. I do a lot of private, I think maybe Dr. Campbell asked this, but private investing where I do receive K-1s when I exit the private investment, but also a lot of public investing. Do they offset like short capital gains for a tax year in terms of the depreciation on like a multifamily, let&#x27;s say?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">53:35</span></div><p>Great question. Unfortunately, passive losses do not offset portfolio gains and just in general portfolio income.</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">53:44</span></div><p>How about the private investments if they&#x27;re not?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">53:50</span></div><p>Yes. Private investments are going to be considered passive. So for instance, if you invested in a multifamily fund and then you also invested in a, I don&#x27;t know, like a medical fund, right? That has nothing to do with real estate. The income you&#x27;re getting from the medical fund, you can use your passive losses to offset that. That&#x27;s completely fine. But capital gains, typically you can&#x27;t offset. Portfolio income, typically you can&#x27;t offset.</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">54:20</span></div><p>And I&#x27;m sorry, I jumped on the call late. So in terms of the best year to do it, is it year one on these multifamily homes to depreciate versus like doing it year two or whatnot?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">54:33</span></div><p>That real, this is where you got to be best friends with your CPA and you need to have a good CPA. There are some people, CPAs that will be like, hey, hold off on the cost seg until we do it for this year, because this year is going to be your biggest tax year. Then there are some CPAs there like, don&#x27;t do a cost segregation at all. And then there are some there who are like, we&#x27;ll do it this year. It depends on what your tax liability is looking like. But majority of the time clients do it in year one, because even if they don&#x27;t use the total depreciation they get from the cost segregation study, they can carry it forward. So even if year two, they&#x27;re having a big, like a big tax liability year, they&#x27;re getting depreciation from two years ago.</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">55:19</span></div><p>Got it. Thank you. Appreciate it. Thanks for your time.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">55:32</span></div><p>Any other questions, guys? Please, please ask any questions that you may have. I think one thing I didn&#x27;t know is that I could always go back and do the cost segregation study, regardless of time period that you&#x27;ve had the property. So there are a lot of people who may own single family or duplexes, quadplexes that may have not done a cost segregation study. I would encourage you to something you should consider, right? There could be a lot of money that you&#x27;re leaving on the table. And I think the IRS already thinks that you&#x27;re taking it anyway. They&#x27;ll want to recapture when you dispose of your property. So you may as well get the benefit up front.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">56:18</span></div><p>Absolutely. And I have clients, doctor, every year they&#x27;ll have a conversation with me. They&#x27;ll have a conversation with their client CPA, and they&#x27;ll actually buy more property before the year end so that we can cost seg it by April 15th. Because they&#x27;re already tax planning, and they understand that for year 2026, they&#x27;re making a million dollars. If they&#x27;re making a million dollars, they need to mitigate the million dollars. Here&#x27;s how they&#x27;re mitigating the million dollars. So, like, I know, guys, December is such a busy month, but it&#x27;s so important if you have the time to sit down and look at all of this, because you&#x27;d be surprised the things you can do.</p><p>And we&#x27;re all on a tight time crunch, right? Like, the cost segregation can be done in January. That&#x27;s fine. But the purchase of the property has to happen this year. It has to be placed into service this year. Same thing with multifamily funds. If they want that benefit, right, they need to invest it in this year, because they&#x27;re not getting the depreciation from properties bought in 2026 if they invest in 2027, because they&#x27;re going into a different category now. So people don&#x27;t really think about all these things until somebody tells, hey, sit down and take a look at your finances.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">57:31</span></div><p>Absolutely. I think you said something really important there, right? Even if you don&#x27;t do the cost segregation study this year, you could still do it prior to filing your taxes for a property you may have had in service in 2026. Does that apply to extensions as well? Let&#x27;s say you file an extension. So you could go all the way up until October to get the cost segregation study done for a property that you&#x27;ve put in service as in 2026 and still get a tax benefit.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">58:04</span></div><p>Exactly. So October is one of our busiest times of the year, because everyone, anybody, I don&#x27;t believe anyone who tells me they file their taxes on April 15. I know I don&#x27;t. I extend too. So everyone pushes us to October 15. And we do majority of our cost seg starting August to October, where that&#x27;s when everyone needs everything done. What I do try to always recommend is get your cost segregation done earlier so your CPA can review it really in detail. And if they need any revisions, have any questions, we can have a conversation. If you stay till the last minute, there is not a lot we can do on October 15.</p><p>Like we had clients that were calling on October 15 for studies. And it&#x27;s a madhouse. So we always want to encourage everyone to try to get it done a little earlier. But yes, you have time till October 15. So you got a whole year.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">59:07</span></div><p>I think this is a really powerful strategy and really just a wealth accelerator, right? Because you can use those losses to acquire other assets. And I think the main thing I&#x27;m getting from this is don&#x27;t be afraid of the recapture big bad wolf, right? It&#x27;s only a small piece that they&#x27;ll come after and there are ways to mitigate that. And I love the idea of that secondary study. Something we&#x27;ll discuss a little bit more offline.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">59:39</span></div><p>Absolutely. And in general recapture, like I purchased the cost segregation firm because my husband and I, we had a tax problem. It was such a, and then I was, when we did it, I was like, why aren&#x27;t people doing this more? Like this is such an amazing tool. And now I&#x27;ve made it my mission to try to get the word out as much as possible. Like friends in my network, colleagues in my network, just everyone, it&#x27;s all, even real estate professionals get, they don&#x27;t know cost segregation because it&#x27;s not spoken about. So thank you so much for putting this together, Dr. Campbell, Claude, Addie, Rebekah, because this is such a powerful thing to have a discussion on, especially at the tax end, year end.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">60:28</span></div><p>No, 100%. Well really appreciate your time. Anybody else who has any questions, any last second questions, please unmute yourself and ask.</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">60:41</span></div><p>Just last minute question, really quick. For someone like myself, I have properties for 20 plus years and one that is already paid off for already. So in situations like that, is it I don&#x27;t want my CPA to really get upset with me and for me to be questioning what, because I&#x27;ve never, I&#x27;ve never heard of this before. So is it worth really having this conversation with him?</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">61:15</span></div><p>So great question. Now, this also goes to my point. CPAs, if they haven&#x27;t brought up this idea of cost segregation, that is, that itself is a problem. What I would suggest is, if you can get a hold of the depreciation schedule, your depreciation schedule, let&#x27;s take a look at it and see if there&#x27;s anything left. Because 20 years is a long time. It&#x27;s fine that some of the properties were paid off. The recovery period is what we are looking for. If we see the depreciation schedule, we can see how much is depreciation left. If anything is left, then you should go and have that conversation with your CPA because you want to take that off immediately.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">61:59</span></div><p>I think one thing I just chime in, it may be worth a conversation with Dana and her company to see the feasibility to see if it&#x27;s even worthwhile before having that conversation, then putting your CPA to task on your way to a new one.</p></div>
+<div class="tx-turn"><div class="tx-spk">Attendee <span class="tx-time">62:19</span></div><p>Yeah, thank you. Thank you.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">62:21</span></div><p>If you can get a depreciation schedule, we can definitely take a look at it. But yeah, this is, guys, my point on CPAs, call your CPAs, have a conversation and never forget you are the boss of the CPA, not the other way around. And I have a ton of clients who are petrified of their CPA. And they actually make me do all the dirty work for them. And I&#x27;m like, you know what, I will do it because this is important. And sometimes it also could be the CPA legitimately doesn&#x27;t know about cost segregation. Because they don&#x27;t do cost segregation. That&#x27;s not their wheelhouse. It&#x27;s our wheelhouse has the engineers, right? So it&#x27;s not malicious. It&#x27;s just education. And maybe this will open it up for his other clients now moving forward, because he got educated on cost segregation.</p></div>
+<div class="tx-turn"><div class="tx-spk">Addie Agarwal <span class="tx-time">63:12</span></div><p>And I would like to add, like, a lot of CPAs, like a couple of my friends who own single families, their CPAs do not agree that there can be a cost segregation on a single family. Like, I had to literally fight with them that this is untrue. And still, this year, they&#x27;re not getting any of that because the CPA does not simply agree. So I think that is also misinformation out there that you cannot do a cost segregation on a single family.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dana Udumulla <span class="tx-time">63:40</span></div><p>Oh, you can do it all day. We love our single families. At that point, though, I would suggest maybe look for another CPA. A lot of money on the table. And also, there&#x27;s a lot of tax strategies out there. Like, cost segregation is one of so many amazing tools that I feel like people are not using because they don&#x27;t know.</p></div>
+<div class="tx-turn"><div class="tx-spk">Dr. Kirk Campbell <span class="tx-time">64:08</span></div><p>Exactly. And that&#x27;s the whole thing that we&#x27;re trying to distill within our community by bringing valuable information such as this things that people may not know about that the rest of the world may. So on that note, we&#x27;d like to, again, Dana, thank you so much for joining us. I&#x27;d like to encourage everybody, please reach out to her CRE experts to see if there is any thing that could be done for whatever single family or multifamily properties you may have. Please feel free to use our Mila Penn Chazak team as a resource as well. Thank you so much for joining us here. I just want to put a plug for us.</p><p>We do share the tax benefits with our investor community. I think it&#x27;s really important. We always make sure if all of our interests are well aligned. And that&#x27;s one of the beauties, I think, of investing in multifamily real estate, you&#x27;re really able to supercharge the losses that you&#x27;re able to get. So thank you so much for joining us. I want to wish everybody a wonderful holiday season. Again, there&#x27;ll be a recording that we will send out. Please feel free to share with anybody that you could think will find it valuable. Thank you.</p></div>
+
+            </div>
+        </details>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+    <div class="container">
+        <div class="sec-lbl" style="color:rgba(255,255,255,0.45);text-align:center;">Next Steps</div>
+        <h2 class="sec-title" style="text-align:center;margin-bottom:16px;">Find the write-off <em>you may be missing</em></h2>
+        <p class="sec-body" style="text-align:center;max-width:600px;margin:0 auto 34px;">Ask your CPA for your depreciation schedule. Talk through what Dana covered. Then tell us you want to hear first when the next opportunity opens.</p>
+        <div class="cta-btns">
+            <a href="../#contact" class="btn btn-orange">Get Started &rarr;</a>
+            <a href="../events/#replays" class="btn btn-primary">More Replays</a>
+        </div>
+    </div>
+</section>
+
+<p class="disc">
+    This session and recap are for education only. They are not tax or legal or investment advice. Dana Udumulla and Cost Recovery Experts are independent of Mila Penn Chazak and are not affiliated with it. They share their own experience and views. The figures and fees and client stories were shared live by the speaker. Mila Penn Chazak has not checked them. Tax rules depend on your situation and can change. Talk to your own CPA before you act. Harmony Grove is a closed offering. Nothing on this page is an offer to sell or a solicitation of an offer to buy any security.
+</p>
+
+<footer>
+    <p class="footer-text">
+        Mila Penn Chazak &nbsp;&middot;&nbsp; invest@milapennchazak.com<br>
+        This is a private, unindexed page shared only with invited guests and attendees.
+    </p>
+</footer>
+
+<script>
+    const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); obs.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fu').forEach(el => obs.observe(el));
+    const player = document.getElementById('replay');
+    document.querySelectorAll('.chap').forEach(a => a.addEventListener('click', e => {
+        e.preventDefault();
+        player.currentTime = Number(a.dataset.t);
+        player.play();
+        document.getElementById('video').scrollIntoView({ behavior: 'smooth' });
+    }));
+</script>
+</body>
+</html>
