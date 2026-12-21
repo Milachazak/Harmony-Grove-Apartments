@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <base href="https://www.milapennchazak.com/">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base href="/harmonygrove/">
     <title>Harmony Grove | Now Acquired | Mila Penn Chazak</title>
     <meta name="description" content="Harmony Grove Apartments is now acquired. A 75-unit multifamily community in Marietta, GA, fully subscribed in 65 days and closed July 14, 2026. Email us to hear about what comes next.">
-    <link rel="canonical" href="https://www.milapennchazak.com/harmonygrove">
+    <link rel="canonical" href="https://milapennchazak.com/harmonygrove">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -117,7 +117,7 @@
             display:flex; align-items:center; overflow:hidden;
         }
         .hero-vid-wrap { position:absolute; inset:0; z-index:0; }
-        .hero-vid-wrap video { width:100%; height:100%; object-fit:cover; object-position:center; }
+        .hero-vid-wrap img { width:100%; height:100%; object-fit:cover; object-position:center; }
         .hero-vid-wrap::after {
             content:''; position:absolute; inset:0;
             background: linear-gradient(
@@ -719,9 +719,9 @@
 
 <!-- ═══════════════ NAV ═══════════════ -->
 <nav id="nav">
-    <div class="nav-logos"><a href="https://www.milapennchazak.com/" class="brand" aria-label="Mila Penn Chazak"><img src="mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
+    <div class="nav-logos"><a href="https://milapennchazak.com/" class="brand" aria-label="Mila Penn Chazak"><img src="/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
     <div class="nav-links" id="nav-menu">
-        <a href="https://www.milapennchazak.com/" class="nav-link">The Firm</a>
+        <a href="https://milapennchazak.com/" class="nav-link">The Firm</a>
         <a href="#contact" class="nav-link">Contact</a>
         <a href="#due-diligence" class="nav-link">Due Diligence</a>
         <a href="#transformation" class="nav-link">The Vision</a>
@@ -737,10 +737,7 @@
 <!-- ═══════════════ HERO ═══════════════ -->
 <section class="hero" id="hero">
     <div class="hero-vid-wrap">
-        <video autoplay muted loop playsinline poster="Property Photos/harmony-grove-marietta-ga-primary-photo.jpg">
-            <source src="https://pub-fb7596bf9b6d4fc6805c980aef6c6709.r2.dev/Due%20Diligence.mov" type="video/mp4">
-            <img src="Property Photos/harmony-grove-marietta-ga-primary-photo.jpg" alt="Harmony Grove">
-        </video>
+        <img src="/Property Photos/harmony-grove-marietta-ga-primary-photo.jpg" alt="Harmony Grove" fetchpriority="high">
     </div>
     <div class="hero-content">
         <!-- LEFT: Text -->
@@ -822,7 +819,7 @@
 <div class="strip">
     <div class="container">
         <div class="strip-inner">
-            <a href="https://www.milapennchazak.com/" class="brand brand-lg" aria-label="Mila Penn Chazak"><img src="mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a>
+            <a href="https://milapennchazak.com/" class="brand brand-lg" aria-label="Mila Penn Chazak"><img src="/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a>
             <span style="width:1px;height:32px;background:var(--t10);margin:0 8px;"></span>
             <span style="font-size:13px;color:var(--t50);letter-spacing:.08em;">Brought to you by Mila Penn Chazak</span>
         </div>
@@ -946,10 +943,10 @@
             <div class="ba-slider-label">Drag to Compare - Playground Area · Current State vs. Vision</div>
             <div class="ba-compare" id="ba-playground">
                 <!-- BASE (right side when at 50%): Picture1new.png = Vision / artist rendering -->
-                <img class="ba-before-img" src="before%20after/Picture1new.png" alt="Playground Vision - Artist Rendering">
+                <img class="ba-before-img" src="/before%20after/Picture1new.png" alt="Playground Vision - Artist Rendering">
                 <!-- CLIP (left side when at 50%): Picture1.png = Current State -->
                 <div class="ba-after-clip" id="ba-clip">
-                    <img src="before%20after/Picture1.png" alt="Current Playground - Before">
+                    <img src="/before%20after/Picture1.png" alt="Current Playground - Before">
                 </div>
                 <!-- Rendering badge sits top-right over the Vision/right side -->
                 <div class="rendering-badge">Artist Rendering</div>
@@ -968,29 +965,29 @@
         </div>
         <div class="ba-grid">
             <div class="ba-grid-item fu">
-                <img src="before%20after/PHOTO-2026-04-09-14-10-17%203.jpg" alt="Current State">
+                <img src="/before%20after/PHOTO-2026-04-09-14-10-17%203.jpg" alt="Current State">
                 <div class="ba-item-tag current">Current State</div>
             </div>
             <div class="ba-grid-item fu">
-                <img src="before%20after/PHOTO-2026-04-09-14-10-17.jpg" alt="Vision">
+                <img src="/before%20after/PHOTO-2026-04-09-14-10-17.jpg" alt="Vision">
                 <div class="ba-item-tag rendering">✨ Vision</div>
                 <div class="ba-rend-overlay">Artist Rendering</div>
             </div>
             <div class="ba-grid-item fu">
-                <img src="before%20after/PHOTO-2026-04-09-14-10-17%202.jpg" alt="Current State">
+                <img src="/before%20after/PHOTO-2026-04-09-14-10-17%202.jpg" alt="Current State">
                 <div class="ba-item-tag current">Current State</div>
             </div>
             <div class="ba-grid-item fu">
-                <img src="before%20after/PHOTO-2026-04-09-14-10-17%204.jpg" alt="Vision">
+                <img src="/before%20after/PHOTO-2026-04-09-14-10-17%204.jpg" alt="Vision">
                 <div class="ba-item-tag rendering">✨ Vision</div>
                 <div class="ba-rend-overlay">Artist Rendering</div>
             </div>
             <div class="ba-grid-item fu">
-                <img src="Property%20Photos/harmony-grove-marietta-ga-building-photo-3.jpg" alt="Current State">
+                <img src="/Property%20Photos/harmony-grove-marietta-ga-building-photo-3.jpg" alt="Current State">
                 <div class="ba-item-tag current">Current State</div>
             </div>
             <div class="ba-grid-item fu">
-                <img src="before%20after/PHOTO-2026-04-09-14-10-17%205.jpg" alt="Vision">
+                <img src="/before%20after/PHOTO-2026-04-09-14-10-17%205.jpg" alt="Vision">
                 <div class="ba-item-tag rendering">✨ Vision</div>
                 <div class="ba-rend-overlay">Artist Rendering</div>
             </div>
@@ -1038,7 +1035,7 @@
         </div>
         <div class="team-grid">
             <div class="gc team-card fu">
-                <div class="team-photo-wrap"><img src="Kirk.png" alt="Dr. Kirk A. Campbell" class="team-photo"></div>
+                <div class="team-photo-wrap"><img src="/Kirk.png" alt="Dr. Kirk A. Campbell" class="team-photo"></div>
                 <div class="team-info">
                     <div class="team-firm">Mila Penn Chazak</div>
                     <h3 class="team-name">Dr. Kirk A. Campbell</h3>
@@ -1047,7 +1044,7 @@
                 </div>
             </div>
             <div class="gc team-card fu">
-                <div class="team-photo-wrap"><img src="Rosanmi Campbell.png" alt="Rosanmi M. Campbell" class="team-photo"></div>
+                <div class="team-photo-wrap"><img src="/Rosanmi Campbell.png" alt="Rosanmi M. Campbell" class="team-photo"></div>
                 <div class="team-info">
                     <div class="team-firm">Mila Penn Chazak</div>
                     <h3 class="team-name">Rosanmi M. Campbell</h3>
@@ -1056,7 +1053,7 @@
                 </div>
             </div>
             <div class="gc team-card fu">
-                <div class="team-photo-wrap"><img src="Jean Claude Headshot.png" alt="J. Claude Mouaffi" class="team-photo"></div>
+                <div class="team-photo-wrap"><img src="/Jean Claude Headshot.png" alt="J. Claude Mouaffi" class="team-photo"></div>
                 <div class="team-info">
                     <div class="team-firm">Mila Penn Chazak</div>
                     <h3 class="team-name">J. Claude Mouaffi</h3>
@@ -1127,22 +1124,22 @@
             <div class="partners-label">Deal Partners</div>
             <div class="partners-logos">
                 <div class="partner-pill dark">
-                    <img src="partners/LGdMKRpXs6NWEwQ3PXPMbehapcE.png.webp" alt="Priority 1 Capital" class="partner-logo">
+                    <img src="/partners/LGdMKRpXs6NWEwQ3PXPMbehapcE.png.webp" alt="Priority 1 Capital" class="partner-logo">
                 </div>
                 <div class="partner-pill light">
-                    <img src="partners/dPVwEvb3YFoQbnDfaiFFotoe20.png.webp" alt="EagleCap" class="partner-logo">
+                    <img src="/partners/dPVwEvb3YFoQbnDfaiFFotoe20.png.webp" alt="EagleCap" class="partner-logo">
                 </div>
                 <div class="partner-pill light">
-                    <img src="partners/seeiISokM50jCrgmRqPiJcy0Jbw.png.webp" alt="Kynectic Capital Investment" class="partner-logo">
+                    <img src="/partners/seeiISokM50jCrgmRqPiJcy0Jbw.png.webp" alt="Kynectic Capital Investment" class="partner-logo">
                 </div>
                 <div class="partner-pill light">
-                    <img src="partners/medval.png.webp" alt="Medval Capital" class="partner-logo">
+                    <img src="/partners/medval.png.webp" alt="Medval Capital" class="partner-logo">
                 </div>
                 <div class="partner-pill dark">
-                    <img src="partners/enhance.jpg" alt="Enhance Holdings LLC" class="partner-logo">
+                    <img src="/partners/enhance.jpg" alt="Enhance Holdings LLC" class="partner-logo">
                 </div>
                 <div class="partner-pill dark">
-                    <img src="partners/FBlogowhite.png.webp" alt="FaithBridge Capital" class="partner-logo">
+                    <img src="/partners/FBlogowhite.png.webp" alt="FaithBridge Capital" class="partner-logo">
                 </div>
             </div>
         </div>
@@ -1150,23 +1147,23 @@
 <section class="xsite-sec">
     <div class="container">
         <div class="xsite-header">
-            <img src="partners/XSITE%20logo%20Black.png" alt="XSITE Capital Investment" class="xsite-logo">
+            <img src="/partners/XSITE%20logo%20Black.png" alt="XSITE Capital Investment" class="xsite-logo">
             <span class="xsite-label">Strategic Partners</span>
         </div>
         <p class="xsite-sub">Our strategic partners at XSITE Capital bring institutional multifamily expertise and a track record of disciplined operations across the Southeast.</p>
         <div class="xsite-grid">
             <div class="xsite-card">
-                <img src="partners/Julius-web-opt.jpg" alt="Dr. Julius Oni" class="xsite-photo">
+                <img src="/partners/Julius-web-opt.jpg" alt="Dr. Julius Oni" class="xsite-photo">
                 <div class="xsite-name">Dr. Julius Oni</div>
                 <div class="xsite-role">XSITE Capital</div>
             </div>
             <div class="xsite-card">
-                <img src="partners/Leslie-web-opt.jpg" alt="Leslie Awasom" class="xsite-photo">
+                <img src="/partners/Leslie-web-opt.jpg" alt="Leslie Awasom" class="xsite-photo">
                 <div class="xsite-name">Leslie Awasom</div>
                 <div class="xsite-role">XSITE Capital</div>
             </div>
             <div class="xsite-card">
-                <img src="partners/Tenny-web-opt.jpg" alt="Tenny Tolofari" class="xsite-photo">
+                <img src="/partners/Tenny-web-opt.jpg" alt="Tenny Tolofari" class="xsite-photo">
                 <div class="xsite-name">Tenny Tolofari</div>
                 <div class="xsite-role">XSITE Capital</div>
             </div>
@@ -1269,10 +1266,10 @@
 <footer>
     <div class="container">
         <div class="footer-inner">
-            <div class="footer-logos"><a href="https://www.milapennchazak.com/" class="brand brand-lg" aria-label="Mila Penn Chazak"><img src="mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
+            <div class="footer-logos"><a href="https://milapennchazak.com/" class="brand brand-lg" aria-label="Mila Penn Chazak"><img src="/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
             <div class="footer-copy">© 2026 Mila Penn Chazak · All Rights Reserved</div>
             <div class="footer-links">
-                <a href="https://www.milapennchazak.com/" class="fl">Mila Penn Chazak</a>
+                <a href="https://milapennchazak.com/" class="fl">Mila Penn Chazak</a>
                 <a href="#contact" class="fl">Get Started</a>
             </div>
         </div>
@@ -1375,7 +1372,8 @@ window.addEventListener('scroll', () => {
 // ── Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
-        const t = document.querySelector(a.getAttribute('href'));
+        if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        const t = document.getElementById(a.hash.slice(1));
         if (t) {
             e.preventDefault();
             window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 88, behavior: 'smooth' });
