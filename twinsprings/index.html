@@ -3,6 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../twinsprings/">
+    <script>
+        // The host serves both URL forms. Preserve campaign parameters and anchors.
+        if (location.pathname === '/twinsprings') {
+            history.replaceState(history.state, '', '/twinsprings/' + location.search + location.hash);
+        }
+        // Use the document URL for in-page links and local previews.
+        document.querySelector('base').remove();
+    </script>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
