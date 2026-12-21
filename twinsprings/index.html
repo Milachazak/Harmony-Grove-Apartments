@@ -163,14 +163,14 @@
             text-transform:uppercase; color:rgba(255,255,255,0.72); width:fit-content;
         }
         .hero-title {
-            font-family:var(--ff-d); font-size:clamp(42px,5.8vw,78px);
-            font-weight:500; line-height:1.10; letter-spacing:-.020em;
+            font-family:var(--ff-d); font-size:clamp(44px,4.85vw,66px);
+            font-weight:500; line-height:1.04; letter-spacing:-.020em; text-wrap:balance;
             margin-bottom:20px; color:#fff;
         }
-        .hero-title em { font-style:italic; color:#FF9A60; }
+        .hero-title em { display:block; font-style:italic; color:#FF9A60; }
         .hero-sub {
             font-size:clamp(15px,1.8vw,18px); color:rgba(255,255,255,0.72);
-            max-width:500px; line-height:1.75; margin-bottom:16px; font-weight:300;
+            max-width:500px; line-height:1.58; margin-bottom:16px; font-weight:400;
         }
         .purchase-price {
             display:inline-flex; align-items:center; gap:10px;
@@ -684,8 +684,8 @@ textarea.reg-input{resize:vertical;min-height:75px}
 }
 @media(max-width:680px){
  .hero-content{padding-top:103px;padding-bottom:62px;gap:26px}
- .hero-title{font-size:clamp(43px,12.5vw,64px);line-height:1.04;margin-bottom:12px}
- .hero-tag,.live-badge{font-size:10.5px;margin-bottom:13px;padding:5px 11px}
+ .hero-title{font-size:clamp(29px,9vw,54px);line-height:1.08;margin-bottom:12px}
+ .hero-tag,.live-badge{font-size:clamp(9px,2.55vw,11px);letter-spacing:.045em;margin-bottom:13px;padding:5px 11px}
  .hero-sub{line-height:1.55;font-weight:400}
  .purchase-price{font-size:13px;padding:9px 12px;margin-bottom:20px}
  .hero-ctas{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -735,7 +735,7 @@ textarea.reg-input{resize:vertical;min-height:75px}
     .purchase-price{font-size:clamp(11px,3.33vw,13px);letter-spacing:0}
 }
 @media(max-width:340px){
-    .hero-tag{letter-spacing:.065em}
+    #nav .brand-img{height:30px}
     .ba-label-before,.ba-label-after{letter-spacing:0;font-size:9px}
     .hb-wide .hb-val{font-size:22px}
     .hb-wide .hb-lbl{font-size:11px}
@@ -746,6 +746,10 @@ textarea.reg-input{resize:vertical;min-height:75px}
     #nav .brand-img{height:44px}
 }
 
+@media(min-width:1025px) and (max-width:1199px){
+    .hero-title{font-size:min(4.85vw,calc(10vw - 55px))}
+    .hero-ctas .btn{padding-inline:19px}
+}
 /* The route and its labels are framed separately for desktop and phone. */
 .location{position:relative;background:#061426;color:white;isolation:isolate}
 .location-inner{position:relative;max-width:1360px;margin:auto}
@@ -826,13 +830,13 @@ textarea.reg-input{resize:vertical;min-height:75px}
     </div>
     <div class="hero-content">
         <div class="hero-text">
-            <div class="live-badge"><span class="live-dot"></span>Investor webinar</div>
-            <div class="hero-tag">100 apartments &nbsp;·&nbsp; Norcross, Georgia</div>
-            <h1 class="hero-title">Twin Springs<br><em>Apartments</em></h1>
-            <p class="hero-sub">Join Mila Penn Chazak for a walkthrough of the proposed $13.4 million acquisition. We’ll explain the plan to renovate 32 homes, compare the three investor classes and take your questions.</p>
+            <div class="live-badge"><span class="live-dot"></span>Webinar for physicians &amp; high earners</div>
+            <div class="hero-tag">Twin Springs Apartments · Norcross, GA</div>
+            <h1 class="hero-title">Turn your earnings <em>into ownership.</em></h1>
+            <p class="hero-sub">You’ve spent years building your career. See how you could put part of what you earn into Twin Springs, a proposed investment in 100 apartments near Atlanta.</p>
             <div class="purchase-price"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18"/></svg>Online webinar &nbsp;·&nbsp; Date and time TBA</div>
             <div class="hero-ctas">
-                <a href="#register" class="btn btn-orange-lg">Sign Up &rarr;</a>
+                <a href="#register" class="btn btn-orange-lg">Request my invitation&nbsp;&rarr;</a>
                 <a href="#due-diligence" class="btn btn-hero-white">Explore the property</a>
             </div>
         </div>
