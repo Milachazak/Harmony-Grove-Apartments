@@ -16,8 +16,8 @@
     <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-    <title>Twin Springs Apartments in Norcross, GA | Mila Penn Chazak</title>
-    <meta name="description" content="Explore Twin Springs, a proposed acquisition of 100 garden apartments in Norcross, Georgia. See the property, improvement plan and Mila Penn Chazak team.">
+    <title>Twin Springs Apartments | Investor Webinar | Mila Penn Chazak</title>
+    <meta name="description" content="Sign up for Mila Penn Chazak’s Twin Springs investor webinar. Explore the proposed purchase of 100 apartments in Norcross, the renovation budget and the three investor classes.">
     <meta name="robots" content="noindex,nofollow">
     <link rel="canonical" href="https://www.milapennchazak.com/twinsprings/">
     <style>
@@ -641,13 +641,26 @@ dialog img{display:block;width:100%;max-height:77vh;object-fit:contain}
 body:has(dialog[open]){overflow:hidden}
 .partner-pill{font:500 24px/1 var(--ff-d);color:white}
 .zoom-embed-wrap{align-self:start}
-.contact-panel{padding:clamp(22px,4vw,40px)}
-.contact-panel h3{font:500 36px/1.1 var(--ff-d);margin:12px 0}
-.contact-panel p{font-size:16px;line-height:1.62;color:var(--t70)}
-.contact-panel a{overflow-wrap:anywhere}
-.contact-panel .btn{margin:22px 0 12px}
-.contact-img{width:100%;height:clamp(185px,21vw,290px);object-fit:cover;display:block}
-.address-link{display:block;font-size:14px;color:var(--blue)}
+.webinar-cover{position:relative;isolation:isolate;padding:26px 32px;color:#fff;background:var(--navy);overflow:hidden}
+.webinar-cover img,.webinar-cover:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.webinar-cover:after{content:"";background:linear-gradient(110deg,#041129f7,#061634b8 65%,#06163450);z-index:-1}
+.webinar-cover h3{font:500 clamp(30px,3vw,40px)/1.08 var(--ff-d);letter-spacing:-.02em;margin:9px 0}
+.webinar-cover .event-label{font-size:11.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:#ffb68e}
+.webinar-when{display:flex;align-items:center;gap:8px;font-size:15px;line-height:1.45}
+.reg-name-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reg-field{min-width:0}
+.reg-label{color:#314562}
+.reg-input{font-size:16px}
+textarea.reg-input{resize:vertical;min-height:75px}
+.reg-note{font-size:14px;color:#42536e;line-height:1.52;overflow-wrap:anywhere}
+.reg-note a,.reg-instructions a{color:var(--blue);text-underline-offset:3px}
+.reg-instructions{font-size:14px;background:#e5edff;color:var(--navy);padding:16px;border-radius:14px;line-height:1.5;overflow-wrap:anywhere}
+.reg-instructions strong{display:block;margin-bottom:4px}
+.reg-instructions button{margin-top:12px;font:inherit;font-weight:600;border:0;background:transparent;color:var(--blue);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#register{scroll-margin-top:12px}
+#reg-card:focus{outline:none}
+#reg-card:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+@media(max-width:580px){.webinar-cover{padding:22px 20px}.reg-name-row{grid-template-columns:1fr}.reg-form{gap:13px}}
 .reg-event-card table{border-collapse:collapse;width:100%;font-size:15px;text-align:right;line-height:1.4;color:white;font-variant-numeric:tabular-nums}
 .reg-event-card thead{font-size:13px;color:#ffc094}
 .reg-event-card :is(th,td){padding:10px 0;border-bottom:1px solid #ffffff24;font-weight:500}
@@ -745,14 +758,14 @@ body:has(dialog[open]){overflow:hidden}
     <div class="nav-logos"><a href="https://www.milapennchazak.com/" class="brand" aria-label="Mila Penn Chazak"><img src="assets/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
     <div class="nav-links" id="nav-menu">
         <a href="https://www.milapennchazak.com/" class="nav-link">The Firm</a>
-        <a href="#register" class="nav-link">Contact</a>
+        <a href="#webinar" class="nav-link">Webinar</a>
         <a href="#due-diligence" class="nav-link">Due Diligence</a>
         <a href="#transformation" class="nav-link">The Vision</a>
         <a href="#team-section" class="nav-link">Team</a>
-        <a href="#register" class="btn btn-primary nav-menu-cta">Get in Touch →</a>
+        <a href="#register" class="btn btn-primary nav-menu-cta">Sign Up →</a>
     </div>
     <div class="nav-actions">
-        <a href="#register" class="btn btn-primary">Get in Touch →</a>
+        <a href="#register" class="btn btn-primary">Sign Up →</a>
         <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
     </div>
 </nav>
@@ -768,13 +781,13 @@ body:has(dialog[open]){overflow:hidden}
     </div>
     <div class="hero-content">
         <div class="hero-text">
-            <div class="live-badge"><span class="live-dot"></span>Proposed acquisition</div>
+            <div class="live-badge"><span class="live-dot"></span>Investor webinar</div>
             <div class="hero-tag">100 apartments &nbsp;·&nbsp; Norcross, Georgia</div>
             <h1 class="hero-title">Twin Springs<br><em>Apartments</em></h1>
-            <p class="hero-sub">Mila Penn Chazak plans to acquire this garden apartment community in Gwinnett County, lower operating costs and renovate 32 homes as they become vacant.</p>
-            <div class="purchase-price">$13.4M purchase price &nbsp;·&nbsp; $134,000 per home</div>
+            <p class="hero-sub">Join Mila Penn Chazak for a walkthrough of the proposed $13.4 million acquisition. We’ll explain the plan to renovate 32 homes, compare the three investor classes and take your questions.</p>
+            <div class="purchase-price"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18"/></svg>Online webinar &nbsp;·&nbsp; Date and time TBA</div>
             <div class="hero-ctas">
-                <a href="#contact" class="btn btn-orange-lg">Request details &rarr;</a>
+                <a href="#register" class="btn btn-orange-lg">Sign Up &rarr;</a>
                 <a href="#due-diligence" class="btn btn-hero-white">Explore the property</a>
             </div>
         </div>
@@ -1071,46 +1084,66 @@ body:has(dialog[open]){overflow:hidden}
 </section>
 
 <!-- ═══════════════ FINAL CTA ═══════════════ -->
-<section class="final-cta">
+<section class="final-cta" id="webinar">
     <div class="container">
 
-        <div class="final-cta-tag">Twin Springs · Norcross, GA</div>
-        <h2>What would you like<br>to know about Twin Springs?</h2>
-        <p>Ask our team how we estimated the operating savings, what each investor class offers or how the renovation plan could affect returns.</p>
+        <div class="final-cta-tag">Twin Springs investor webinar</div>
+        <h2>Bring your questions<br>to the team.</h2>
+        <p>What would a delay in renovations mean for rental income? How would a lower sale price affect each class? We’ll walk through the numbers and take questions live.</p>
         <div class="final-cta-btns">
-            <a href="#contact" class="btn btn-orange-lg">Talk to the team →</a>
+            <a href="#register" class="btn btn-orange-lg">Sign Up →</a>
         </div>
     </div>
 </section>
-<section class="zoom-section" id="register">
+<section class="zoom-section" id="contact" aria-labelledby="webinar-heading">
     <div class="container">
         <div class="zoom-header fu">
-            <div class="zoom-tag">Get in touch</div>
-            <h2 class="zoom-title">Connect with<br>Mila Penn Chazak</h2>
-            <p class="zoom-sub">We can share updates on the proposed acquisition and explain how the team estimated costs, rental income and returns.</p>
+            <div class="zoom-tag">Webinar signup</div>
+            <h2 class="zoom-title" id="webinar-heading">Join the Twin Springs<br>investor webinar</h2>
+            <p class="zoom-sub">Request an invitation from Mila Penn Chazak. We’ll share the date, time and link by email once the session is scheduled.</p>
         </div>
         <div class="partners-strip fu">
             <div class="partners-label">Deal Partners</div>
             <div class="partners-logos"><div class="partner-pill dark">TBA</div></div>
         </div>
-        <div class="zoom-grid" id="contact">
-            <div class="zoom-embed-wrap fu" id="reg-card">
-                <div class="zoom-embed-header">
-                    <div class="zoom-logo-icon" style="color:white"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg></div>
-                    <div>
-                        <div class="zoom-embed-title">Contact the team</div>
-                        <div class="zoom-embed-sub">Twin Springs · Norcross, Georgia</div>
-                    </div>
+        <div class="zoom-grid" id="register">
+            <div class="zoom-embed-wrap fu" id="reg-card" tabindex="-1">
+                <div class="webinar-cover">
+                    <img src="assets/picnic.webp" alt="" loading="lazy">
+                    <div class="event-label">Mila Penn Chazak · Investor webinar</div>
+                    <h3 id="signup-heading">Sign up for Twin Springs</h3>
+                    <div class="webinar-when">Online &nbsp;·&nbsp; Date and time TBA</div>
                 </div>
-                <div id="twin-springs-form" data-form-slot="investor-inquiry">
-                    <img src="assets/picnic.webp" class="contact-img" alt="Shaded picnic table overlooking the Twin Springs apartments" loading="lazy">
-                    <div class="contact-panel">
-                        <div class="sec-lbl">Inquiry form coming soon</div>
-                        <h3>Send us a question</h3>
-                        <p>Reach Kirk, Rosanmi and Claude directly by email about the property or the investment terms.</p>
-                        <a href="mailto:invest@milapennchazak.com?subject=Twin%20Springs%20Apartments" class="btn btn-primary">Email the team →</a>
-                        <a class="address-link" href="mailto:invest@milapennchazak.com">invest@milapennchazak.com</a>
-                    </div>
+                <div id="twin-springs-form" data-form-slot="webinar-signup">
+                    <form id="invite-request" class="reg-form" aria-labelledby="signup-heading" aria-describedby="signup-instructions" action="mailto:invest@milapennchazak.com?subject=Twin%20Springs%20webinar%20signup" method="post" enctype="text/plain">
+                        <div class="reg-name-row">
+                            <div class="reg-field">
+                                <label class="reg-label" for="first-name">First name</label>
+                                <input class="reg-input" id="first-name" name="first_name" autocomplete="given-name" required maxlength="70" pattern=".*\S.*">
+                            </div>
+                            <div class="reg-field">
+                                <label class="reg-label" for="last-name">Last name</label>
+                                <input class="reg-input" id="last-name" name="last_name" autocomplete="family-name" required maxlength="70" pattern=".*\S.*">
+                            </div>
+                        </div>
+                        <div class="reg-field">
+                            <label class="reg-label" for="signup-email">Email address</label>
+                            <input class="reg-input" id="signup-email" name="email" type="email" autocomplete="email" required maxlength="254">
+                        </div>
+                        <div class="reg-field">
+                            <label class="reg-label" for="webinar-question">Question for the team (optional)</label>
+                            <textarea class="reg-input" name="question" id="webinar-question" rows="2" maxlength="350"></textarea>
+                        </div>
+                        <p class="reg-note" id="signup-instructions">Continue to your email app and send the draft to request your invitation.</p>
+                        <button class="reg-submit" type="submit">Continue to Email →</button>
+                        <div class="reg-instructions" id="email-instructions" role="status" hidden>
+                            <strong>Send the draft to finish signing up.</strong>
+                            If your email app didn’t open, copy the request and email it to invest@milapennchazak.com.
+                            <button id="copy-request" type="button">Copy email request</button>
+                            <textarea class="reg-input" id="copy-fallback" rows="5" aria-label="Email request to copy" readonly hidden></textarea>
+                        </div>
+                        <p class="reg-note">You can also email <a href="mailto:invest@milapennchazak.com?subject=Twin%20Springs%20webinar%20signup">invest@milapennchazak.com</a> directly.</p>
+                    </form>
                 </div>
             </div>
             <div class="reg-details">
@@ -1128,15 +1161,15 @@ body:has(dialog[open]){overflow:hidden}
                     <p class="terms">The Class B and C targets include projected profit from the sale. Annual cash payments may vary. All returns are estimates, and investors can lose their entire investment.</p>
                 </div>
                 <div class="reg-will-cover fu">
-                    <div class="reg-cover-title">What to ask the team</div>
+                    <div class="reg-cover-title">What we’ll cover</div>
                     <ul class="reg-cover-list">
-                        <li>How do the three classes share cash flow and sale proceeds?</li>
-                        <li>What happens if the planned savings take longer?</li>
-                        <li>How much equity will the sponsor contribute?</li>
-                        <li>When will the final terms and documents be available?</li>
+                        <li>How the team arrived at $134,000 per apartment</li>
+                        <li>Where the proposed $187,600 improvement budget would go</li>
+                        <li>How operating costs and the sale price affect investor returns</li>
+                        <li>Live questions about the property and the three classes</li>
                     </ul>
                 </div>
-                <div class="gc fu eligibility">The final offering documents will specify investor eligibility and minimum investment amounts. An inquiry carries no obligation to invest.</div>
+                <div class="gc fu eligibility">Attending the webinar carries no obligation to invest. The final offering documents will specify investor eligibility and minimum investment amounts.</div>
             </div>
         </div>
     </div>
@@ -1161,13 +1194,58 @@ body:has(dialog[open]){overflow:hidden}
             <div class="footer-copy">© 2026 Mila Penn Chazak · All Rights Reserved</div>
             <div class="footer-links">
                 <a href="https://www.milapennchazak.com/" class="fl">Mila Penn Chazak</a>
-                <a href="#contact" class="fl">Get in Touch</a>
+                <a href="#register" class="fl">Sign Up</a>
             </div>
         </div>
     </div>
 </footer>
 
 <!-- ═══════════════ SCRIPTS ═══════════════ -->
+<script>
+// Email invitations until the dedicated webinar form is available.
+(() => {
+    const form = document.getElementById('invite-request');
+    const notice = document.getElementById('email-instructions');
+    const copy = document.getElementById('copy-request');
+    const fallback = document.getElementById('copy-fallback');
+    function invitation() {
+        const data = new FormData(form);
+        const name = data.get('first_name').trim() + ' ' + data.get('last_name').trim();
+        const question = data.get('question').trim();
+        const lines = [
+            'Hello Mila Penn Chazak,', '',
+            'Please send me an invitation to the Twin Springs investor webinar.',
+            '', 'Name: ' + name, 'Email: ' + data.get('email').trim()
+        ];
+        if (question) lines.push('', 'My question for the team', question);
+        return lines.join('\r\n');
+    }
+    form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        notice.hidden = false;
+        window.location.href = form.action + '&body=' + encodeURIComponent(invitation());
+    });
+    form.addEventListener('input', () => {
+        notice.hidden = true;
+        copy.textContent = 'Copy email request';
+        fallback.hidden = true;
+        fallback.value = '';
+    });
+    copy.addEventListener('click', async () => {
+        if (!form.reportValidity()) return;
+        const request = invitation();
+        try {
+            await navigator.clipboard.writeText(request);
+            copy.textContent = 'Request copied';
+        } catch {
+            fallback.value = request;
+            fallback.hidden = false;
+            fallback.select();
+        }
+    });
+})();
+</script>
 <script>
 // ── Scroll-in fade-up
 const obs = new IntersectionObserver(entries => {
