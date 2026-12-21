@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <title>Twin Springs Apartments in Norcross, GA | Mila Penn Chazak</title>
+    <meta name="description" content="Explore Twin Springs, a proposed acquisition of 100 garden apartments in Norcross, Georgia. See the property, improvement plan and Mila Penn Chazak team.">
+    <meta name="robots" content="noindex,nofollow">
+    <link rel="canonical" href="https://www.milapennchazak.com/twinsprings/">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #F0F4FC;
+            --bg-sec: #E6EDF9;
+            /* Rich punchy blue */
+            --blue: #1244F5;
+            --blue-dk: #0A2ECC;
+            --blue-xl: #4A78FF;
+            --blue-dim: rgba(18,68,245,0.09);
+            --blue-border: rgba(18,68,245,0.22);
+            /* Rich orange accent */
+            --orange: #E8651A;
+            --orange-dk: #BF4A0C;
+            --orange-lt: #FF8640;
+            --orange-dim: rgba(232,101,26,0.10);
+            --orange-border: rgba(232,101,26,0.28);
+            /* Dark navy */
+            --navy: #050E1F;
+            --navy-2: #0A1830;
+            /* Text */
+            --text: #0A1628;
+            --t70: rgba(10,22,40,0.70);
+            --t50: rgba(10,22,40,0.50);
+            --t30: rgba(10,22,40,0.30);
+            --t10: rgba(10,22,40,0.10);
+            --t06: rgba(10,22,40,0.06);
+            /* Glass */
+            --glass: rgba(255,255,255,0.55);
+            --glass-b: rgba(255,255,255,0.82);
+            --r-card: 20px;
+            --r-pill: 100px;
+            --ff-d: 'Newsreader', Georgia, serif;
+            --ff-b: 'Jost', -apple-system, sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { background: var(--bg); color: var(--text); font-family: var(--ff-b); font-size: 16px; line-height: 1.6; overflow-x: hidden; }
+
+        /* ── Ambient orbs ── */
+        .amb { position: fixed; border-radius: 50%; pointer-events: none; z-index: 0; filter: blur(90px); }
+        .amb-1 { width:800px;height:800px;top:-10%;right:-5%; background:radial-gradient(circle,rgba(18,68,245,0.10) 0%,transparent 68%); }
+        .amb-2 { width:600px;height:600px;bottom:10%;left:-8%; background:radial-gradient(circle,rgba(232,101,26,0.07) 0%,transparent 68%); }
+
+        /* ── NAV ── */
+        #nav {
+            position: fixed; top:0; left:0; right:0; z-index:1000;
+            padding: 14px 48px;
+            display:flex; align-items:center; justify-content:space-between;
+            background: rgba(255,255,255,0.65);
+            backdrop-filter: blur(40px) saturate(220%);
+            -webkit-backdrop-filter: blur(40px) saturate(220%);
+            border-bottom: 1px solid rgba(255,255,255,0.90);
+            box-shadow: 0 2px 20px rgba(10,22,40,0.06);
+            transition: background 0.3s;
+        }
+        .nav-logos { display:flex; align-items:center; gap:14px; }
+        .nav-logo { height:32px; width:auto; object-fit:contain; }
+        .nav-sep { width:1px; height:24px; background:var(--t10); }
+        .nav-links { display:flex; gap:26px; }
+        .nav-link { font-size:13.5px; font-weight:500; color:var(--t70); text-decoration:none; letter-spacing:.02em; transition:color .2s; }
+        .nav-link:hover { color:var(--text); }
+        .nav-actions { display:flex; gap:10px; align-items:center; }
+        @media(max-width:860px){ .nav-links{display:none} }
+
+        /* ── BUTTONS ── */
+        .btn { text-decoration:none; display:inline-block; cursor:pointer; font-family:var(--ff-b); letter-spacing:.02em; transition:all .26s ease; border:none; }
+        .btn-primary {
+            padding:13px 30px; font-size:14px; font-weight:600;
+            background: linear-gradient(135deg, #1A52FF 0%, #0A2ECC 100%);
+            color:#fff; border-radius:var(--r-pill);
+            box-shadow: 0 4px 20px rgba(18,68,245,0.38);
+        }
+        .btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(18,68,245,0.50); filter:brightness(1.07); }
+        .btn-primary-lg { padding:16px 40px; font-size:15.5px; font-weight:600; border-radius:var(--r-pill); background:linear-gradient(135deg,#1A52FF,#0A2ECC); color:#fff; box-shadow:0 6px 28px rgba(18,68,245,0.40); }
+        .btn-primary-lg:hover { transform:translateY(-3px); box-shadow:0 12px 40px rgba(18,68,245,0.50); }
+        .btn-orange-lg {
+            padding:16px 40px; font-size:15.5px; font-weight:600; border-radius:var(--r-pill);
+            background:linear-gradient(135deg,#F07030,#C84A10);
+            color:#fff; box-shadow:0 6px 28px rgba(232,101,26,0.40);
+        }
+        .btn-orange-lg:hover { transform:translateY(-3px); box-shadow:0 12px 40px rgba(232,101,26,0.50); }
+        .btn-ghost {
+            padding:12px 28px; font-size:13.5px; font-weight:500;
+            background:rgba(255,255,255,0.75); border:1.5px solid rgba(10,22,40,0.18);
+            color:var(--text); border-radius:var(--r-pill); backdrop-filter:blur(12px);
+        }
+        .btn-ghost:hover { background:rgba(255,255,255,0.96); border-color:rgba(10,22,40,0.30); transform:translateY(-1px); }
+        .btn-ghost-lg { padding:15px 36px; font-size:15.5px; font-weight:500; border-radius:var(--r-pill); background:rgba(255,255,255,0.80); border:1.5px solid rgba(10,22,40,0.20); color:var(--text); backdrop-filter:blur(14px); }
+        .btn-ghost-lg:hover { background:rgba(255,255,255,0.96); border-color:rgba(10,22,40,0.35); transform:translateY(-2px); box-shadow:0 8px 24px rgba(10,22,40,0.10); }
+        .btn-hero-white {
+            padding:16px 38px; font-size:15.5px; font-weight:600; border-radius:var(--r-pill);
+            background:rgba(255,255,255,0.16); border:1.5px solid rgba(255,255,255,0.50);
+            color:#fff; backdrop-filter:blur(12px);
+        }
+        .btn-hero-white:hover { background:rgba(255,255,255,0.26); border-color:rgba(255,255,255,0.80); transform:translateY(-2px); }
+
+        /* ── HERO ── */
+        .hero {
+            position:relative; min-height:100vh;
+            display:flex; align-items:center; overflow:hidden;
+        }
+        .hero-vid-wrap { position:absolute; inset:0; z-index:0; }
+        .hero-vid-wrap video { width:100%; height:100%; object-fit:cover; object-position:center; }
+        .hero-vid-wrap::after {
+            content:''; position:absolute; inset:0;
+            background: linear-gradient(
+                130deg,
+                rgba(5,14,31,0.94) 0%,
+                rgba(5,14,31,0.82) 38%,
+                rgba(5,14,31,0.55) 65%,
+                rgba(5,14,31,0.25) 100%
+            );
+        }
+        .hero-content {
+            position:relative; z-index:2;
+            max-width:1200px; margin:0 auto;
+            padding:130px 48px 80px; width:100%;
+            display:grid;
+            grid-template-columns:1fr 460px;
+            gap:48px;
+            align-items:center;
+        }
+        .hero-text { display:flex; flex-direction:column; }
+
+        .live-badge {
+            display:inline-flex; align-items:center; gap:8px;
+            padding:6px 16px; margin-bottom:20px;
+            background:rgba(232,101,26,0.22); border:1px solid rgba(232,101,26,0.45);
+            border-radius:var(--r-pill);
+            font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#FFB085;
+            width:fit-content;
+        }
+        .live-dot { width:8px; height:8px; background:#FF5520; border-radius:50%; animation:pulse 1.8s infinite; box-shadow:0 0 8px rgba(255,85,32,0.70); }
+        @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.6;transform:scale(0.82)} }
+        .hero-tag {
+            display:inline-block; padding:5px 16px; margin-bottom:14px;
+            background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.22);
+            border-radius:var(--r-pill); font-size:12px; font-weight:500; letter-spacing:.10em;
+            text-transform:uppercase; color:rgba(255,255,255,0.72); width:fit-content;
+        }
+        .hero-title {
+            font-family:var(--ff-d); font-size:clamp(42px,5.8vw,78px);
+            font-weight:500; line-height:1.10; letter-spacing:-.020em;
+            margin-bottom:20px; color:#fff;
+        }
+        .hero-title em { font-style:italic; color:#FF9A60; }
+        .hero-sub {
+            font-size:clamp(15px,1.8vw,18px); color:rgba(255,255,255,0.72);
+            max-width:500px; line-height:1.75; margin-bottom:16px; font-weight:300;
+        }
+        .purchase-price {
+            display:inline-flex; align-items:center; gap:10px;
+            padding:10px 20px; margin-bottom:32px;
+            background:rgba(18,68,245,0.22); border:1px solid rgba(18,68,245,0.42);
+            border-radius:12px; font-size:14px; font-weight:600; color:#fff; letter-spacing:.02em;
+            width:fit-content;
+        }
+        .hero-ctas { display:flex; gap:14px; flex-wrap:wrap; }
+
+        /* ── HERO BENTO CARDS (inspired by screenshot) ── */
+        .hero-bento {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            grid-template-rows:auto auto auto;
+            gap:10px;
+        }
+        .hb-card {
+            border-radius:18px;
+            padding:22px 24px;
+            backdrop-filter:blur(32px) saturate(200%);
+            -webkit-backdrop-filter:blur(32px) saturate(200%);
+            position:relative; overflow:hidden;
+        }
+        /* Silver/frost card - like top-left in screenshot */
+        .hb-frost {
+            background:rgba(240,246,255,0.16);
+            border:1px solid rgba(255,255,255,0.30);
+        }
+        /* Dark navy card - Hold Period */
+        .hb-navy-card {
+            background:rgba(5,14,31,0.80);
+            border:1px solid rgba(18,68,245,0.35);
+            display:flex; flex-direction:column; justify-content:space-between;
+        }
+        /* Emerald tax savings card - striking highlight */
+        .hb-tax-card {
+            background:linear-gradient(135deg,rgba(16,185,129,0.38),rgba(4,120,87,0.28));
+            border:1px solid rgba(52,211,153,0.55);
+            box-shadow:0 0 24px rgba(16,185,129,0.18);
+        }
+        /* Orange/warm gradient card - replaces the bronze in screenshot */
+        .hb-orange-card {
+            background:linear-gradient(135deg,rgba(232,101,26,0.40),rgba(180,55,8,0.32));
+            border:1px solid rgba(232,101,26,0.50);
+        }
+        /* Wide bottom card - like "Combined Experience" in screenshot */
+        .hb-wide {
+            grid-column:span 2;
+            background:rgba(240,246,255,0.12);
+            border:1px solid rgba(255,255,255,0.22);
+            display:flex; align-items:center; gap:24px;
+        }
+        .hb-lbl {
+            font-family:var(--ff-d); font-size:13.5px; font-style:italic;
+            color:rgba(255,255,255,0.55); margin-bottom:8px; display:block;
+        }
+        .hb-val {
+            font-family:var(--ff-d); font-size:clamp(30px,3.2vw,46px);
+            font-weight:600; color:#fff; line-height:1; margin-bottom:6px; display:block;
+        }
+        .hb-accent { color:#FF9A60; }
+        .hb-sub {
+            font-size:12px; color:rgba(255,255,255,0.50); line-height:1.45; display:block;
+        }
+        /* Mini sparkline for navy card */
+        .hb-sparkline { margin:14px 0 10px; }
+        .hb-sparkline svg { display:block; }
+        /* Year dots for hold period */
+        .hb-timeline {
+            display:flex; align-items:center; gap:0; margin:14px 0 10px; flex-wrap:nowrap;
+        }
+        .hb-yr-dot {
+            width:10px; height:10px; border-radius:50%;
+            background:rgba(255,255,255,0.22); border:1.5px solid rgba(255,255,255,0.30);
+            flex-shrink:0;
+        }
+        .hb-yr-dot.active { background:#FF9A60; border-color:#FF9A60; box-shadow:0 0 8px rgba(255,154,96,0.60); }
+        .hb-yr-line { flex:1; height:1.5px; background:rgba(255,255,255,0.18); min-width:8px; }
+        .hb-exit { font-size:10px; color:rgba(255,255,255,0.45); margin-left:8px; letter-spacing:.05em; }
+        /* Wide card layout */
+        .hb-wide-val { flex-shrink:0; }
+        .hb-wide-text { font-size:13px; color:rgba(255,255,255,0.55); line-height:1.55; }
+
+        /* ── STATS DARK BANNER ── */
+        .stats-dark {
+            background:linear-gradient(135deg,#050E1F,#0A1830 50%,#060C20);
+            padding:56px 0; position:relative; z-index:1;
+        }
+        .stats-dark::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 50%,rgba(18,68,245,0.14) 0%,transparent 68%); pointer-events:none; }
+        .stats-dark-inner { max-width:1200px; margin:0 auto; padding:0 48px; }
+        .stats-dark-top { font-size:12px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,0.38); margin-bottom:6px; }
+        .stats-dark-title { font-family:var(--ff-d); font-size:clamp(28px,3.5vw,46px); font-weight:500; color:#fff; margin-bottom:36px; font-style:italic; }
+        .stats-dark-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(255,255,255,0.08); border-radius:16px; overflow:hidden; }
+        .sd-stat { padding:28px 30px; background:#050E1F; transition:background .3s; }
+        .sd-stat:hover { background:#0A1830; }
+        .sd-val { font-family:var(--ff-d); font-size:clamp(28px,3vw,42px); font-weight:600; line-height:1; margin-bottom:8px; }
+        .sd-val.blue-val { color:#5A9AFF; }
+        .sd-val.orange-val { color:#FF9A60; }
+        .sd-lbl { font-size:12px; color:rgba(255,255,255,0.50); letter-spacing:.04em; line-height:1.4; }
+
+        /* ── ZOOM REGISTRATION ── */
+        .zoom-section { padding:72px 0; position:relative; z-index:1; }
+        .zoom-header { text-align:center; margin-bottom:48px; }
+        .zoom-tag { display:inline-flex; align-items:center; gap:8px; padding:6px 16px; background:var(--blue-dim); border:1px solid var(--blue-border); border-radius:var(--r-pill); font-size:12px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:var(--blue); margin-bottom:18px; }
+        .zoom-title { font-family:var(--ff-d); font-size:clamp(36px,4.5vw,58px); font-weight:500; line-height:1.12; letter-spacing:-.014em; margin-bottom:14px; }
+        .zoom-sub { font-size:17px; color:var(--t70); line-height:1.72; max-width:600px; margin:0 auto; font-weight:300; }
+        .zoom-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; max-width:1100px; margin:0 auto; }
+        .partners-strip { background:linear-gradient(135deg,#050E1F,#0A1830); border-radius:var(--r-card); padding:36px 48px; margin-bottom:40px; max-width:1100px; margin-left:auto; margin-right:auto; }
+        .partners-label { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,0.35); text-align:center; margin-bottom:28px; }
+        .partners-logos { display:flex; align-items:center; justify-content:center; gap:20px; flex-wrap:wrap; }
+        .partner-pill { display:flex; align-items:center; justify-content:center; padding:14px 28px; border-radius:50px; transition:transform .25s, box-shadow .25s; }
+        .partner-pill:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,0,0,0.18); }
+        .partner-pill.dark { background:#0B1628; border:1px solid rgba(255,255,255,0.10); }
+        .partner-pill.light { background:#ffffff; border:1px solid rgba(0,0,0,0.07); box-shadow:0 2px 10px rgba(0,0,0,0.08); }
+        .partner-logo { height:34px; width:auto; max-width:160px; object-fit:contain; }
+        @media(max-width:680px){
+            .partners-strip { padding:28px 20px; }
+            .partners-logos { gap:14px; }
+            .partner-pill { padding:10px 20px; }
+            .partner-logo { height:24px; max-width:120px; }
+        }
+        .zoom-embed-wrap { background:rgba(255,255,255,0.52); border:1px solid var(--glass-b); border-radius:var(--r-card); overflow:hidden; box-shadow:0 8px 32px rgba(10,22,40,0.08),inset 0 1px 0 rgba(255,255,255,0.96); backdrop-filter:blur(24px); display:flex; flex-direction:column; }
+        .zoom-embed-header { padding:20px 28px; border-bottom:1px solid rgba(255,255,255,0.70); display:flex; align-items:center; gap:12px; background:rgba(255,255,255,0.40); }
+        .zoom-logo-icon { width:36px; height:36px; border-radius:9px; background:linear-gradient(135deg,#1A52FF,#0A2ECC); display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0; }
+        .zoom-embed-title { font-weight:600; font-size:15px; }
+        .zoom-embed-sub { font-size:12px; color:var(--t50); }
+        /* ── REGISTRATION FORM ── */
+        .reg-form { padding:28px 32px; display:flex; flex-direction:column; gap:16px; }
+        .reg-name-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+        .reg-field { display:flex; flex-direction:column; gap:6px; }
+        .reg-label { font-size:12px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--t50); }
+        .reg-input, .reg-select {
+            padding:13px 16px; border:1.5px solid rgba(10,22,40,0.14);
+            border-radius:10px; font-size:14.5px; font-family:var(--ff-b);
+            background:rgba(255,255,255,0.85); color:var(--text);
+            transition:border-color .2s, box-shadow .2s; outline:none; width:100%;
+            -webkit-appearance:none; appearance:none;
+        }
+        .reg-input:focus, .reg-select:focus { border-color:var(--blue); box-shadow:0 0 0 3px rgba(18,68,245,0.10); }
+        .reg-select { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230A1628' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 16px center; padding-right:40px; cursor:pointer; }
+        .reg-consent { display:flex; align-items:flex-start; gap:10px; margin-top:2px; }
+        .reg-consent input[type="checkbox"] { width:18px; height:18px; margin-top:1px; flex-shrink:0; accent-color:var(--blue); cursor:pointer; }
+        .reg-consent .consent-text { font-size:11.5px; line-height:1.55; color:var(--t70); }
+        .reg-consent .consent-text a { color:var(--blue); text-decoration:underline; }
+        .reg-submit { width:100%; padding:16px; font-size:15px; font-weight:600; border-radius:var(--r-pill); background:linear-gradient(135deg,#1A52FF,#0A2ECC); color:#fff; border:none; cursor:pointer; font-family:var(--ff-b); letter-spacing:.02em; transition:all .25s; box-shadow:0 6px 24px rgba(18,68,245,0.38); margin-top:4px; }
+        .reg-submit:hover:not(:disabled) { transform:translateY(-2px); box-shadow:0 10px 32px rgba(18,68,245,0.50); }
+        .reg-submit:disabled { opacity:0.65; cursor:not-allowed; transform:none; }
+        .reg-error { font-size:13px; color:#C0392B; text-align:center; display:none; padding:8px 12px; background:rgba(192,57,43,0.08); border-radius:8px; border:1px solid rgba(192,57,43,0.20); }
+        .reg-success { display:none; padding:56px 32px; text-align:center; flex-direction:column; align-items:center; }
+        .reg-success-icon { font-size:56px; margin-bottom:20px; }
+        .reg-success h3 { font-family:var(--ff-d); font-size:28px; font-weight:500; margin-bottom:14px; }
+        .reg-success p { font-size:15px; color:var(--t70); line-height:1.75; max-width:360px; margin:0 auto 10px; }
+        .reg-success .sig { font-size:13px; color:var(--t40); margin-top:6px; }
+        .reg-success .join-btn { margin-top:24px; }
+        @media(max-width:580px){ .reg-name-row { grid-template-columns:1fr; } .reg-form { padding:22px 20px; } }
+        .reg-details { display:flex; flex-direction:column; gap:20px; }
+        .reg-event-card { padding:32px; background:linear-gradient(135deg,#050E1F,#0A1830); border-radius:var(--r-card); color:#fff; }
+        .reg-event-label { font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,0.45); margin-bottom:6px; }
+        .reg-event-title { font-family:var(--ff-d); font-size:28px; font-weight:500; margin-bottom:18px; font-style:italic; color:#fff; }
+        .reg-detail-row { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.08); font-size:14px; }
+        .reg-detail-row:last-child { border-bottom:none; }
+        .reg-detail-icon { font-size:18px; flex-shrink:0; width:28px; text-align:center; }
+        .reg-detail-val { color:rgba(255,255,255,0.88); }
+        .reg-detail-val strong { color:#fff; }
+        .reg-will-cover { padding:28px; background:rgba(255,255,255,0.50); border:1px solid var(--glass-b); border-radius:var(--r-card); backdrop-filter:blur(20px); box-shadow:0 4px 20px rgba(10,22,40,0.06),inset 0 1px 0 rgba(255,255,255,0.96); }
+        .reg-cover-title { font-size:12px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:var(--blue); margin-bottom:16px; }
+        .reg-cover-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+        .reg-cover-list li { display:flex; align-items:center; gap:10px; font-size:14.5px; color:var(--t70); }
+        .reg-cover-list li::before { content:'✓'; color:var(--orange); font-weight:700; flex-shrink:0; }
+
+        /* ── GENERIC LAYOUT ── */
+        section { position:relative; z-index:1; }
+        .container { max-width:1200px; margin:0 auto; padding:0 48px; }
+        .sec { padding:64px 0; }
+        .sec-lbl { font-size:11px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--orange); margin-bottom:14px; }
+        .sec-title { font-family:var(--ff-d); font-size:clamp(32px,4vw,54px); font-weight:500; line-height:1.13; letter-spacing:-.012em; margin-bottom:22px; }
+        .sec-body { font-size:17px; color:var(--t70); line-height:1.78; max-width:680px; }
+        .rule { width:44px; height:2.5px; background:linear-gradient(90deg,var(--orange),transparent); margin-bottom:22px; border-radius:2px; }
+
+        /* ── GLASS CARD ── */
+        .gc {
+            background:rgba(255,255,255,0.52);
+            backdrop-filter:blur(32px) saturate(220%) brightness(1.02);
+            -webkit-backdrop-filter:blur(32px) saturate(220%) brightness(1.02);
+            border:1px solid rgba(255,255,255,0.82);
+            border-radius:var(--r-card);
+            box-shadow:0 8px 32px rgba(10,22,40,0.07),0 2px 6px rgba(10,22,40,0.04),inset 0 1px 0 rgba(255,255,255,0.96),inset 0 -1px 0 rgba(255,255,255,0.22);
+            transition:transform .32s ease,box-shadow .32s ease,background .32s ease;
+        }
+        .gc:hover {
+            background:rgba(255,255,255,0.70);
+            transform:translateY(-5px);
+            box-shadow:0 20px 52px rgba(18,68,245,0.10),0 6px 16px rgba(10,22,40,0.06),inset 0 1px 0 rgba(255,255,255,0.98);
+        }
+
+        /* ── WHY HEADER (text + video) ── */
+        .why-header { display:grid; grid-template-columns:1fr 420px; gap:48px; align-items:center; margin-bottom:36px; }
+        .why-vid-wrap { border-radius:18px; overflow:hidden; box-shadow:0 16px 48px rgba(10,22,40,0.14); border:1px solid rgba(255,255,255,0.82); flex-shrink:0; }
+        .why-vid-wrap video { width:100%; display:block; }
+        @media(max-width:960px){ .why-header { grid-template-columns:1fr; } }
+
+        /* ── WHY GRID ── */
+        .why-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:0; }
+        .why-card { padding:38px; }
+        .why-icon { width:48px; height:48px; border-radius:13px; display:flex; align-items:center; justify-content:center; background:var(--orange-dim); border:1px solid var(--orange-border); font-size:22px; margin-bottom:22px; }
+        .why-card h3 { font-family:var(--ff-d); font-size:23px; font-weight:500; margin-bottom:12px; line-height:1.32; }
+        .why-card p { font-size:15px; color:var(--t70); line-height:1.75; }
+
+        /* ── DEAL HIGHLIGHTS ── */
+        .hl-sec { background:linear-gradient(180deg,rgba(230,237,249,0.70) 0%,rgba(240,244,252,0.10) 100%); }
+        .hl-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:36px; }
+        .hl-card { padding:34px 28px; text-align:center; }
+        .hl-val { font-family:var(--ff-d); font-size:40px; font-weight:600; color:var(--blue); line-height:1; margin-bottom:8px; }
+        .hl-lbl { font-size:13px; color:var(--t70); letter-spacing:.04em; line-height:1.45; }
+        .hl-rule { width:30px; height:2px; background:linear-gradient(90deg,var(--orange),transparent); margin:13px auto; border-radius:2px; }
+        .hl-desc { font-size:13px; color:var(--t30); line-height:1.5; }
+        .upside-strip {
+            margin-top:28px; padding:28px 36px;
+            background:linear-gradient(135deg,#050E1F,#0A1830);
+            border-radius:18px;
+            display:flex; align-items:center; justify-content:space-around; flex-wrap:wrap; gap:24px;
+        }
+        .u-stat { text-align:center; }
+        .u-val { font-family:var(--ff-d); font-size:34px; font-weight:600; color:#FF9A60; }
+        .u-lbl { font-size:11px; color:rgba(255,255,255,0.48); text-transform:uppercase; letter-spacing:.07em; margin-top:4px; }
+
+        /* ── DUE DILIGENCE VIDEO ── */
+        .dd-section { padding:72px 0; background:linear-gradient(135deg,#050E1F,#0A1830); overflow:hidden; position:relative; z-index:1; }
+        .dd-section::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 65% 50%,rgba(18,68,245,0.16) 0%,transparent 65%); pointer-events:none; }
+        .dd-inner { max-width:1100px; margin:0 auto; padding:0 48px; }
+        .dd-tag { display:inline-flex; align-items:center; gap:8px; padding:6px 16px; background:rgba(232,101,26,0.22); border:1px solid rgba(232,101,26,0.45); border-radius:var(--r-pill); font-size:12px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:#FF9A60; margin-bottom:18px; }
+        .dd-title { font-family:var(--ff-d); font-size:clamp(32px,4vw,52px); font-weight:500; color:#fff; margin-bottom:14px; line-height:1.12; }
+        .dd-sub { font-size:16px; color:rgba(255,255,255,0.60); max-width:600px; line-height:1.72; margin-bottom:36px; font-weight:300; }
+        .dd-video-wrap { position:relative; border-radius:20px; overflow:hidden; box-shadow:0 24px 64px rgba(0,0,0,0.55); border:1px solid rgba(255,255,255,0.10); }
+        .dd-video-wrap video { width:100%; display:block; }
+        .dd-sound-indicator { position:absolute; bottom:20px; right:20px; display:flex; align-items:center; gap:8px; padding:8px 16px; border-radius:var(--r-pill); background:rgba(5,14,31,0.75); border:1px solid rgba(255,255,255,0.16); backdrop-filter:blur(12px); font-size:12.5px; font-weight:500; color:#fff; transition:all .4s ease; }
+        .dd-sound-indicator.sound-on { background:rgba(232,101,26,0.75); border-color:rgba(255,154,96,0.45); }
+        .scroll-hint { margin-top:20px; display:flex; align-items:center; gap:8px; font-size:13px; color:rgba(255,255,255,0.40); justify-content:center; }
+
+        /* ── BEFORE / AFTER ── */
+        .ba-section { padding:80px 0; position:relative; z-index:1; background:linear-gradient(180deg,var(--bg-sec) 0%,var(--bg) 100%); border-top:1px solid rgba(18,68,245,0.10); }
+        .ba-alert-bar { width:100%; padding:16px 28px; margin-bottom:36px; background:linear-gradient(135deg,rgba(232,101,26,0.12),rgba(255,150,0,0.08)); border:1.5px solid rgba(232,101,26,0.30); border-radius:14px; display:flex; align-items:center; gap:16px; }
+        .ba-alert-icon { font-size:26px; flex-shrink:0; }
+        .ba-alert-text { font-size:14px; color:#5C3200; line-height:1.55; }
+        .ba-alert-text strong { color:#3A1A00; display:block; font-size:15px; margin-bottom:2px; }
+        .ba-slider-wrap { margin-bottom:36px; }
+        .ba-slider-label { font-size:12px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:var(--t50); margin-bottom:14px; }
+        .ba-compare { position:relative; border-radius:18px; overflow:hidden; box-shadow:0 16px 48px rgba(10,22,40,0.14); user-select:none; cursor:ew-resize; aspect-ratio:16/9; max-height:540px; }
+        .ba-before-img,.ba-after-img { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; }
+        .ba-after-clip { position:absolute; top:0; left:0; right:0; bottom:0; overflow:hidden; clip-path:inset(0 50% 0 0); }
+        .ba-after-clip img { width:100%; height:100%; object-fit:cover; position:absolute; top:0; left:0; }
+        .ba-divider { position:absolute; top:0; bottom:0; left:50%; width:3px; background:#fff; transform:translateX(-50%); box-shadow:0 0 12px rgba(0,0,0,0.45); pointer-events:none; }
+        .ba-divider-btn { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:44px; height:44px; background:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; box-shadow:0 4px 16px rgba(0,0,0,0.30); pointer-events:none; }
+        .ba-label-before,.ba-label-after { position:absolute; bottom:16px; padding:6px 14px; border-radius:var(--r-pill); font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; }
+        .ba-label-before { left:16px; background:rgba(5,14,31,0.75); color:#fff; border:1px solid rgba(255,255,255,0.22); }
+        .ba-label-after { right:16px; background:rgba(18,68,245,0.80); color:#fff; border:1px solid rgba(90,154,255,0.40); }
+        .rendering-badge { position:absolute; top:16px; right:16px; padding:5px 12px; background:rgba(232,101,26,0.92); border-radius:var(--r-pill); font-size:11px; font-weight:700; color:#fff; letter-spacing:.05em; text-transform:uppercase; }
+        .ba-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:36px; }
+        .ba-grid-item { position:relative; border-radius:16px; overflow:hidden; aspect-ratio:4/3; box-shadow:0 8px 28px rgba(10,22,40,0.12); }
+        .ba-grid-item img { width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+        .ba-grid-item:hover img { transform:scale(1.04); }
+        .ba-item-tag { position:absolute; bottom:14px; left:14px; padding:5px 12px; border-radius:var(--r-pill); font-size:11.5px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; backdrop-filter:blur(8px); }
+        .ba-item-tag.current { background:rgba(5,14,31,0.75); color:#fff; border:1px solid rgba(255,255,255,0.20); }
+        .ba-item-tag.secondary { background:rgba(18,68,245,0.82); color:#fff; border:1px solid rgba(90,154,255,0.35); }
+        .ba-rend-overlay { position:absolute; top:12px; right:12px; padding:4px 10px; background:rgba(232,101,26,0.92); border-radius:var(--r-pill); font-size:10px; font-weight:700; color:#fff; letter-spacing:.04em; text-transform:uppercase; }
+
+        /* ── GALLERY ── */
+        .gallery-grid { display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:270px 270px; gap:12px; margin-top:36px; }
+        .g-item { border-radius:16px; overflow:hidden; position:relative; }
+        .g-item:first-child { grid-column:span 2; }
+        .g-item img { width:100%; height:100%; object-fit:cover; transition:transform .65s ease; }
+        .g-item:hover img { transform:scale(1.05); }
+        .g-item::after { content:''; position:absolute; inset:0; background:linear-gradient(to top,rgba(5,14,31,0.45) 0%,transparent 60%); pointer-events:none; }
+
+        /* ── VALUE-ADD ── */
+        .reno-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:36px; }
+        .reno-card { padding:30px 32px; }
+        .badge { display:inline-block; padding:5px 14px; border-radius:var(--r-pill); font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin-bottom:22px; }
+        .badge-b { background:var(--t06); border:1px solid rgba(255,255,255,0.12); color:var(--t70); }
+        .badge-a { background:var(--orange-dim); border:1px solid var(--orange-border); color:var(--orange); }
+        .reno-card h3 { font-family:var(--ff-d); font-size:24px; font-weight:500; margin-bottom:22px; }
+        .reno-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+        .reno-list li { display:flex; align-items:center; gap:10px; font-size:15px; color:var(--t70); }
+        .reno-list li::before { content:'→'; color:var(--orange); flex-shrink:0; }
+
+        /* ── TEAM ── */
+        .team-sec { background:linear-gradient(180deg,rgba(230,237,249,0.55) 0%,rgba(240,244,252,0.10) 100%); }
+        .team-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:36px; }
+        .team-card { overflow:hidden; padding:0; }
+        .team-photo-wrap { overflow:hidden; }
+        .team-photo { width:100%; aspect-ratio:3/4; object-fit:cover; object-position:center 12%; transition:transform .6s ease; }
+        .team-card:hover .team-photo { transform:scale(1.04); }
+        .team-info { padding:30px; }
+        .team-firm { font-size:11px; color:var(--t50); letter-spacing:.09em; text-transform:uppercase; margin-bottom:8px; }
+        .team-name { font-family:var(--ff-d); font-size:22px; font-weight:500; margin-bottom:4px; }
+        .team-role { font-size:12px; color:var(--orange); letter-spacing:.07em; text-transform:uppercase; font-weight:500; margin-bottom:18px; }
+        .team-bio { font-size:14px; color:var(--t70); line-height:1.74; }
+        .mission-quote { margin-top:36px; padding:30px 40px; background:rgba(255,255,255,0.40); backdrop-filter:blur(24px); border:1px solid rgba(255,255,255,0.82); box-shadow:0 6px 28px rgba(10,22,40,0.06),inset 0 1px 0 rgba(255,255,255,0.96); border-radius:18px; font-family:var(--ff-d); font-size:18px; font-style:italic; color:var(--t70); line-height:1.80; text-align:center; }
+
+        /* ── TESTIMONIALS ── */
+        .test-sec { background:linear-gradient(180deg,rgba(230,237,249,0.45) 0%,rgba(240,244,252,0.10) 100%); }
+        .test-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:36px; }
+        .test-card { padding:38px; }
+        .stars { display:flex; gap:3px; color:var(--orange); font-size:14px; margin-bottom:12px; }
+        .qm { font-family:var(--ff-d); font-size:60px; line-height:1; color:var(--orange); opacity:.30; display:block; margin-bottom:10px; }
+        .test-text { font-family:var(--ff-d); font-size:16.5px; font-style:italic; line-height:1.72; color:var(--text); margin-bottom:26px; }
+        .test-author { display:flex; align-items:center; gap:12px; }
+        .author-av { width:46px; height:46px; border-radius:50%; background:linear-gradient(135deg,rgba(18,68,245,0.22),rgba(232,101,26,0.18)); border:1px solid rgba(18,68,245,0.20); display:flex; align-items:center; justify-content:center; font-weight:600; font-size:16px; color:var(--blue); flex-shrink:0; }
+        .author-name { font-weight:600; font-size:14px; }
+        .author-role { font-size:12px; color:var(--t50); margin-top:2px; }
+
+        /* ── FINAL CTA ── */
+        .final-cta { padding:72px 0; background:linear-gradient(135deg,#050E1F,#0A1830); text-align:center; position:relative; z-index:1; overflow:hidden; }
+        .final-cta::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 50%,rgba(232,101,26,0.14) 0%,transparent 65%); pointer-events:none; }
+        .final-cta .container { position:relative; z-index:2; }
+        .final-cta-tag { display:inline-flex; align-items:center; gap:8px; padding:6px 16px; background:rgba(232,101,26,0.22); border:1px solid rgba(232,101,26,0.45); border-radius:var(--r-pill); font-size:12px; font-weight:600; letter-spacing:.10em; text-transform:uppercase; color:#FF9A60; margin-bottom:22px; }
+        .final-cta h2 { font-family:var(--ff-d); font-size:clamp(36px,4.5vw,62px); font-weight:500; color:#fff; margin-bottom:16px; line-height:1.10; }
+        .final-cta p { font-size:17px; color:rgba(255,255,255,0.60); max-width:540px; margin:0 auto 36px; line-height:1.72; font-weight:300; }
+        .final-cta-btns { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+
+        /* ── PARTNER STRIP ── */
+        .strip { padding:32px 0; background:rgba(255,255,255,0.45); backdrop-filter:blur(24px); border-top:1px solid rgba(255,255,255,0.82); border-bottom:1px solid rgba(255,255,255,0.60); position:relative; z-index:1; overflow:hidden; }
+        .strip-inner { display:flex; align-items:center; justify-content:center; gap:48px; flex-wrap:wrap; padding:0 20px; }
+        .strip-logo { height:38px; width:auto; max-width:140px; opacity:0.80; filter:grayscale(10%) brightness(0.92); transition:opacity .3s; }
+        .strip-logo:hover { opacity:1; }
+        @media(max-width:680px){
+            .strip-inner { gap:20px; }
+            .strip-logo { height:28px; max-width:110px; }
+        }
+
+        /* ── DISCLAIMER ── */
+        .disc-sec { padding:48px 0; border-top:1px solid var(--t10); }
+        .disc-title { font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--t70); margin-bottom:14px; }
+        .disc-text { font-size:11.5px; color:rgba(10,22,40,0.42); line-height:1.80; }
+        .disc-text + .disc-text { margin-top:12px; }
+
+        /* ── FOOTER ── */
+        footer { padding:44px 0; border-top:1px solid var(--t10); position:relative; z-index:1; }
+        .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:22px; flex-wrap:wrap; }
+        .footer-logos { display:flex; align-items:center; gap:22px; }
+        .footer-logo { height:28px; width:auto; opacity:0.58; }
+        .footer-copy { font-size:13px; color:var(--t30); }
+        .footer-links { display:flex; gap:22px; flex-wrap:wrap; }
+        .fl { font-size:13px; color:var(--t30); text-decoration:none; transition:color .2s; }
+        .fl:hover { color:var(--t70); }
+
+        /* ── SCROLL ANIMATION ── */
+        .fu { opacity:0; transform:translateY(28px); transition:opacity .72s ease,transform .72s ease; }
+        .fu.vis { opacity:1; transform:translateY(0); }
+
+        /* ── RESPONSIVE ── */
+        @media(max-width:1024px){
+            .hero-content { grid-template-columns:1fr; gap:36px; }
+            .hero-bento { max-width:500px; }
+        }
+        @media(max-width:960px){
+            .why-grid,.hl-grid,.team-grid,.reno-grid,.test-grid,.stats-dark-grid,.zoom-grid,.ba-grid { grid-template-columns:1fr !important; }
+            .gallery-grid { grid-template-columns:1fr 1fr; grid-template-rows:auto; }
+            .g-item:first-child { grid-column:span 2; height:240px; }
+            .g-item { height:220px; }
+            .hb-wide { grid-column:span 1; }
+        }
+        @media(max-width:680px){
+            #nav { padding:13px 20px; }
+            .nav-logo { height:22px; }
+            .btn-ghost { display:none !important; }
+            .hero-content,.container,.dd-inner,.stats-dark-inner { padding-left:20px; padding-right:20px; }
+            .hero-bento { grid-template-columns:1fr; }
+            .hb-wide { grid-row:span 1; grid-column:span 1; }
+            .cd-inner { gap:20px; padding:0 20px; }
+            .cd-num { font-size:28px; padding:8px 10px; }
+            .gallery-grid { grid-template-columns:1fr; }
+            .g-item,.g-item:first-child { grid-column:span 1; height:220px; }
+            .upside-strip { flex-direction:column; gap:18px; }
+            .ba-compare { aspect-ratio:4/3; }
+        }
+
+        [hidden] { display:none !important; }
+
+        /* brand lockup (mpc-4g identity, png-4g artwork, 2026-09-03) */
+        .brand { display:inline-flex; align-items:center; text-decoration:none; color:inherit; }
+        .brand-img { display:block; height:52px; width:auto; }
+        .brand.brand-lg .brand-img { height:58px; }
+        @media(max-width:680px){ .brand-img { height:40px; } .brand.brand-lg .brand-img { height:46px; } }
+        /* ── MOBILE MENU (apply_mobile_nav.py) ── */
+        .nav-burger { display:none; position:relative; width:44px; height:44px; flex:0 0 44px; padding:0; border-radius:50%; border:1px solid var(--t10); background:rgba(255,255,255,0.72); cursor:pointer; -webkit-tap-highlight-color:transparent; }
+        .nav-burger span { position:absolute; left:12px; width:18px; height:2px; border-radius:2px; background:var(--navy); transition:transform .28s ease, opacity .2s ease, top .28s ease; }
+        .nav-burger span:nth-child(1) { top:14px; }
+        .nav-burger span:nth-child(2) { top:20px; }
+        .nav-burger span:nth-child(3) { top:26px; }
+        #nav.nav-open .nav-burger span:nth-child(1) { top:20px; transform:rotate(45deg); }
+        #nav.nav-open .nav-burger span:nth-child(2) { opacity:0; }
+        #nav.nav-open .nav-burger span:nth-child(3) { top:20px; transform:rotate(-45deg); }
+        .nav-burger:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+        @media(max-width:860px){
+            .nav-burger { display:block; }
+            #nav .nav-links { position:absolute; top:calc(100% + 8px); left:12px; right:12px; flex-direction:column; gap:0; padding:8px; background:#fff; border:1px solid var(--t06); border-radius:22px; box-shadow:0 24px 64px rgba(10,22,40,0.18); max-height:calc(100vh - 110px); overflow-y:auto; }
+            #nav.nav-open .nav-links { display:flex; animation:navDrop .22s ease; }
+            /* dims the page under the open menu and catches the tap that closes it (the nav's backdrop-filter makes it the containing block) */
+            #nav.nav-open::after { content:""; position:fixed; left:0; right:0; top:100%; height:100vh; z-index:-1; background:rgba(5,14,31,0.30); }
+            #nav .nav-links .nav-link { display:block; padding:15px 18px; font-size:16px; color:var(--text); border-radius:14px; }
+            #nav .nav-links .nav-link + .nav-link { border-top:1px solid var(--t06); }
+            #nav .nav-links .nav-link:active { background:var(--t06); }
+        }
+        /* when logo + button + burger do not fit (measured by the script), the button moves into the panel */
+        .nav-menu-cta { display:none; }
+        #nav.nav-tight .nav-actions .btn { display:none; }
+        #nav.nav-tight .nav-links .nav-menu-cta { display:block; margin:10px 6px 6px; text-align:center; }
+        @keyframes navDrop { from { opacity:0; transform:translateY(-8px); } to { opacity:1; transform:none; } }
+        @media(max-width:480px){
+            #nav { padding:12px 16px; }
+            #nav .brand-img { height:34px; }
+            #nav .nav-actions { gap:8px; }
+            #nav .nav-actions .btn { padding:11px 18px; font-size:13px; white-space:nowrap; }
+        }
+        @media (prefers-reduced-motion: reduce){ #nav.nav-open .nav-links { animation:none; } .nav-burger span { transition:none; } }
+        /* ── /MOBILE MENU ── */
+        /* ── MOBILE FIX: deal strip and bullets (apply_mobile_fixes.py) ── */
+        .reno-list li, .reg-cover-list li { align-items:baseline; }
+        @media(max-width:680px){ .strip-inner > span[style*="width:1px"] { display:none; } }
+        /* ── MOBILE FIX: tablet: deal hero cards (apply_mobile_fixes.py) ── */
+        @media(max-width:1180px){ .hero-bento { max-width:none; } }
+@font-face{font-family:Jost;src:url(assets/jost-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Newsreader;src:url(assets/newsreader-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Newsreader;src:url(assets/newsreader-italic-latin.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+html{scroll-padding-top:88px}
+.hero{background:#0a1628;min-height:100svh}
+.hero-vid-wrap picture,.hero-vid-wrap img{display:block;width:100%;height:100%;object-fit:cover;object-position:57% 52%}
+.hero-vid-wrap:after{background:linear-gradient(110deg,rgba(4,13,30,.87),rgba(4,14,30,.69) 38%,rgba(4,14,30,.26) 84%),linear-gradient(0deg,#030c1c66,transparent 45%)}
+.image-credit{position:absolute;right:24px;bottom:18px;color:#f8faff;background:#0713259c;font-size:11px;letter-spacing:.04em;border:1px solid #ffffff35;border-radius:24px;padding:4px 12px;backdrop-filter:blur(8px);z-index:2}
+.live-dot{animation:none}
+.hero-tag,.hero-sub,.hb-sub,.hb-wide-text,.hb-lbl,.dd-sub,.sd-lbl,.final-cta p,.hb-exit,.partners-label{color:#f1f5fbe6}
+.hb-card{box-shadow:inset 0 1px 0 #ffffff21,0 6px 20px #09132b1a}
+.hb-frost,.hb-wide{background:linear-gradient(120deg,#eaf4ff33,#0a193983),#10213e54}
+.hb-tax-card{background:linear-gradient(130deg,#0d6a58aa,#0a4b42aa)}
+.hb-orange-card{background:linear-gradient(130deg,#ab4e1dce,#732e11b8)}
+.hb-lbl{font-size:16px}
+.hb-wide-text{font-size:14px}
+.hb-sub{font-size:13px}
+.hb-frost{text-decoration:none;transition:border .2s}
+.hb-frost:hover{border-color:#ffb78c}
+.hero-ctas .btn{padding:16px 27px}
+.why-icon{color:var(--orange-dk)}
+.poster{position:relative;isolation:isolate;aspect-ratio:16/9;display:flex;align-items:flex-end;justify-content:flex-start;background:#0a1830}
+.poster>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.poster:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#040c1ed9,transparent 53%)}
+.poster-note{display:flex;gap:10px;align-items:center;margin:5%;padding:8px 15px;border-radius:24px;background:#0c1838a1;border:1px solid #ffffff61;color:#fff;font-size:14px;backdrop-filter:blur(16px)}
+.poster-note svg{color:#ffad7b}
+.why-vid-wrap.poster{background:radial-gradient(at 70% 34%,#375981,#0a1a37 76%)}
+.why-vid-wrap.poster>img{object-fit:contain;object-position:right bottom;left:auto;width:62%;top:7%;height:102%}
+.poster-title{font:500 clamp(27px,3vw,35px)/1.1 var(--ff-d);color:#fff;position:absolute;left:6%;top:16%;max-width:56%}
+.poster-title em{color:#ffaf80}
+.dd-video-wrap{max-width:1000px}
+.ba-alert-icon{color:var(--orange-dk);line-height:1}
+.ba-compare:focus-within{outline:3px solid var(--blue);outline-offset:4px}
+#ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y;margin:0;z-index:5}
+.ba-grid-item{display:block;cursor:zoom-in;border:0;text-align:left}
+.ba-grid-item:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.fine-note{font-size:13px;color:var(--t70);line-height:1.55;margin-top:18px}
+.test-sec .fine-note{text-align:center}
+dialog{margin:auto;border:0;border-radius:20px;background:var(--navy);color:white;width:min(1100px,94vw);max-width:96vw;overflow:hidden}
+dialog::backdrop{background:#030a19dd;backdrop-filter:blur(8px)}
+dialog img{display:block;width:100%;max-height:77vh;object-fit:contain}
+.photo-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px}
+.photo-tools button{color:white;font:inherit;background:#ffffff12;border:1px solid #ffffff55;border-radius:25px;min-width:42px;height:42px;cursor:pointer}
+.photo-tools button:hover{background:#ffffff33}
+.photo-tools span{margin-right:auto}
+body:has(dialog[open]){overflow:hidden}
+.partner-pill{font:500 24px/1 var(--ff-d);color:white}
+.zoom-embed-wrap{align-self:start}
+.contact-panel{padding:clamp(22px,4vw,40px)}
+.contact-panel h3{font:500 36px/1.1 var(--ff-d);margin:12px 0}
+.contact-panel p{font-size:16px;line-height:1.62;color:var(--t70)}
+.contact-panel a{overflow-wrap:anywhere}
+.contact-panel .btn{margin:22px 0 12px}
+.contact-img{width:100%;height:clamp(185px,21vw,290px);object-fit:cover;display:block}
+.address-link{display:block;font-size:14px;color:var(--blue)}
+.reg-event-card table{border-collapse:collapse;width:100%;font-size:15px;text-align:right;line-height:1.4;color:white;font-variant-numeric:tabular-nums}
+.reg-event-card thead{font-size:13px;color:#ffc094}
+.reg-event-card :is(th,td){padding:10px 0;border-bottom:1px solid #ffffff24;font-weight:500}
+.reg-event-card tr>:first-child{text-align:left}
+.reg-event-card .terms{margin-top:16px;color:#dfebff;font-size:13px;line-height:1.55}
+.reg-event-label{color:#ffb578}
+.disc-text{color:var(--t70);font-size:12.5px}
+.eligibility{padding:22px 26px;line-height:1.65;color:var(--t70);font-size:14px}
+@media(max-width:1024px){
+ .hero-content{grid-template-columns:minmax(0,1fr);gap:32px}
+ .hero-vid-wrap img{object-position:66% center}
+ .hb-wide{grid-column:1/-1}
+ .hero-bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero-vid-wrap:after{background:linear-gradient(100deg,#041022d7,#04102252),linear-gradient(0deg,#0410229e,transparent)}
+}
+@media(min-width:681px) and (max-width:960px){
+ .ba-grid,.why-grid,.stats-dark-grid{grid-template-columns:1fr 1fr!important}
+ .team-card,.test-card{max-width:560px;margin:auto}
+ .why-vid-wrap{max-width:540px}
+ .zoom-grid{max-width:610px}
+}
+@media(max-width:680px){
+ .hero-content{padding-top:103px;padding-bottom:62px;gap:26px}
+ .hero-title{font-size:clamp(43px,12.5vw,64px);line-height:1.04;margin-bottom:12px}
+ .hero-tag,.live-badge{font-size:10.5px;margin-bottom:13px;padding:5px 11px}
+ .hero-sub{line-height:1.55;font-weight:400}
+ .purchase-price{font-size:13px;padding:9px 12px;margin-bottom:20px}
+ .hero-ctas{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .hero-ctas .btn{font-size:14px;padding:13px 7px;justify-content:center;text-align:center}
+ .hb-card{padding:17px 13px}
+ .hb-timeline{margin:9px 0}
+ .hb-yr-line{min-width:3px}
+ .hb-exit{font-size:9px;margin-left:5px}
+ .hb-lbl{font-size:14px}
+ .hb-sub,.hb-wide-text{font-size:12px}
+ .hb-wide{gap:18px}
+ .hb-wide .hb-val{font-size:26px}
+ .hb-val{font-size:29px}
+ .image-credit{right:20px;bottom:17px}
+ .stats-dark-grid{grid-template-columns:1fr 1fr!important}
+ .sd-stat{padding:23px 14px}
+ .ba-alert-bar{padding:16px;align-items:start}
+ .ba-alert-icon{display:none}
+ .ba-label-after,.ba-label-before{font-size:10px;padding:5px 10px;bottom:10px}
+ .poster-note{font-size:12px;padding:6px 12px}
+ .reg-event-card,.reg-will-cover{padding:24px 18px}
+ .reg-event-card table{font-size:14px}
+ .zoom-grid>*{min-width:0}
+ .zoom-grid{grid-template-columns:minmax(0,1fr)!important}
+ .photo-tools{font-size:14px;gap:6px;padding:9px}
+ .poster-title{font-size:clamp(22px,6vw,32px)}
+}
+@media(max-width:360px){.hb-lbl,.hb-sub{font-size:12px}.hb-wide{gap:10px}.hb-val{font-size:25px}.hb-exit{display:none}.hero-ctas .btn{font-size:12px}.hb-card{padding:14px 10px}.photo-tools button{min-width:36px}.reg-event-card thead{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.fu{opacity:1;transform:none}}
+@media print{.fu{opacity:1;transform:none}#nav{position:static}.hero{min-height:auto}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+
+/* Keep the smallest phones legible, including full dollar amounts. */
+.stats-dark-top,.scroll-hint{color:#c8d3eb}
+.scroll-hint{text-underline-offset:4px}
+.footer-copy,.fl,.author-role,.zoom-embed-sub,.ba-slider-label{color:#485775}
+.sec-lbl,.team-role{color:#b3470f}
+.ba-compare{width:100%}
+.ba-grid-item{font-family:var(--ff-b)}
+.hero-ctas .btn{display:inline-flex;align-items:center}
+.hb-yr-dot:last-of-type{background:#ffa66e;border-color:#ffac77}
+.purchase-price{white-space:nowrap}
+@media(max-width:390px){
+    .sd-stat{padding:18px 10px}
+    .sd-val{font-size:clamp(22px,7.1vw,27px)}
+    .sd-lbl{letter-spacing:0;font-size:11.5px}
+    .stats-dark-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+    .purchase-price{font-size:clamp(11px,3.33vw,13px);letter-spacing:0}
+}
+@media(max-width:340px){
+    .hero-tag{letter-spacing:.065em}
+    .ba-label-before,.ba-label-after{letter-spacing:0;font-size:9px}
+    .hb-wide .hb-val{font-size:22px}
+    .hb-wide .hb-lbl{font-size:11px}
+}
+@media(min-width:861px) and (max-width:1024px){
+    #nav{padding-left:24px;padding-right:24px}
+    .nav-links{gap:17px}
+    #nav .brand-img{height:44px}
+}
+    </style>
+    <noscript><style>.fu{opacity:1;transform:none}.ba-grid-item{cursor:default}#ba-range,.ba-divider{display:none}</style></noscript>
+</head>
+<body>
+
+<div class="amb amb-1"></div>
+<div class="amb amb-2"></div>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<nav id="nav">
+    <div class="nav-logos"><a href="https://www.milapennchazak.com/" class="brand" aria-label="Mila Penn Chazak"><img src="assets/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
+    <div class="nav-links" id="nav-menu">
+        <a href="https://www.milapennchazak.com/" class="nav-link">The Firm</a>
+        <a href="#register" class="nav-link">Contact</a>
+        <a href="#due-diligence" class="nav-link">Due Diligence</a>
+        <a href="#transformation" class="nav-link">The Vision</a>
+        <a href="#team-section" class="nav-link">Team</a>
+        <a href="#register" class="btn btn-primary nav-menu-cta">Get in Touch →</a>
+    </div>
+    <div class="nav-actions">
+        <a href="#register" class="btn btn-primary">Get in Touch →</a>
+        <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+
+
+<main>
+<section class="hero" id="hero">
+    <div class="hero-vid-wrap" data-video-slot="aerial">
+        <picture>
+            <source media="(max-width: 1720px) and (max-resolution: 1.2dppx), (max-width: 680px)" srcset="assets/twin-springs-small.webp">
+            <img src="assets/twin-springs.webp" width="3840" height="2160" alt="Illustrated aerial view of Twin Springs among mature trees" fetchpriority="high">
+        </picture>
+    </div>
+    <span class="image-credit">AI-generated illustration</span>
+    <div class="hero-content">
+        <div class="hero-text">
+            <div class="live-badge"><span class="live-dot"></span>Proposed acquisition</div>
+            <div class="hero-tag">100 apartments &nbsp;·&nbsp; Norcross, Georgia</div>
+            <h1 class="hero-title">Twin Springs<br><em>Apartments</em></h1>
+            <p class="hero-sub">Mila Penn Chazak plans to acquire this garden apartment community in Gwinnett County, lower operating costs and renovate 32 homes as they become vacant.</p>
+            <div class="purchase-price">$13.4M purchase price &nbsp;·&nbsp; $134,000 per home</div>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn btn-orange-lg">Request details &rarr;</a>
+                <a href="#due-diligence" class="btn btn-hero-white">Explore the property</a>
+            </div>
+        </div>
+        <div class="hero-bento">
+            <a href="#classes" class="hb-card hb-frost" aria-label="Class B target average annual return of 17.6%. Compare all three classes.">
+                <span class="hb-lbl">Class B target</span>
+                <span class="hb-val"><span class="hb-accent">17.6%</span></span>
+                <span class="hb-sub">Average annual return<br>Compare classes &rarr;</span>
+            </a>
+            <div class="hb-card hb-tax-card">
+                <span class="hb-lbl">Tax benefits</span>
+                <span class="hb-val">Pending</span>
+                <span class="hb-sub">First-year depreciation under review</span>
+            </div>
+            <div class="hb-card hb-orange-card">
+                <span class="hb-lbl">Occupancy</span>
+                <span class="hb-val">93<span class="hb-accent">%</span></span>
+                <span class="hb-sub">Reported occupancy at Twin Springs</span>
+            </div>
+            <div class="hb-card hb-navy-card">
+                <div>
+                    <span class="hb-lbl">Target hold</span>
+                    <span class="hb-val">5<span class="hb-accent"> years</span></span>
+                </div>
+                <div class="hb-timeline" aria-hidden="true">
+                    <div class="hb-yr-dot"></div>
+                    <div class="hb-yr-line"></div>
+                    <div class="hb-yr-dot"></div>
+                    <div class="hb-yr-line"></div>
+                    <div class="hb-yr-dot"></div>
+                    <div class="hb-yr-line"></div>
+                    <div class="hb-yr-dot"></div>
+                    <div class="hb-yr-line"></div>
+                    <div class="hb-yr-dot"></div>
+                    <span class="hb-exit">→ EXIT</span>
+                </div>
+                <span class="hb-sub">Planned sale in year five</span>
+            </div>
+
+            <div class="hb-card hb-wide">
+                <div class="hb-wide-val">
+                    <span class="hb-lbl">Gwinnett County</span>
+                    <span class="hb-val"><span class="hb-accent">+</span>21,900</span>
+                </div>
+                <div class="hb-wide-text">Projected job growth from 2026 to 2031, based on Atlanta Regional Commission forecasts.</div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Partner Strip -->
+<div class="strip">
+    <div class="container">
+        <div class="strip-inner">
+            <a href="https://www.milapennchazak.com/" class="brand brand-lg" aria-label="Mila Penn Chazak"><img src="assets/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a>
+            <span style="width:1px;height:32px;background:var(--t10);margin:0 8px;"></span>
+            <span style="font-size:13px;color:var(--t50);letter-spacing:.08em;">Brought to you by Mila Penn Chazak</span>
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════ STATS DARK BANNER ═══════════════ -->
+<div class="stats-dark">
+    <div class="stats-dark-inner">
+        <div class="stats-dark-top">By the numbers · Twin Springs Apartments</div>
+        <div class="stats-dark-title">The Opportunity <em>at a glance</em></div>
+        <div class="stats-dark-grid">
+            <div class="sd-stat"><div class="sd-val orange-val">100</div><div class="sd-lbl">Apartments<br>One and two bedrooms</div></div>
+            <div class="sd-stat"><div class="sd-val blue-val">$1,497</div><div class="sd-lbl">Average monthly rent<br>per apartment</div></div>
+            <div class="sd-stat"><div class="sd-val orange-val">$134,100</div><div class="sd-lbl">Projected annual<br>operating savings</div></div>
+            <div class="sd-stat"><div class="sd-val blue-val">$187,600</div><div class="sd-lbl">Proposed budget<br>for improvements</div></div>
+        </div>
+    </div>
+</div>
+
+
+<section class="sec" id="opportunity">
+    <div class="container">
+        <div class="why-header fu">
+            <div>
+                <div class="sec-lbl">The investment case</div>
+                <h2 class="sec-title">Why Twin Springs?<br>Start with the price.</h2>
+                <p class="sec-body">The seller spent about $162,876 per apartment to buy and improve the property. At $134,000 per apartment, the proposed purchase price is 17.7% below that cost.</p>
+            </div>
+            <div>
+                <p class="sec-lbl" style="margin-bottom:12px">A message from Dr. Kirk A. Campbell</p>
+                <div class="why-vid-wrap poster" data-video-slot="introduction">
+                    <img src="assets/kirk.webp" alt="Dr. Kirk A. Campbell" loading="lazy">
+                    <span class="poster-title">Inside<br><em>Twin Springs</em></span>
+                    <span class="poster-note"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm12 5 6-4v12l-6-4"/></svg> Video coming soon</span>
+                </div>
+            </div>
+        </div>
+        <div class="why-grid">
+            <div class="why-card gc fu">
+                <div class="why-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3z M9 21v-8h6v8"/></svg></div>
+                <h3>Homes for local renters</h3><p>Twin Springs offers four floor plans from 900 to 1,200 square feet. Residents share a pool, a playground and shaded picnic areas.</p>
+            </div>
+            <div class="why-card gc fu">
+                <div class="why-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4v16h17 M7 7l5 5 4-4 5 5 M16 13h5V8"/></svg></div>
+                <h3>Lower operating costs</h3><p>The plan calls for reducing the management fee from 6.5% to 3% of effective gross income and cutting administrative and marketing expenses.</p>
+            </div>
+            <div class="why-card gc fu">
+                <div class="why-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20V4h16v16H4z M8 8h8 M8 12h3 M15 12h1 M8 16h3 M15 16h1"/></svg></div>
+                <h3>What the first year assumes</h3><p>The projected $911,503 in first-year net operating income already includes $134,100 in annual savings. Actual expenses will depend on the final management agreement.</p>
+            </div>
+            <div class="why-card gc fu">
+                <div class="why-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18M6 21v-5h3v5m3 0V11h3v10m3 0V6h3v15M3 11l8-8m-6 0h6v6"/></svg></div>
+                <h3>What improvements could add</h3><p>The team estimates that renovations, washer and dryer rentals and community internet service could add $49,400 to annual net operating income by year five.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="dd-section" id="due-diligence">
+    <div class="dd-inner">
+        <div class="fu">
+            <div class="dd-tag">Due diligence</div>
+            <h2 class="dd-title">A closer look at<br>Twin Springs.</h2>
+            <p class="dd-sub">Built in 1985, Twin Springs sits at 1012 Harbins Road NW in Norcross, Georgia. Our walkthrough will cover the grounds, the apartments and where we plan to invest.</p>
+        </div>
+        <div class="dd-video-wrap fu poster" data-video-slot="due-diligence">
+            <img src="assets/pool.webp" alt="The landscaped grounds and swimming pool at Twin Springs" loading="lazy">
+            <span class="poster-note"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm12 5 6-4v12l-6-4"/></svg> Property walkthrough coming soon</span>
+        </div>
+        <a class="scroll-hint fu" href="#transformation"><span>↓</span> Explore the improvement plan</a>
+    </div>
+</section>
+
+<section class="ba-section" id="transformation">
+    <div class="container">
+        <div class="fu">
+            <div class="sec-lbl">The transformation vision</div>
+            <h2 class="sec-title">32 homes with<br>original finishes.</h2>
+            <p class="sec-body">The team plans to update these apartments between leases. Across the community, residents would also have access to washer and dryer rentals and an internet plan negotiated for the property.</p>
+        </div>
+        <div class="ba-alert-bar fu">
+            <div class="ba-alert-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18 M12 11v5 M12 8h.01"/></svg></div>
+            <div class="ba-alert-text">
+                <strong>About these images</strong>
+                The photos show Twin Springs and sample interiors. Some rooms may be virtually staged. Finishes vary by apartment, and the renovation designs are still under review.
+            </div>
+        </div>
+        <div class="ba-slider-wrap fu">
+            <div class="ba-slider-label">Drag to explore the pool and playground</div>
+            <div class="ba-compare" id="ba-playground">
+                <img class="ba-before-img" src="assets/playground.webp" alt="Twin Springs playground" loading="lazy">
+                <div class="ba-after-clip" id="ba-clip">
+                    <img src="assets/courtyard.webp" alt="Twin Springs pool deck and courtyard" loading="lazy">
+                </div>
+                <div class="ba-divider" id="ba-divider" aria-hidden="true"><div class="ba-divider-btn">↔</div></div>
+                <div class="ba-label-before">Pool deck</div>
+                <div class="ba-label-after">Playground</div>
+                <input type="range" min="0" max="100" value="50" id="ba-range" aria-label="Reveal more of the pool on the left or the playground on the right">
+            </div>
+        </div>
+        <div class="fu"><div class="sec-lbl">Inside the apartments</div></div>
+        <div class="ba-grid">
+            <button class="ba-grid-item fu" type="button" aria-label="Enlarge photo of living room" aria-haspopup="dialog">
+                <img src="assets/fireplace.webp" alt="A fireplace with built-in shelving and large windows" loading="lazy">
+                <span class="ba-item-tag current">Living room</span>
+            </button>
+            <button class="ba-grid-item fu" type="button" aria-label="Enlarge photo of living and dining" aria-haspopup="dialog">
+                <img src="assets/dining.webp" alt="View past the fireplace into the dining area" loading="lazy">
+                <span class="ba-item-tag secondary">Living and dining</span>
+            </button>
+            <button class="ba-grid-item fu" type="button" aria-label="Enlarge photo of kitchen" aria-haspopup="dialog">
+                <img src="assets/kitchen.webp" alt="A galley kitchen with upper and lower cabinets" loading="lazy">
+                <span class="ba-item-tag current">Kitchen</span>
+            </button>
+            <button class="ba-grid-item fu" type="button" aria-label="Enlarge photo of laundry" aria-haspopup="dialog">
+                <img src="assets/laundry.webp" alt="Laundry appliances next to the kitchen" loading="lazy">
+                <span class="ba-item-tag secondary">Laundry</span>
+            </button>
+            <button class="ba-grid-item fu" type="button" aria-label="Enlarge photo of bedroom" aria-haspopup="dialog">
+                <img src="assets/bedroom.webp" alt="A bedroom with two windows" loading="lazy">
+                <span class="ba-item-tag current">Bedroom</span>
+            </button>
+            <button class="ba-grid-item fu" type="button" aria-label="Enlarge photo of bathroom" aria-haspopup="dialog">
+                <img src="assets/bathroom.webp" alt="A bathroom vanity next to the bath" loading="lazy">
+                <span class="ba-item-tag secondary">Bathroom</span>
+            </button>
+
+        </div>
+        <dialog id="photos" aria-labelledby="photo-title">
+            <img alt="" id="photo-full">
+            <div class="photo-tools">
+                <span id="photo-title" aria-live="polite"></span>
+                <button type="button" aria-label="Previous photo" id="previous">←</button>
+                <button type="button" aria-label="Next photo" id="next">→</button>
+                <button type="button" aria-label="Close photos" id="dismiss" autofocus>×</button>
+            </div>
+        </dialog>
+        <div class="reno-grid" style="margin-top:28px">
+            <div class="reno-card gc fu">
+                <span class="badge badge-b">Current property</span>
+                <h3>Twin Springs today</h3>
+                <ul class="reno-list">
+                    <li>100 apartments with one or two bedrooms</li>
+                    <li>Four layouts from 900 to 1,200 square feet</li>
+                    <li>32 apartments with original finishes</li>
+                    <li>Pool, playground and picnic areas</li>
+                </ul>
+            </div>
+            <div class="reno-card gc fu">
+                <span class="badge badge-a">Proposed improvements</span>
+                <h3>How we would use $187,600</h3>
+                <ul class="reno-list">
+                    <li>Renovate original interiors as apartments become vacant</li>
+                    <li>Offer washers and dryers for rent</li>
+                    <li>Arrange internet service for the community</li>
+                    <li>Track spending and rental income as the work progresses</li>
+                </ul>
+            </div>
+        </div>
+        <p class="fine-note">The proposed budget covers all three improvements. Costs, timing and the final scope may change.</p>
+    </div>
+</section>
+<!-- ═══════════════ TEAM ═══════════════ -->
+<section class="sec team-sec" id="team-section">
+    <div class="container">
+        <div class="fu">
+            <div class="sec-lbl">The Team</div>
+
+            <h2 class="sec-title">Meet the founding<br>principals.</h2>
+            <p class="sec-body">Dr. Kirk Campbell, Rosanmi Campbell and J. Claude Mouaffi lead Mila Penn Chazak. Together they bring experience in multifamily ownership, operations and capital markets.</p>
+        </div>
+        <div class="team-grid">
+            <div class="gc team-card fu">
+                <div class="team-photo-wrap"><img src="assets/kirk.webp" alt="Dr. Kirk A. Campbell" class="team-photo" loading="lazy"></div>
+                <div class="team-info">
+                    <div class="team-firm">Mila Penn Chazak</div>
+                    <h3 class="team-name">Dr. Kirk A. Campbell</h3>
+                    <div class="team-role">Founding Principal</div>
+                    <p class="team-bio">Associate Professor of Orthopedic Surgery at NYU Langone Health. His real estate portfolio spans 1,000+ multifamily units, boutique hotel keys, mobile home pads, parking assets, and ground-up developments - built alongside a full-time academic medical practice.</p>
+                </div>
+            </div>
+            <div class="gc team-card fu">
+                <div class="team-photo-wrap"><img src="assets/rosanmi.webp" alt="Rosanmi M. Campbell" class="team-photo" loading="lazy"></div>
+                <div class="team-info">
+                    <div class="team-firm">Mila Penn Chazak</div>
+                    <h3 class="team-name">Rosanmi M. Campbell</h3>
+                    <div class="team-role">Founding Principal</div>
+                    <p class="team-bio">Former educator turned full-time investor and operator. She transitioned out of a W-2 career by building passive income through multifamily real estate - and now dedicates herself full-time to helping others do the same.</p>
+                </div>
+            </div>
+            <div class="gc team-card fu">
+                <div class="team-photo-wrap"><img src="assets/claude.webp" alt="J. Claude Mouaffi" class="team-photo" loading="lazy"></div>
+                <div class="team-info">
+                    <div class="team-firm">Mila Penn Chazak</div>
+                    <h3 class="team-name">J. Claude Mouaffi</h3>
+                    <div class="team-role">Founding Principal</div>
+                    <p class="team-bio">Founding Principal of Mila Penn Chazak, with deep expertise in real estate capital formation and alternative investment structuring. He brings a proven deal-sourcing framework and capital markets perspective that complements the firm's operational strength.</p>
+                </div>
+            </div>
+        </div>
+        <div class="mission-quote fu">
+            "We believe in investing with purpose, managing with integrity, and growing together - providing a modern path to financial freedom that complements a traditional portfolio and restores the kind of passive income opportunities physicians once took for granted."
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+<section class="sec test-sec">
+    <div class="container">
+        <div class="fu">
+            <div class="sec-lbl">Investor Voices</div>
+
+            <h2 class="sec-title">Working with<br>Mila Penn Chazak</h2>
+        </div>
+        <div class="test-grid">
+            <div class="test-card gc fu">
+                <div class="stars">★★★★★</div>
+                <span class="qm">"</span>
+                <p class="test-text">I spent years working longer hours thinking I was building wealth. Real estate syndication showed me that wealth is built by deploying capital intelligently - not by trading more time for more income.</p>
+                <div class="test-author"><div class="author-av">DR</div><div><div class="author-name">D.R., MD</div><div class="author-role">Orthopedic Surgeon · New York</div></div></div>
+            </div>
+            <div class="test-card gc fu">
+                <div class="stars">★★★★★</div>
+                <span class="qm">"</span>
+                <p class="test-text">The transparency is what set this team apart. Every number was explained, every assumption was justified. I understood exactly what I was putting capital into - and why it made sense for my situation.</p>
+                <div class="test-author"><div class="author-av">MC</div><div><div class="author-name">M.C., MD</div><div class="author-role">Emergency Physician · Texas</div></div></div>
+            </div>
+            <div class="test-card gc fu">
+                <div class="stars">★★★★★</div>
+                <span class="qm">"</span>
+                <p class="test-text">Kirk and Rosanmi felt different from the first conversation - they invest their own capital alongside ours. That alignment is everything.</p>
+                <div class="test-author"><div class="author-av">KL</div><div><div class="author-name">K.L., MD</div><div class="author-role">Cardiologist · Florida</div></div></div>
+            </div>
+        </div>
+
+        <p class="fine-note">These comments describe previous investor experiences with Mila Penn Chazak. The firm paraphrased them for privacy. No investor results are available for Twin Springs.</p>
+    </div>
+</section>
+
+<!-- ═══════════════ FINAL CTA ═══════════════ -->
+<section class="final-cta">
+    <div class="container">
+
+        <div class="final-cta-tag">Twin Springs · Norcross, GA</div>
+        <h2>What would you like<br>to know about Twin Springs?</h2>
+        <p>Ask our team how we estimated the operating savings, what each investor class offers or how the renovation plan could affect returns.</p>
+        <div class="final-cta-btns">
+            <a href="#contact" class="btn btn-orange-lg">Talk to the team →</a>
+        </div>
+    </div>
+</section>
+<section class="zoom-section" id="register">
+    <div class="container">
+        <div class="zoom-header fu">
+            <div class="zoom-tag">Get in touch</div>
+            <h2 class="zoom-title">Connect with<br>Mila Penn Chazak</h2>
+            <p class="zoom-sub">We can share updates on the proposed acquisition and explain how the team estimated costs, rental income and returns.</p>
+        </div>
+        <div class="partners-strip fu">
+            <div class="partners-label">Deal Partners</div>
+            <div class="partners-logos"><div class="partner-pill dark">TBA</div></div>
+        </div>
+        <div class="zoom-grid" id="contact">
+            <div class="zoom-embed-wrap fu" id="reg-card">
+                <div class="zoom-embed-header">
+                    <div class="zoom-logo-icon" style="color:white"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg></div>
+                    <div>
+                        <div class="zoom-embed-title">Contact the team</div>
+                        <div class="zoom-embed-sub">Twin Springs · Norcross, Georgia</div>
+                    </div>
+                </div>
+                <div id="twin-springs-form" data-form-slot="investor-inquiry">
+                    <img src="assets/picnic.webp" class="contact-img" alt="Shaded picnic table overlooking the Twin Springs apartments" loading="lazy">
+                    <div class="contact-panel">
+                        <div class="sec-lbl">Inquiry form coming soon</div>
+                        <h3>Send us a question</h3>
+                        <p>Reach Kirk, Rosanmi and Claude directly by email about the property or the investment terms.</p>
+                        <a href="mailto:invest@milapennchazak.com?subject=Twin%20Springs%20Apartments" class="btn btn-primary">Email the team →</a>
+                        <a class="address-link" href="mailto:invest@milapennchazak.com">invest@milapennchazak.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="reg-details">
+                <div class="reg-event-card fu" id="classes">
+                    <div class="reg-event-label">The raise · Target pending</div>
+                    <h3 class="reg-event-title" id="class-title">Illustrative five-year targets</h3>
+                    <table aria-labelledby="class-title">
+                        <thead><tr><th scope="col">Class</th><th scope="col">Preferred<br>return</th><th scope="col">Avg. annual<br>return</th><th scope="col">Equity<br>multiple</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A</th><td>11%</td><td>11%</td><td>1.55×</td></tr>
+                            <tr><th scope="row">B</th><td>6%</td><td>17.6%</td><td>1.88×</td></tr>
+                            <tr><th scope="row">C</th><td>6%</td><td>19.26%</td><td>1.96×</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="terms">The Class B and C targets include projected profit from the sale. Annual cash payments may vary. All returns are estimates, and investors can lose their entire investment.</p>
+                </div>
+                <div class="reg-will-cover fu">
+                    <div class="reg-cover-title">What to ask the team</div>
+                    <ul class="reg-cover-list">
+                        <li>How do the three classes share cash flow and sale proceeds?</li>
+                        <li>What happens if the planned savings take longer?</li>
+                        <li>How much equity will the sponsor contribute?</li>
+                        <li>When will the final terms and documents be available?</li>
+                    </ul>
+                </div>
+                <div class="gc fu eligibility">The final offering documents will specify investor eligibility and minimum investment amounts. An inquiry carries no obligation to invest.</div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<section class="disc-sec">
+    <div class="container">
+        <div class="disc-title">Important Disclosures &amp; Legal Disclaimer</div>
+        <p class="disc-text">This webpage is for informational purposes only and does not constitute an offer to sell, or a solicitation of an offer to purchase, any securities. Any offering of securities will be made only pursuant to a formal offering memorandum, private placement memorandum, and/or subscription agreement containing important information including material risk factors, fees, and potential conflicts of interest.</p>
+        <p class="disc-text">All financial projections, assumptions, pro forma figures, and forward-looking statements are based on information believed to be reliable but subject to material variation. No representation, warranty, or guarantee of any specific return is made or implied by Mila Penn Chazak, or any of their affiliates. Past performance is not indicative of future results.</p>
+
+        <p class="disc-text">Private real estate investments are illiquid and speculative. You may lose some or all of your investment. The purchase, financing, improvement budget and investor terms remain subject to change. The aerial illustration is AI-generated. Property photos show examples of on-site amenities and interiors.</p>
+        <p class="disc-text">The preliminary figures come from the Twin Springs investor summary and business plan. The county employment estimate uses the Atlanta Regional Commission’s Series 17 projections, interpolated for 2026 and 2031.</p>
+    </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-logos"><a href="https://www.milapennchazak.com/" class="brand brand-lg" aria-label="Mila Penn Chazak"><img src="assets/mpc-lockup-navy.png" alt="Mila Penn Chazak" class="brand-img" width="1400" height="342"></a></div>
+            <div class="footer-copy">© 2026 Mila Penn Chazak · All Rights Reserved</div>
+            <div class="footer-links">
+                <a href="https://www.milapennchazak.com/" class="fl">Mila Penn Chazak</a>
+                <a href="#contact" class="fl">Get in Touch</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ═══════════════ SCRIPTS ═══════════════ -->
+<script>
+// ── Scroll-in fade-up
+const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
+}, { threshold: 0.07, rootMargin: '0px 0px -48px 0px' });
+document.querySelectorAll('.fu').forEach(el => obs.observe(el));
+
+// Stagger grid children
+document.querySelectorAll('.why-grid,.hl-grid,.team-grid,.test-grid,.reno-grid,.ba-grid,.stats-dark-grid').forEach(grid => {
+    grid.querySelectorAll('.fu').forEach((child, i) => { child.style.transitionDelay = `${i * 0.075}s`; });
+});
+
+// ── Nav scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+    nav.style.background = window.scrollY > 60 ? 'rgba(255,255,255,0.80)' : 'rgba(255,255,255,0.65)';
+}, { passive: true });
+
+const slider = document.getElementById('ba-range');
+function updateComparison() {
+    const value = Number(slider.value);
+    document.getElementById('ba-clip').style.clipPath = 'inset(0 ' + (100 - value) + '% 0 0)';
+    document.getElementById('ba-divider').style.left = value + '%';
+    slider.setAttribute('aria-valuetext',value + '% pool, ' + (100-value) + '% playground');
+    document.querySelector('.ba-label-before').style.visibility = value < 22 ? 'hidden' : 'visible';
+    document.querySelector('.ba-label-after').style.visibility = value > 76 ? 'hidden' : 'visible';
+}
+slider.addEventListener('input', updateComparison);
+updateComparison();
+
+const modal = document.getElementById('photos');
+const gallery = Array.from(document.querySelectorAll('.ba-grid-item'));
+let current = 0;
+function viewPhoto(index) {
+    current = (index + gallery.length) % gallery.length;
+    const thumb = gallery[current].querySelector('img');
+    const photo = document.getElementById('photo-full');
+    photo.src = thumb.src;
+    photo.alt = thumb.alt;
+    document.getElementById('photo-title').textContent = gallery[current].innerText.trim() + ' · ' + (current + 1) + ' / ' + gallery.length;
+    if (!modal.open) modal.showModal();
+}
+gallery.forEach((button, index) => button.addEventListener('click', () => viewPhoto(index)));
+document.getElementById('previous').addEventListener('click', () => viewPhoto(current - 1));
+document.getElementById('next').addEventListener('click', () => viewPhoto(current + 1));
+document.getElementById('dismiss').addEventListener('click', () => modal.close());
+modal.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') viewPhoto(current + 1);
+    if (e.key === 'ArrowLeft') viewPhoto(current - 1);
+});
+modal.addEventListener('click', e => {
+
+    if (e.target === modal) {
+        const box = modal.getBoundingClientRect();
+        if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) modal.close();
+    }
+});
+</script>
+<!-- mobile menu (apply_mobile_nav.py) -->
+<script>
+(function () {
+    var nav = document.getElementById('nav');
+    var btn = nav && nav.querySelector('.nav-burger');
+    var menu = document.getElementById('nav-menu');
+    if (!btn || !menu) return;
+    function set(open) {
+        nav.classList.toggle('nav-open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!nav.classList.contains('nav-open')); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('click', function (e) { if (nav.classList.contains('nav-open') && (e.target === nav || !nav.contains(e.target))) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('nav-open')) { set(false); btn.focus(); } });
+    function fit() {
+        nav.classList.remove('nav-tight');
+        if (getComputedStyle(btn).display === 'none') return;
+        if (btn.getBoundingClientRect().right > document.documentElement.clientWidth - 6) nav.classList.add('nav-tight');
+    }
+    window.addEventListener('resize', function () { if (getComputedStyle(btn).display === 'none') set(false); fit(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    fit();
+})();
+</script>
+</body>
+</html>
