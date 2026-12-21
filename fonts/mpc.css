@@ -1,0 +1,189 @@
+/* Mila Penn Chazak | Web typography. The wordmark is original logo artwork.
+   Latin variable fonts. License notices are alongside the corresponding files. */
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("source-serif-4-latin.woff2") format("woff2");
+    font-weight: 200 900;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Source Serif 4";
+    src: url("source-serif-4-italic-latin.woff2") format("woff2");
+    font-weight: 200 900;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Public Sans";
+    src: url("public-sans-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Public Sans";
+    src: url("public-sans-italic-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Display and reading text */
+body, button, input, select, textarea { font-family: var(--ff-b); }
+body { font-weight: 400; font-optical-sizing: auto; }
+body :is(h1, h2, h3, .hero h1, .hero-title, .ph-title, .sec-title, .dd-title, .location-title,
+    .zoom-title, .kb-gtitle, .ev-title, .stats-dark-title, .reg-event-title) {
+    font-family: var(--ff-d);
+    font-style: normal;
+    font-weight: 515;
+    line-height: 1.1;
+    letter-spacing: -.029em;
+    overflow-wrap: break-word;
+}
+.hero h1, .ph h1, .hero-title, .ph-title {
+    font-size: clamp(42px, 4.42vw, 64px);
+    line-height: 1.06;
+    letter-spacing: -.033em;
+    text-wrap: balance;
+}
+/* Some earlier event templates paint the emphasized line with a gradient. */
+body :is(h1, h2, h3, .stats-dark-title, .spk-name, .why-float-val) em {
+    color: inherit !important;
+    -webkit-text-fill-color: currentColor;
+    background: none;
+    font-style: normal !important;
+}
+body :is(.hero-sub, .ph-sub, .dd-sub, .zoom-sub, .proc-sub, .evt-body, .story-body,
+    .cta-card p, .final-cta p, .tiein-card p, .spot-grid p, .contact-card .contact-inner p) {
+    font-weight: 400;
+    line-height: 1.58;
+}
+:is(.hero-text, .hero-left, .hero-right, .ph-grid > *, .hero-grid > *, .hero-cards, .hb-card) {
+    min-width: 0;
+}
+.nav-link, .btn { letter-spacing: 0; }
+.hero-tag, .live-badge, .sec-lbl, .ph-tag, .ph-kicker, .hero-eyebrow, .eyebrow,
+.hero-press-lbl, .hpc-badge, .ev-kind, .ev-date, .hs-l, .hb-lbl, .hc-lbl,
+.stats-dark-top, .stat-lbl, .sd-lbl, .pf-stat-lbl, .kb-sp, .kb-src, .kb-gcount,
+.dd-tag, .reg-lbl, .reg-label, .reg-event-label, .reg-cover-title, .footer-col h4,
+.team-role, .team-firm, .spk-role, .spk-org, .zoom-tag, .pf-loc, .story-tag, .badge,
+.lesson-cat, .lesson-group-title, .qa-speaker, .quote-attr, .location-label,
+.glance-eyebrow, .proc-eyebrow, .mkt-eyebrow, .seen-lbl, .ta-form__label {
+    font-family: var(--ff-b);
+    font-style: normal;
+    letter-spacing: .005em;
+    text-transform: none;
+}
+.hero-tag, .live-badge { font-size: 14px; }
+.sec-lbl, .ph-tag, .eyebrow, .dd-tag, .reg-event-label, .reg-cover-title { font-size: 13px; font-weight: 600; }
+.hs-l, .hpc-badge, .hero-press-lbl { font-size: 11px; color: #ffffffda; }
+.hb-card .hb-lbl, .hc-lbl { font-size: 14px; font-weight: 550; line-height: 1.35; color: #fff; }
+.hb-card .hb-sub { font-size: 12.5px; line-height: 1.45; color: #ffffffd9; }
+
+/* Consistent figures in a column, without changing the geometry of the event charts. */
+table, .cheat-val, .hb-val, .hc-val, .hs-v, .sd-val, .pf-stat-val, .stat-num, .stat b,
+.hstat-val, .g-val, .hl-val, .cs-val, .why-float-val, .u-val, .save-total b, .cd-num,
+.stat-val, .stat-value, .milestone-num, .pcard-val, .m-facts b, .s-val, .save-val {
+    font-family: var(--ff-b);
+    font-variant-numeric: lining-nums tabular-nums;
+    font-style: normal;
+}
+table thead th { text-transform: none; letter-spacing: .01em; }
+.hb-card .hb-val, .hc-val, .hs-v, .sd-val, .stat-num, .g-val, .pf-stat-val, .hstat-val {
+    font-weight: 565;
+    letter-spacing: -.035em;
+    line-height: 1.1;
+}
+.hs-v { font-weight: 580; font-size: 20px; }
+.hero-bento .hb-val { font-size: clamp(26px, 2.7vw, 40px); }
+.hero-cards .hb-val { font-size: clamp(23px, 2.45vw, 33px); }
+.hero-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hero-cards .hb-lbl { font-size: 13px; }
+.hero-cards .hb-card { container-type: inline-size; }
+.hero-cards .hb-val { overflow-wrap: anywhere; }
+@supports (font-size: 1cqi) {
+    .hero-cards .hb-card .hb-val { font-size: clamp(17px, 17cqi, min(33px, max(21px, 4vw))); }
+}
+
+/* Preserve readable column widths at the transition from two columns to one. */
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .hero .hero-content h1 { font-size: min(4.4vw, calc(9vw - 49px)); }
+    .hero-ctas .btn { padding-inline: 17px; }
+}
+@media (max-width: 1250px) {
+    #nav .nav-links { gap: 13px; }
+    #nav .nav-link { font-size: 13px; }
+}
+@media (max-width: 680px) {
+    .hero h1, .ph h1, .hero-title, .ph-title { font-size: clamp(28px, 8.23vw, 52px); }
+    .hero-tag, .live-badge { font-size: 12px; }
+    .hero-bento .hb-val, .hero-bento .hb-wide .hb-val { font-size: clamp(21px, 6.55vw, 30px); }
+    .hero-cards .hb-val, .hc-val { font-size: clamp(20px, 5.6vw, 30px); }
+    .purchase-price { font-size: 12px; }
+    .hero-cards .hb-card { padding: 16px 12px; }
+    .hb-card .hb-lbl, .hc-lbl, .hb-card .hb-sub { font-size: 12px; }
+    .hb-card .hb-wide-text { font-size: 12px; }
+}
+@media (max-width: 480px) {
+    #nav .nav-actions .btn { padding-inline: 12px; }
+}
+@media (max-width: 375px) {
+    .hero-ctas .btn { font-size: 12px; }
+    .hb-card .hb-lbl, .hb-wide .hb-lbl { font-size: 11.5px; }
+    .hero-bento .hb-wide .hb-val { font-size: 19px; }
+}
+@media (max-width: 350px) {
+    #nav .brand-img { height: 27px; }
+    #nav .nav-actions .btn { padding-inline: 8px; }
+}
+
+/* Keep the logo, menu and actions on one line on archived event pages. */
+@media (max-width: 1024px) {
+    #nav:has(.nav-logo) { padding-inline: 18px; }
+    #nav .nav-logo { height: 24px; display: block; }
+    #nav:has(.nav-logo) .nav-actions .btn { padding-inline: 14px; }
+    #nav:has(.nav-cta-extra) .nav-badge { display: none; }
+    .strat-grid { grid-template-columns: 1fr; }
+    .hero-bento .hb-wide:has(.hb-wide-text) { flex-wrap: wrap; gap: 12px; }
+}
+@media (max-width: 900px) {
+    #nav .nav-badge { display: none; }
+}
+@media (max-width: 680px) {
+    #nav .nav-logo { height: 22px; }
+    #nav > .btn { padding-inline: 14px; }
+}
+@media (max-width: 375px) {
+    #nav:has(.nav-logo) .nav-logos { gap: 8px; }
+    #nav .nav-logo { height: 20px; }
+    #nav:has(.nav-logo) .nav-actions .btn { padding-inline: 10px; font-size: 13px; }
+}
+
+/* In a nested grid the browser's default min-content width can stretch a form. */
+.ta-form, .ta-form > *, .ta-form__field > *, .ta-form__phone input[type=tel],
+.reg-card > *, .reg-slot > * { min-width: 0; }
+.qa-text { overflow-wrap: anywhere; }
+.strat-header .strat-logo, .xsite-header .xsite-logo { max-width: 100%; object-fit: contain; }
+
+/* Give comparisons, dollar amounts and chart labels room on smaller screens. */
+@media (min-width: 761px) and (max-width: 965px) {
+    .cheat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+    .quote-grid { grid-template-columns: 1fr; }
+    .stats-grid .stat-num { font-size: clamp(26px, 8.1vw, 36px); }
+    .mkt-grid .mkt-stat { padding-inline: 12px; }
+    .final-cta { padding-inline: 20px; }
+    .final-cta-btns .btn { padding-inline: 16px; }
+    .container:has(.card-grid), .container:has(.final-cta), .container:has(.cheat-grid) { padding-inline: 20px; }
+    .cheat-card { padding-inline: 14px; }
+    .cheat-key, .cheat-val { overflow-wrap: anywhere; }
+    .ch-table :is(th,td) { padding-inline: 3px; white-space: normal; letter-spacing: 0; text-transform: none; }
+    .ch-table td { font-size: 12px; }
+}
+@media (max-width: 375px) {
+    .class-table :is(th,td), .class-table td:first-child { padding-inline: 5px; font-size: 12px; }
+    .data-table :is(th,td) { padding-inline: 3px; letter-spacing: 0; text-transform: none; }
+    .data-table td { font-size: 12px; }
+    .hb-track .hb-bar .hb-val { font-size: 12px; }
+    .cta-card .cta-meta { font-size: 12px; letter-spacing: 0; }
+}

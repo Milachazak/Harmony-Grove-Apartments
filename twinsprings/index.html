@@ -53,8 +53,8 @@
             --glass-b: rgba(255,255,255,0.82);
             --r-card: 20px;
             --r-pill: 100px;
-            --ff-d: 'Newsreader', Georgia, serif;
-            --ff-b: 'Jost', -apple-system, sans-serif;
+            --ff-d: 'Source Serif 4', Georgia, serif;
+            --ff-b: 'Public Sans', -apple-system, sans-serif;
         }
 
         html { scroll-behavior: smooth; }
@@ -594,9 +594,6 @@
         @media(max-width:680px){ .strip-inner > span[style*="width:1px"] { display:none; } }
         /* ── MOBILE FIX: tablet: deal hero cards (apply_mobile_fixes.py) ── */
         @media(max-width:1180px){ .hero-bento { max-width:none; } }
-@font-face{font-family:Jost;src:url(assets/jost-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:Newsreader;src:url(assets/newsreader-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:Newsreader;src:url(assets/newsreader-italic-latin.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
 html{scroll-padding-top:88px}
 .hero{background:#0a1628;min-height:100svh}
 .hero-vid-wrap picture,.hero-vid-wrap img{display:block;width:100%;height:100%;object-fit:cover;object-position:57% 52%}
@@ -795,6 +792,7 @@ textarea.reg-input{resize:vertical;min-height:75px}
 @media print{.route-map video,.route-toggle{display:none}}
     </style>
     <noscript><style>.fu{opacity:1;transform:none}.ba-grid-item{cursor:default}#ba-range,.ba-divider{display:none}</style></noscript>
+    <link rel="stylesheet" href="../fonts/mpc.css">
 </head>
 <body>
 
