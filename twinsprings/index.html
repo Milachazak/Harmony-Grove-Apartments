@@ -745,6 +745,50 @@ textarea.reg-input{resize:vertical;min-height:75px}
     .nav-links{gap:17px}
     #nav .brand-img{height:44px}
 }
+
+/* The route and its labels are framed separately for desktop and phone. */
+.location{position:relative;background:#061426;color:white;isolation:isolate}
+.location-inner{position:relative;max-width:1360px;margin:auto}
+.route-map{position:relative;aspect-ratio:16/9;isolation:isolate}
+.route-map picture,.route-map img,.route-map video{position:absolute;inset:0;width:100%;height:100%;display:block}
+.route-map video{opacity:0;pointer-events:none}
+.route-map video.has-frame{opacity:1}
+.route-map::after{content:"";position:absolute;inset:0;pointer-events:none;background:
+    linear-gradient(90deg,#061426 0%,#061426e6 13%,#061426b5 28%,transparent 47%,transparent 92%,#061426 100%),
+    linear-gradient(180deg,#06142665,transparent 22%,transparent 76%,#061426d4)}
+.location-copy{position:absolute;z-index:1;left:max(48px,calc(50% - 552px));width:31%;top:50%;transform:translateY(-50%)}
+.location-label{display:flex;align-items:center;gap:12px;color:#ffae74;font-size:13px;line-height:1.3;font-weight:600;letter-spacing:.17em;text-transform:uppercase}
+.location-label::before{content:"";display:block;width:32px;height:2px;background:var(--orange-lt)}
+.location-title{margin:22px 0 15px;font:500 clamp(44px,5vw,68px)/1.02 var(--ff-d);letter-spacing:-.026em;text-wrap:balance}
+.location-copy p{max-width:330px;color:#edf3fb;font-size:clamp(16px,1.34vw,18px);line-height:1.65}
+.location-address,.route-toggle{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:var(--r-pill);border:1px solid #ffffff54;color:#fff;background:#dbeaff19;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);cursor:pointer}
+.location-address{padding:13px 19px;text-decoration:none;margin-top:26px;font-size:15px;font-weight:500;line-height:1.3}
+.location-address svg:first-child{color:#ffad73}
+.location-address:hover,.route-toggle:hover{background:#dbeaff36;border-color:#ffffffa6}
+.location :focus-visible{outline:3px solid #ffae74;outline-offset:4px}
+.route-toggle{position:absolute;z-index:1;bottom:24px;right:32px;width:46px;height:46px}
+.route-toggle .route-pause,.route-toggle.is-playing .route-play{display:none}
+.route-toggle.is-playing .route-pause{display:block}
+.route-credits{position:absolute;right:96px;bottom:37px;font-size:12px;line-height:20px;color:#e0e8f2}
+.route-credits a{color:inherit;text-underline-offset:3px}
+@media(max-width:819px){
+    .location-inner{display:flex;flex-direction:column}
+    .location-copy{position:static;order:-1;transform:none;width:100%;padding:44px 20px 16px}
+    .location-title{font-size:clamp(34px,8.6vw,46px);margin:15px 0 12px}
+    .location-title br{display:none}
+    .location-copy p{max-width:450px}
+    .location-address{margin-top:18px}
+    .route-map{aspect-ratio:7/6}
+    .route-map::after{background:linear-gradient(180deg,#061426,transparent 13%,transparent 87%,#061426)}
+    .route-toggle{bottom:12px;right:18px;background:#06142696}
+    .route-credits{position:static;text-align:center;font-size:11px;padding:4px 10px 18px}
+}
+@media(min-width:681px) and (max-width:819px){
+    .location-copy{padding-left:48px}
+    .route-map{max-width:580px;margin:auto;width:100%;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+    .route-toggle{right:64px}
+}
+@media print{.route-map video,.route-toggle{display:none}}
     </style>
     <noscript><style>.fu{opacity:1;transform:none}.ba-grid-item{cursor:default}#ba-range,.ba-divider{display:none}</style></noscript>
 </head>
@@ -761,6 +805,7 @@ textarea.reg-input{resize:vertical;min-height:75px}
         <a href="#webinar" class="nav-link">Webinar</a>
         <a href="#due-diligence" class="nav-link">Due Diligence</a>
         <a href="#transformation" class="nav-link">The Vision</a>
+        <a href="#location" class="nav-link">Location</a>
         <a href="#team-section" class="nav-link">Team</a>
         <a href="#register" class="btn btn-primary nav-menu-cta">Sign Up →</a>
     </div>
@@ -1006,6 +1051,34 @@ textarea.reg-input{resize:vertical;min-height:75px}
         <p class="fine-note">The proposed budget covers all three improvements. Costs, timing and the final scope may change.</p>
     </div>
 </section>
+<section class="location" id="location" aria-labelledby="location-label location-title">
+    <div class="location-inner">
+        <div class="route-map">
+            <picture>
+                <source media="(max-width:819px)" srcset="assets/atlanta-route-mobile.webp">
+                <img src="assets/atlanta-route.webp" alt="Route northeast from downtown Atlanta along I-85 to Twin Springs on Harbins Road NW" loading="lazy" decoding="async">
+            </picture>
+            <video id="atlanta-route" autoplay muted playsinline loop preload="none" aria-hidden="true"
+                data-desktop="assets/atlanta-route.mp4" data-mobile="assets/atlanta-route-mobile.mp4"></video>
+            <button type="button" class="route-toggle" aria-label="Play route animation" aria-controls="atlanta-route" hidden>
+                <svg class="route-play" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6 3 17 10 6 17Z"/></svg>
+                <svg class="route-pause" width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="4" y="3" width="4" height="14" rx="1"/><rect x="12" y="3" width="4" height="14" rx="1"/></svg>
+            </button>
+        </div>
+        <div class="location-copy">
+            <div class="location-label" id="location-label">Location</div>
+            <h2 class="location-title" id="location-title">Norcross,<br> Georgia</h2>
+            <p>Twin Springs sits in Gwinnett County, about 19.6 miles northeast of downtown Atlanta via I-85.</p>
+            <a class="location-address" href="https://www.google.com/maps/search/?api=1&amp;query=Twin+Springs+Apartment+Homes%2C+1012+Harbins+Road+NW%2C+Norcross%2C+GA" target="_blank" rel="noopener" aria-label="Open 1012 Harbins Road NW in Google Maps">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+                1012 Harbins Road NW
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>
+            </a>
+        </div>
+        <p class="route-credits">USDA NAIP · U.S. Census · OSRM · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></p>
+    </div>
+</section>
+
 <!-- ═══════════════ TEAM ═══════════════ -->
 <section class="sec team-sec" id="team-section">
     <div class="container">
@@ -1247,6 +1320,65 @@ textarea.reg-input{resize:vertical;min-height:75px}
 })();
 </script>
 <script>
+// Only download the map film when the visitor reaches it. The full route is
+// available in the picture even if the video cannot play or motion is off.
+(() => {
+    const film = document.getElementById('atlanta-route');
+    const control = document.querySelector('.route-toggle');
+    const mobile = matchMedia('(max-width:819px)');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let inView = false;
+    let paused = reduced.matches;
+    function showPlaying(playing) {
+        control.classList.toggle('is-playing', playing);
+        control.setAttribute('aria-label', playing ? 'Pause route animation' : 'Play route animation');
+    }
+    function update() {
+        if (!inView || document.hidden || paused) {
+            film.autoplay = false;
+            film.pause();
+            return;
+        }
+        film.muted = true;
+        const src = mobile.matches ? film.dataset.mobile : film.dataset.desktop;
+        if (film.getAttribute('src') !== src) {
+            film.classList.remove('has-frame');
+            film.src = src;
+        }
+        film.play().catch(error => {
+            if (error.name !== 'AbortError') showPlaying(false);
+        });
+    }
+    film.addEventListener('playing', () => {
+        film.classList.add('has-frame');
+        showPlaying(true);
+    });
+    film.addEventListener('pause', () => showPlaying(false));
+    film.addEventListener('error', () => {
+        film.classList.remove('has-frame');
+        control.hidden = true;
+    });
+    control.addEventListener('click', () => {
+        paused = !film.paused;
+        update();
+    });
+    mobile.addEventListener('change', () => {
+        film.classList.remove('has-frame');
+        update();
+    });
+    reduced.addEventListener('change', () => {
+        paused = reduced.matches;
+        if (paused) film.classList.remove('has-frame');
+        update();
+    });
+    document.addEventListener('visibilitychange', update);
+    new IntersectionObserver(([entry]) => {
+        inView = entry.isIntersecting && entry.intersectionRatio >= .18;
+        update();
+    }, {threshold: .18}).observe(film);
+    control.hidden = false;
+})();
+
 // ── Scroll-in fade-up
 const obs = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
